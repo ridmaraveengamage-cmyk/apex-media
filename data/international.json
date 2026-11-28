@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T04:54:43.224Z",
+ "updated": "2026-11-28T14:01:41.302Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -149,12 +149,11 @@
  "bySeries": {
   "F1": 15,
   "MotoGP": 15,
-  "Motorsport": 2,
+  "Supercars": 3,
   "DTM": 5,
   "BTCC": 4,
-  "Supercars": 3,
-  "WEC": 15,
   "IndyCar": 9,
+  "WEC": 15,
   "WRC": 9,
   "Karting": 12,
   "NASCAR": 15,
@@ -164,6 +163,176 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "F1 set for tyre supply battle as rival manufacturer emerges",
+   "url": "https://www.crash.net/f1/news/1111208/1/f1-set-tyre-supply-battle-rival-manufacturer-emerges",
+   "source": "Crash.net",
+   "date": "2026-11-28T13:40:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Pirelli could face competition from two rival manufacturers for Formula 1's next tyre supply contract, with its current deal expiring at the end of 2028",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1456432_hires.jpg?width=1200"
+  },
+  {
+   "title": "F1 Qatar Grand Prix LIVE: FP3 and Qualifying updates",
+   "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-fp3-and-qualifying-updates",
+   "source": "Crash.net",
+   "date": "2026-11-28T13:30:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Follow all the action from Saturday at the 2026 F1 Qatar Grand Prix.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1456879_hires.jpg?width=1200"
+  },
+  {
+   "title": "Qatar F1 tyre problem worse than expected with “100% wear after 15 laps”",
+   "url": "https://www.crash.net/f1/news/1111202/1/qatar-f1-tyre-problem-worse-expected-100-wear-after-15-laps",
+   "source": "Crash.net",
+   "date": "2026-11-28T13:15:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Pirelli has revealed that tyre wear at the Qatar Grand Prix has exceeded its pre-event predictions despite measures being introduced to limit tyre mileage",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1456972_hires.jpg?width=1200"
+  },
+  {
+   "title": "Marc Marquez unsure what he will do after MotoGP retirement",
+   "url": "https://www.motorsport.com/motogp/news/marc-marquez-unsure-what-he-will-do-after-motogp-retirement/10878244/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T12:34:24.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Marc Marquez insists he needs “more time” to decide what he will do in 2027 after retiring from MotoGP, but suggested he will continue to remain involved in the championship. The ten-time world champion sent shockwaves…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvV19Y/s6/marc-marquez-ducati-team.jpg"
+  },
+  {
+   "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
+   "url": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T12:04:46.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Although the framework announced last week establishes the key elements of Formula 1’s next power unit regulations – a 2.1-litre turbocharged V8 with a significantly reduced electrical component – many details still…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg"
+  },
+  {
+   "title": "What time is the next F1 race? Full Qatar GP schedule and how to watch",
+   "url": "https://www.crash.net/f1/news/1110875/1/what-time-next-f1-race-full-qatar-gp-schedule-and-how-watch",
+   "source": "Crash.net",
+   "date": "2026-11-28T12:03:21.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The next round of the 2026 Formula 1 season takes place at the Qatar Grand Prix.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1389214_hires.jpg?width=1200"
+  },
+  {
+   "title": "Supercars Adelaide: Title fight goes down to Sunday after Feeney win in Race 2",
+   "url": "https://www.autosport.com/supercars/news/supercars-adelaide-title-fight-goes-down-to-sunday-after-broc-feeney-win-in-race-2/10878579/",
+   "source": "Autosport",
+   "date": "2026-11-28T11:56:26.000Z",
+   "series": "Supercars",
+   "result": true,
+   "summary": "Three Ford Mustang drivers from three different teams will fight for the 2026 Supercars title on the streets of Adelaide on Sunday, after Triple Eight’s Broc Feeney triumphed in the second race on the city streets on…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dE7Q75Y/s6/broc-feeney-triple-eight-race-.jpg"
+  },
+  {
+   "title": "George Russell softens stance on Max Verstappen’s infamous 2024 “in the wall” threat",
+   "url": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T11:55:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Two years ago at the Losail International Circuit, a routine qualifying cooldown lap turned a simmering paddock tension into open warfare. Now, returning to the exact venue where his feud with Max Verstappen detonated -…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZArn2/s6/george-russell-mercedes-a10878305-b705-2.jpg"
+  },
+  {
+   "title": "MotoGP Valencia GP: Bezzecchi takes stunning pole, Marquez second",
+   "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marco-bezzecchi-scorches-to-pole-position-marc-marquez-second/10878555/",
+   "source": "Autosport",
+   "date": "2026-11-28T11:05:42.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Marco Bezzecchi put himself in a strong spot to snatch second place in the world championship by taking pole position for the Valencia Grand Prix on Saturday. The Aprilia rider was almost half a second clear of new…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyx9a6/s6/marco-bezzecchi-aprilia-racing.jpg"
+  },
+  {
+   "title": "Bezzecchi on pole, Marquez claims MotoGP qualifying title",
+   "url": "https://www.the-race.com/motogp/bezzecchi-on-pole-marquez-claims-motogp-qualifying-title/",
+   "source": "The Race",
+   "date": "2026-11-28T10:42:06.000Z",
+   "series": "MotoGP",
+   "result": true,
+   "summary": "Aprilia MotoGP rider Marco Bezzecchi took a commanding pole position for the 2026 season finale in Valencia, as Marc Marquez took the qualifying title.",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1366603_HiRes.jpg"
+  },
+  {
+   "title": "Why Williams breached the 2025 F1 cost cap",
+   "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/",
+   "source": "Autosport",
+   "date": "2026-11-28T10:41:51.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Williams' breach of Formula 1's cost cap regulations for the 2025 season was down to a difference in interpretation between its own finance team and the FIA adjudicators, relating to the company's restructure as the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg"
+  },
+  {
+   "title": "George Russell says Lewis Hamilton offers a different example from Max Verstappen",
+   "url": "https://www.motorsport.com/f1/news/george-russell-draws-pointed-contrast-between-hamiltons-grace-and-dignity-and-verstappens-style/10878293/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T09:42:58.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "In an exclusive Sky Sports F1 interview with Martin Brundle - previewed Friday ahead of its full broadcast before Sunday’s Qatar Grand Prix - George Russell addressed his reignited Las Vegas feud with the four-time…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdemoV0/s6/george-russell-mercedes-a10878293-b705-3.jpg"
+  },
+  {
+   "title": "Dani Pedrosa leaves KTM test rider role after eight years",
+   "url": "https://www.motorsport.com/motogp/news/dani-pedrosa-leaves-ktm-test-rider-role-after-eight-years/10878522/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T09:22:35.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Dani Pedrosa has announced he is leaving KTM at the end of 2026 after helping develop the RC16 into a multiple race-winning MotoGP bike. Following his retirement from active competition at the end of 2018, Pedrosa…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AErKXv6/s6/dani-pedrosa-red-bull-ktm-tech.jpg"
+  },
+  {
+   "title": "Pedrosa leaves KTM MotoGP project",
+   "url": "https://www.the-race.com/motogp/pedrosa-leaves-ktm-motogp-project/",
+   "source": "The Race",
+   "date": "2026-11-28T09:21:12.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "KTM's long-serving test rider Dani Pedrosa has exited his role",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1288264_HiRes.jpg"
+  },
+  {
+   "title": "MotoGP and Liberty bosses to hold summit with teams to explain series' future",
+   "url": "https://www.autosport.com/motogp/news/motogp-and-liberty-bosses-to-hold-summit-with-teams-to-explain-series-future/10878515/",
+   "source": "Autosport",
+   "date": "2026-11-28T09:04:38.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Liberty Media president Derek Chang and the CEOs of Formula 1 and MotoGP, Stefano Domenicali and Carmelo Ezpeleta, will lead a summit next Monday at a hotel near Valencia, with the top representatives of all MotoGP…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8j5Re2/s6/carmelo-ezpeleta-y-derek-chang.jpg"
+  },
+  {
+   "title": "Hankook's bid for F1 tyre supply - what you need to know",
+   "url": "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/",
+   "source": "The Race",
+   "date": "2026-11-28T08:00:44.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Hankook is preparing a bid to become F1’s official tyre supplier from 2029, The Race has learned. We've got more details on the already advanced programme",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457079_HiRes.jpg"
+  },
+  {
+   "title": "Hankook tipped to enter race for F1 tyre supply contract",
+   "url": "https://www.motorsport.com/f1/news/hankook-tipped-to-enter-race-for-f1-tyre-supply-contract/10878383/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T08:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "It's another vivid demonstration of Formula 1's ever-growing global reach and popularity that another serious contender has emerged to bid for its exclusive tyre-supply contract. Pirelli took over from Bridgestone as…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg"
+  },
   {
    "title": "George Russell drops cryptic hint over where Toto Wolff “stands off the record” on Max Verstappen",
    "url": "https://www.motorsport.com/f1/news/george-russell-drops-cryptic-hint-over-where-toto-wolff-stands-off-the-record-on-max-verstappen/10878290/",
@@ -215,107 +384,7 @@
    "image": null
   },
   {
-   "title": "Racing Bulls lead midfield in Qatar after 'really big step'",
-   "url": "https://www.formula1.com/en/latest/article/racing-bulls-lead-the-midfield-charge-in-qatar-after-changes-pay-off.11wtPFM25qXm0dPTocDHRn",
-   "source": "Formula1.com",
-   "date": "2026-11-27T23:20:51.732Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Racing Bulls led the midfield pack after Friday practice ahead of the Qatar Grand Prix, as Liam Lawson and Arvid Lindblad finished Free Practice 2 in P9 and P10.",
-   "image": null
-  },
-  {
-   "title": "Best Qualifying bets for the Qatar Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-in-the-markets-for-the-qatar-grand-prix.2mQLEJUkKJHjLj8bHzNnaI",
-   "source": "Formula1.com",
-   "date": "2026-11-27T23:20:51.732Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Our expert betting writers share their top picks for Qualifying at the Lusail International Circuit.",
-   "image": null
-  },
-  {
-   "title": "'It's never nice' – Gasly explains dramatic FP2 spin",
-   "url": "https://www.formula1.com/en/latest/article/its-never-nice-gasly-explains-dramatic-high-speed-spin-during-qatar-practice.11hIcFNT6zuvEG0mwAggDn",
-   "source": "Formula1.com",
-   "date": "2026-11-27T23:20:51.732Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Pierre Gasly has revealed how a combination of low tyre temperatures and increased bottoming contributed to his FP2 spin in Qatar, as Alpine continue to battle handling difficulties.",
-   "image": null
-  },
-  {
-   "title": "Norris worried by McLaren’s deficit to Mercedes in Qatar",
-   "url": "https://www.formula1.com/en/latest/article/i-dont-think-weve-been-further-off-norris-worried-by-mclarens-deficit-to-mercedes-in-qatar.6mwnUPpxnOsIv6YJ7O6Lgm",
-   "source": "Formula1.com",
-   "date": "2026-11-27T23:20:51.732Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lando Norris believes McLaren are fighting for P3 at the Qatar Grand Prix after Mercedes led the way in both of Friday’s practice sessions.",
-   "image": null
-  },
-  {
-   "title": "Antonelli wary of rivals despite topping Friday in Qatar",
-   "url": "https://www.formula1.com/en/latest/article/you-can-never-write-off-max-and-the-others-antonelli-wary-of-rivals-despite-topping-friday-in-qatar.2bsPJciIE8epCdw1AXd6zC",
-   "source": "Formula1.com",
-   "date": "2026-11-27T23:20:51.732Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli believes \"you can never write off Max [Verstappen] and the others\" despite the new World Champion and Mercedes dominating Friday practice ahead of the Qatar Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Audi's Italian GP appeal over Tsunoda decision is dismissed",
-   "url": "https://www.formula1.com/en/latest/article/audis-italian-grand-prix-appeal-over-tsunoda-restart-decision-is-dismissed.53YK6RxY4GWQ0WvgCUm3xh",
-   "source": "Formula1.com",
-   "date": "2026-11-27T23:20:51.732Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Audi's appeal has been dismissed following a hearing at the International Court of Appeal on November 25.",
-   "image": null
-  },
-  {
-   "title": "Mercedes' early advantage is even scarier than it looks",
-   "url": "https://www.the-race.com/formula-1/mercedes-early-qatar-advantage-is-even-scarier-than-it-looks/",
-   "source": "The Race",
-   "date": "2026-11-27T22:54:33.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Mercedes has only won one of the last six races. So why's it looking so dominant in Qatar?",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456923_HiRes-2.jpg"
-  },
-  {
-   "title": "F1 Qatar GP long runs: Kimi Antonelli nearly a second clear of Max Verstappen on Friday",
-   "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-practice-analysis-antonelli-nearly-a-second-clear-of-verstappen-on-long-runs/10878464/",
-   "source": "Motorsport.com",
-   "date": "2026-11-27T22:10:24.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli heads into the penultimate race weekend of the 2026 Formula 1 season in Qatar as the early favourite. The reigning world champion dominated Friday practice at the Lusail International Circuit, both over a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes.jpg"
-  },
-  {
-   "title": "100% wear in 15 laps - Qatar tyre issue has got even worse",
-   "url": "https://www.the-race.com/formula-1/100-wear-in-15-laps-qatar-tyre-issue-has-got-even-worse/",
-   "source": "The Race",
-   "date": "2026-11-27T22:01:09.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Pirelli is evaluating if further precautions are needed for the Qatar Grand Prix after Friday practice.",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456857_HiRes.jpg"
-  },
-  {
-   "title": "Winners & losers from F1 2026 Qatar GP Friday practice",
-   "url": "https://www.the-race.com/formula-1/winners-losers-from-f1-2026-qatar-gp-friday-practice/",
-   "source": "The Race",
-   "date": "2026-11-27T21:25:39.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The winners and losers from Friday practice for the 2026 Qatar Formula 1 Grand Prix.",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457147_HiRes.jpg"
-  },
-  {
-   "title": "Fermin Aldeguer: 'I was expecting this from Marc Maquez; his departure opens a door for me'",
+   "title": "Fermin Aldeguer: 'I was expecting this from Marc Marquez; his departure opens a door for me'",
    "url": "https://www.motorsport.com/motogp/news/fermin-aldeguer-i-was-expecting-this-from-marc-maquez-his-departure-opens-a-door-for-me/10878407/",
    "source": "Motorsport.com",
    "date": "2026-11-27T19:15:15.000Z",
@@ -333,16 +402,6 @@
    "result": false,
    "summary": "Pedro Acosta is one of the biggest losers following Marc Marquez’s retirement, which the newly crowned 10-time world champion announced unexpectedly on Friday at the MotoGP Valencia Grand Prix. Acosta had repeatedly…",
    "image": "https://cdn-1.motorsport.com/images/amp/6n7Ag4w0/s6/pedro-acosta-red-bull-ktm-fact-2.jpg"
-  },
-  {
-   "title": "Social Media: Alonso pays tribute to retiring Moto GP champion Marquez",
-   "url": "https://www.racefans.net/2026/11/27/social-media-alonso-pays-tribute-to-retiring-moto-gp-champion-marquez/",
-   "source": "RaceFans",
-   "date": "2026-11-27T17:59:18.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "\"I’m so lucky to have seen you race\": Alonso on Marquez quitting",
-   "image": null
   },
   {
    "title": "Ducati reacts to Marc Marquez retirement: \"It was quite a shock\"",
@@ -425,66 +484,6 @@
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1366204_HiRes.jpg"
   },
   {
-   "title": "Marquez explains decision behind shock MotoGP retirement",
-   "url": "https://www.autosport.com/motogp/news/marquez-explains-decision-behind-shock-motogp-retirement/10878190/",
-   "source": "Autosport",
-   "date": "2026-11-27T12:42:58.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marc Marquez has opened up on his sudden decision to retire from MotoGP, admitting his compromised physical state left him at the “limit” in 2026. Having announced that he will hang up his helmet at the end of this…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXRDQRY/s6/marc-marquez-ducati-team.jpg"
-  },
-  {
-   "title": "Bezzecchi denies Marquez top spot in overshadowed practice",
-   "url": "https://www.the-race.com/motogp/bezzecchi-denies-marquez-top-spot-in-overshadowed-practice/",
-   "source": "The Race",
-   "date": "2026-11-27T10:50:02.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marc Marquez announced his retirement as practice began, but Marco Bezzecchi denied him the top spot",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1366033_HiRes.jpg"
-  },
-  {
-   "title": "MotoGP Valencia GP: Bezzecchi leads retiring Marquez in cold FP1",
-   "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marco-bezzecchi-leads-marc-marquez-in-cold-fp1/10878165/",
-   "source": "Autosport",
-   "date": "2026-11-27T10:44:41.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marco Bezzecchi set the pace in the opening practice for the Valencia Grand Prix, leading the soon-to-be-retiring Marc Marquez. Just before the track action began on a cold but sunny Circuit Ricardo Tormo, Marquez…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9ErjPY/s6/marco-bezzecchi-aprilia-racing.jpg"
-  },
-  {
-   "title": "Ducati's candidates to replace Marquez",
-   "url": "https://www.the-race.com/motogp/ducatis-candidates-to-replace-marquez/",
-   "source": "The Race",
-   "date": "2026-11-27T10:39:15.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "The shock news that Marc Marquez will call it quits on MotoGP at the end of this weekend creates a massive dilemma for Ducati",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1364178_HiRes.jpg"
-  },
-  {
-   "title": "Alberto Puig on shock Marc Marquez retirement: 'I'm not surprised, it's the right decision'",
-   "url": "https://www.motorsport.com/motogp/news/alberto-puig-on-shock-marc-marquez-retirement-im-not-surprisedits-the-right-decision/10878153/",
-   "source": "Motorsport.com",
-   "date": "2026-11-27T10:29:23.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Honda MotoGP boss Alberto Puig says Marc Marquez's shock retirement is the correct decision for the 10-time motorcycle world champion. The HRC team manager, who worked with Marquez during his successful years at Honda -…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNxLq0/s6/alberto-puig.jpg"
-  },
-  {
-   "title": "Our verdict on Marc Marquez's bombshell MotoGP retirement",
-   "url": "https://www.the-race.com/motogp/our-verdict-on-marc-marquezs-bombshell-motogp-retirement/",
-   "source": "The Race",
-   "date": "2026-11-27T10:24:48.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Here's our take on Marc Marquez's bombshell retirement announcement as he prepares to end his illustrious career",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1365673_HiRes.jpg"
-  },
-  {
    "title": "Cammish commits to NAPA Ford for two more years",
    "url": "https://www.autosport.com/btcc/news/cammish-commits-to-napa-ford-for-two-more-years/10878141/",
    "source": "Autosport",
@@ -503,26 +502,6 @@
    "result": false,
    "summary": "Brodie Kostecki has given his Supercars title hopes a considerable boost, after he and Dick Johnson Racing delivered a much-needed and thrilling win in the first-ever Friday Supercars race at the Adelaide 500. The 2023…",
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxjE9Y/s6/ev14-26-021622-mh6-2238.jpg"
-  },
-  {
-   "title": "On This Day: Hamilton’s tactical slowdown can’t stop Rosberg taking the title",
-   "url": "https://www.racefans.net/2026/11/27/on-this-day-abu-dhabi-grand-prix/",
-   "source": "RaceFans",
-   "date": "2026-11-27T00:01:00.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Hamilton fails in bid to stop Rosberg taking the title",
-   "image": null
-  },
-  {
-   "title": "Spotlight: Ford reveals the GT41 Hypercar it will race in WEC",
-   "url": "https://www.racefans.net/2026/11/26/spotlight-ford-reveals-the-gt41-hypercar-it-will-race-in-wec/",
-   "source": "RaceFans",
-   "date": "2026-11-26T19:12:30.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Ford reveals GT41 Hypercar for 2027 WEC season",
-   "image": null
   },
   {
    "title": "Why Max Verstappen has ruled out Indy 500 entry",
@@ -1405,6 +1384,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0o5PvQ7Y/s6/edoardo-mortara-mahindra-racin.jpg"
   },
   {
+   "title": "The new records set by Toyota's Hypercar trio with WEC 2026 title",
+   "url": "https://www.motorsport.com/wec/news/the-new-records-set-by-toyotas-hypercar-trio-with-wec-2026-title/10873848/",
+   "source": "Motorsport.com",
+   "date": "2026-11-11T13:23:55.000Z",
+   "series": "WEC",
+   "result": false,
+   "summary": "Sebastien Buemi, Brendon Hartley and Ryo Hirakawa had already established their credentials in sportscar racing, but their names were etched into history last week following their success in the 2026 World Endurance…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8vjM6/s6/8-toyota-gazoo-racing-toyota-t-2.jpg"
+  },
+  {
    "title": "Double Mini champion gets big BTCC break for 2027",
    "url": "https://www.autosport.com/btcc/news/btcc/10873535/",
    "source": "Autosport",
@@ -1453,16 +1442,6 @@
    "result": true,
    "summary": "Matt Payne has taken his sixth Supercars win of the season and cemented his points lead with an all-the-way – but in the end, narrow – win at Sandown Park in Melbourne. Payne put his Kelly Racing Ford Mustang on pole…",
    "image": "https://cdn-1.motorsport.com/images/amp/63QaOwE2/s6/ev13-26-103801-mh7-8676.jpg"
-  },
-  {
-   "title": "Supercars Sandown: Kostecki wins to advance to finale",
-   "url": "https://www.autosport.com/supercars/news/brodie-kostecki-wins-sandown-to-advance-to-supercars-finale/10872439/",
-   "source": "Autosport",
-   "date": "2026-11-07T09:59:25.000Z",
-   "series": "Supercars",
-   "result": true,
-   "summary": "In unseasonably chilly conditions, Kostecki and his Dick Johnson Racing Ford Mustang emerged from a cracking battle for the lead to take the lead and set the pace in a battle between drivers managing fuel consumption…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EplGY/s6/brodie-kostecki-dick-johnson-r.jpg"
   }
  ]
 }
