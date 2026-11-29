@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:56:36.419Z",
+ "updated": "2026-11-29T11:46:40.811Z",
  "groups": [
   "Single-seaters",
   "Motorcycles",
@@ -90,7 +90,7 @@
      "points": 52
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "f1-t",
@@ -173,7 +173,7 @@
      "points": 7
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "f2",
@@ -256,7 +256,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "f3",
@@ -339,7 +339,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "indycar",
@@ -422,7 +422,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "fe",
@@ -505,7 +505,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "sf",
@@ -588,7 +588,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "motogp",
@@ -671,7 +671,7 @@
      "points": 159
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "moto2",
@@ -754,7 +754,7 @@
      "points": 122
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "moto3",
@@ -769,75 +769,75 @@
     {
      "pos": 1,
      "name": "Maximo Quiles",
-     "team": "CFMOTO Gaviota Aspar Team",
+     "team": "CFMOTO Valresa Aspar Team",
      "color": "#ff6600",
-     "points": 417
+     "points": 433
     },
     {
      "pos": 2,
      "name": "David Almansa",
      "team": "Liqui Moly Dynavolt Intact GP",
      "color": "#ff6600",
-     "points": 266
+     "points": 291
     },
     {
      "pos": 3,
      "name": "Alvaro Carpe",
      "team": "Red Bull KTM Ajo",
      "color": "#ff6600",
-     "points": 224
+     "points": 244
     },
     {
      "pos": 4,
      "name": "Brian Uriarte",
      "team": "Red Bull KTM Ajo",
      "color": "#ff6600",
-     "points": 217
+     "points": 230
     },
     {
      "pos": 5,
      "name": "Adrian Fernandez",
      "team": "Leopard Racing",
      "color": "#e4002b",
-     "points": 193
+     "points": 202
     },
     {
      "pos": 6,
-     "name": "Veda Pratama",
-     "team": "Honda Team Asia",
-     "color": "#e4002b",
-     "points": 144
+     "name": "Marco Morelli",
+     "team": "CFMOTO Valresa Aspar Team",
+     "color": "#ff6600",
+     "points": 151
     },
     {
      "pos": 7,
-     "name": "Marco Morelli",
-     "team": "CFMOTO Gaviota Aspar Team",
-     "color": "#ff6600",
-     "points": 141
+     "name": "Veda Pratama",
+     "team": "Honda Team Asia",
+     "color": "#e4002b",
+     "points": 148
     },
     {
      "pos": 8,
+     "name": "Hakim Danish",
+     "team": "AEON Credit - MT Helmets - MSI",
+     "color": "#ff6600",
+     "points": 128
+    },
+    {
+     "pos": 9,
      "name": "Valentin Perrone",
      "team": "Red Bull KTM Tech3",
      "color": "#ff6600",
      "points": 127
     },
     {
-     "pos": 9,
-     "name": "Hakim Danish",
-     "team": "AEON Credit - MT Helmets - MSI",
-     "color": "#ff6600",
-     "points": 125
-    },
-    {
      "pos": 10,
      "name": "Rico Salmela",
      "team": "Red Bull KTM Tech3",
      "color": "#ff6600",
-     "points": 113
+     "points": 124
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "wsbk",
@@ -920,7 +920,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "wec",
@@ -1003,7 +1003,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "wec-m",
@@ -1086,7 +1086,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "imsa",
@@ -1169,7 +1169,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "wrc",
@@ -1252,7 +1252,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "nascar",
@@ -1335,7 +1335,7 @@
      "points": 2306
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "nascar-2",
@@ -1418,7 +1418,7 @@
      "points": 2281
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "nascar-3",
@@ -1501,7 +1501,7 @@
      "points": 2196
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "dtm",
@@ -1584,7 +1584,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "supercars",
@@ -1625,7 +1625,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   },
   {
    "id": "btcc",
@@ -1708,7 +1708,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T02:56:36.419Z"
+   "updated": "2026-11-29T11:46:40.811Z"
   }
  ]
 }
