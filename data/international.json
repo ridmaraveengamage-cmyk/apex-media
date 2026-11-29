@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:39:00.060Z",
+ "updated": "2026-11-29T02:56:33.327Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -149,7 +149,7 @@
  "bySeries": {
   "F1": 15,
   "MotoGP": 15,
-  "Motorsport": 2,
+  "Motorsport": 1,
   "Supercars": 3,
   "DTM": 5,
   "BTCC": 4,
@@ -164,6 +164,96 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "What are the tyre strategy options for the Qatar Grand Prix?",
+   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
+   "source": "Formula1.com",
+   "date": "2026-11-29T02:56:33.327Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
+   "image": null
+  },
+  {
+   "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
+   "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
+   "source": "Formula1.com",
+   "date": "2026-11-29T02:56:33.327Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance.",
+   "image": null
+  },
+  {
+   "title": "What the teams said – Qualifying in Qatar",
+   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
+   "source": "Formula1.com",
+   "date": "2026-11-29T02:56:33.327Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The drivers and teams report back on all the action from final practice and Qualifying at the Lusail International Circuit, ahead of the 2026 Qatar Grand Prix.",
+   "image": null
+  },
+  {
+   "title": "Lindblad reacts to Qatar Qualifying after outpacing a Ferrari",
+   "url": "https://www.formula1.com/en/latest/article/lindblad-explains-what-made-a-big-difference-after-outpacing-a-ferrari-in-qatar-qualifying.9OF0kZXvvc3VUjgjoT8Ji",
+   "source": "Formula1.com",
+   "date": "2026-11-29T02:56:33.327Z",
+   "series": "F1",
+   "result": false,
+   "summary": "It was a solid Qualifying for Racing Bulls at the Qatar Grand Prix, with Arvid Lindblad splitting the Ferrari cars in P8 while Liam Lawson followed in P10.",
+   "image": null
+  },
+  {
+   "title": "Antonelli questions Mercedes’ Qualifying run plan in Qatar",
+   "url": "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
+   "source": "Formula1.com",
+   "date": "2026-11-29T02:56:33.327Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Kimi Antonelli has called for a review of Mercedes’ Qualifying run plan after missing out on pole position to team mate George Russell in Qatar.",
+   "image": null
+  },
+  {
+   "title": "“A bit of a message” – McLaren’s theory on Mercedes’ frightening pace in Qatar",
+   "url": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/",
+   "source": "Motorsport.com",
+   "date": "2026-11-29T01:50:51.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Although it was already clear heading into the race weekend that the Lusail International Circuit would suit Mercedes, several Formula 1 rivals have still been impressed by the extent of its dominance. Kimi Antonelli…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyvMa6/s6/andrea-kimi-antonelli-mercedes.jpg"
+  },
+  {
+   "title": "F1 2026 Qatar GP starting grid after two penalties",
+   "url": "https://www.the-race.com/formula-1/f1-2026-qatar-gp-starting-grid-after-two-penalties/",
+   "source": "The Race",
+   "date": "2026-11-28T22:41:18.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Two drivers who clashed during the previous F1 race in Las Vegas both have grid penalties for the Qatar GP",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456880_HiRes.jpg"
+  },
+  {
+   "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+   "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/",
+   "source": "Motorsport.com",
+   "date": "2026-11-28T21:54:18.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified seventh, a full second off polesitter…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15VXB0/s6/charles-leclerc-ferrari.jpg"
+  },
+  {
+   "title": "“Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell",
+   "url": "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
+   "source": "RaceFans",
+   "date": "2026-11-28T21:39:52.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Pirelli confirmed tyre wear is higher than expected at Losail but is not revising its maximum stint length of 27 laps.",
+   "image": null
+  },
   {
    "title": "Mercedes 'in another category' in Qatar – Norris",
    "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
@@ -205,56 +295,6 @@
    "image": null
   },
   {
-   "title": "Russell hails ‘absolutely brilliant’ Mercedes in Qatar Qualifying",
-   "url": "https://www.formula1.com/en/latest/article/its-been-a-while-russell-hails-absolutely-brilliant-mercedes-in-qatar-qualifying.6hsrn7lA2Dgtuf1CIx45Q4",
-   "source": "Formula1.com",
-   "date": "2026-11-28T21:39:00.060Z",
-   "series": "F1",
-   "result": false,
-   "summary": "George Russell has reacted to his return to pole position during Qualifying for the Qatar Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Russell seizes pole in Qatar ahead of Antonelli and Norris",
-   "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
-   "source": "Formula1.com",
-   "date": "2026-11-28T21:39:00.060Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Mercedes' George Russell will line up in pole position for the Qatar Grand Prix, ahead of team mate Kimi Antonelli and McLaren's Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "Betting mistakes to avoid during the Qatar Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/betting-mistakes-to-avoid-when-watching-the-qatar-grand-prix.71RLWn0uOOlKDJQYpp7rc7",
-   "source": "Formula1.com",
-   "date": "2026-11-28T21:39:00.060Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Safer gambling is important, so we’ve flagged some key areas where you should keep a cool head when betting during Sunday's race in Lusail.",
-   "image": null
-  },
-  {
-   "title": "Stenshorne dominates in Qatar to mark F2’s 250th race",
-   "url": "https://www.formula1.com/en/latest/article/f2-stenshorne-dominates-in-qatar-to-mark-formula-2s-250th-race.5XKHFY9sCurHIGKoobcb73",
-   "source": "Formula1.com",
-   "date": "2026-11-28T21:39:00.060Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Martinius Stenshorne took a commanding victory in the Formula 2 Sprint Race in Qatar.",
-   "image": null
-  },
-  {
-   "title": "Antonelli and Mercedes sweep fastest practice times in Qatar",
-   "url": "https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO",
-   "source": "Formula1.com",
-   "date": "2026-11-28T21:39:00.060Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli and Mercedes claimed a clean sweep of fastest times after topping Free Practice 3 ahead of the Qatar Grand Prix, the World Champion beating team mate George Russell and Max Verstappen.",
-   "image": null
-  },
-  {
    "title": "Winners and losers from F1 2026 Qatar Grand Prix qualifying",
    "url": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/",
    "source": "The Race",
@@ -265,54 +305,14 @@
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/2307248815.jpg"
   },
   {
-   "title": "The repeat weakness bigger than Antonelli’s Mercedes gripe",
-   "url": "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
-   "source": "The Race",
-   "date": "2026-11-28T21:34:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli was frustrated at Mercedes in Qatar GP qualifying - but a repeat weakness cost him dearly.",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457739_HiRes.jpg"
-  },
-  {
-   "title": "Lewis Hamilton says Ferrari searching \"for something that’s invisible” after Qatar GP pace woes",
-   "url": "https://www.crash.net/f1/news/1111366/1/lewis-hamilton-says-ferrari-searching-something-thats-invisible-after-qatar-gp",
-   "source": "Crash.net",
-   "date": "2026-11-28T21:34:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton left puzzled by Ferrari's pace struggles at the Qatar Grand Prix.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200"
-  },
-  {
-   "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
-   "url": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/",
+   "title": "F1 2026 qualifying head-to-head: Qatar GP",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/",
    "source": "Motorsport.com",
-   "date": "2026-11-28T21:17:39.000Z",
+   "date": "2026-11-28T21:36:44.000Z",
    "series": "F1",
    "result": false,
-   "summary": "FIA president Mohammed Ben Sulayem has come under fire after he was spotted asking Mercedes' George Russell and McLaren's Lando Norris whether Qatar was more dangerous to visit than Mexico or Brazil. The exchange took…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10878845-b708-2.jpg"
-  },
-  {
-   "title": "Verstappen points out why Mercedes has dominated in Qatar",
-   "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/",
-   "source": "Autosport",
-   "date": "2026-11-28T21:16:14.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg"
-  },
-  {
-   "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen",
-   "url": "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/",
-   "source": "RaceFans",
-   "date": "2026-11-28T21:14:51.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Isack Hadjar says Red Bull could have qualified higher than the third row of the grid despite out-qualifying his team mate.",
-   "image": null
+   "summary": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying results so that grid penalties don't alter…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea-2.jpg"
   },
   {
    "title": "All you need to know about Marquez's Valencia sprint penalty",
@@ -342,7 +342,7 @@
    "series": "MotoGP",
    "result": false,
    "summary": "MotoGP riders are unhappy with race officials for their handling of the startline issues in the Valencia Grand Prix sprint race, with criticism aimed at the sluggish reaction to the broken red lights, the restart…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQe1mY/s6/marc-marquez-ducati-team-3.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQe1mY/s6/marc-marquez-ducati-team-4.jpg"
   },
   {
    "title": "MotoGP Valencia GP: Full starting grid",
@@ -483,16 +483,6 @@
    "result": false,
    "summary": "KTM's long-serving test rider Dani Pedrosa has exited his role",
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1288264_HiRes.jpg"
-  },
-  {
-   "title": "Social Media: Alonso pays tribute to retiring Moto GP champion Marquez",
-   "url": "https://www.racefans.net/2026/11/27/social-media-alonso-pays-tribute-to-retiring-moto-gp-champion-marquez/",
-   "source": "RaceFans",
-   "date": "2026-11-27T17:59:18.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "\"I’m so lucky to have seen you race\": Alonso on Marquez quitting",
-   "image": null
   },
   {
    "title": "Grasser FIA appeal confirmed as GT3 future comes into focus",
