@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:46:40.811Z",
+ "updated": "2026-11-29T20:22:51.516Z",
  "groups": [
   "Single-seaters",
   "Motorcycles",
@@ -24,63 +24,63 @@
      "name": "Andrea Kimi Antonelli",
      "team": "Mercedes",
      "color": "#27f4d2",
-     "points": 402
+     "points": 427
     },
     {
      "pos": 2,
      "name": "Max Verstappen",
      "team": "Red Bull",
      "color": "#3671c6",
-     "points": 304
+     "points": 316
     },
     {
      "pos": 3,
-     "name": "Lewis Hamilton",
-     "team": "Ferrari",
-     "color": "#e8002d",
-     "points": 267
-    },
-    {
-     "pos": 4,
      "name": "George Russell",
      "team": "Mercedes",
      "color": "#27f4d2",
-     "points": 264
+     "points": 282
+    },
+    {
+     "pos": 4,
+     "name": "Lewis Hamilton",
+     "team": "Ferrari",
+     "color": "#e8002d",
+     "points": 275
     },
     {
      "pos": 5,
      "name": "Lando Norris",
      "team": "McLaren",
      "color": "#ff8000",
-     "points": 264
+     "points": 274
     },
     {
      "pos": 6,
      "name": "Charles Leclerc",
      "team": "Ferrari",
      "color": "#e8002d",
-     "points": 250
+     "points": 256
     },
     {
      "pos": 7,
      "name": "Oscar Piastri",
      "team": "McLaren",
      "color": "#ff8000",
-     "points": 167
+     "points": 182
     },
     {
      "pos": 8,
      "name": "Isack Hadjar",
      "team": "Red Bull",
      "color": "#3671c6",
-     "points": 122
+     "points": 126
     },
     {
      "pos": 9,
      "name": "Liam Lawson",
      "team": "Red Bull",
      "color": "#3671c6",
-     "points": 89
+     "points": 91
     },
     {
      "pos": 10,
@@ -90,7 +90,7 @@
      "points": 52
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "f1-t",
@@ -107,35 +107,35 @@
      "name": "Mercedes",
      "team": "",
      "color": "#27f4d2",
-     "points": 666
+     "points": 709
     },
     {
      "pos": 2,
      "name": "Ferrari",
      "team": "",
      "color": "#e8002d",
-     "points": 517
+     "points": 531
     },
     {
      "pos": 3,
      "name": "Red Bull",
      "team": "",
      "color": "#3671c6",
-     "points": 440
+     "points": 456
     },
     {
      "pos": 4,
      "name": "McLaren",
      "team": "",
      "color": "#ff8000",
-     "points": 431
+     "points": 456
     },
     {
      "pos": 5,
      "name": "RB F1 Team",
      "team": "",
      "color": "#6692ff",
-     "points": 114
+     "points": 116
     },
     {
      "pos": 6,
@@ -156,7 +156,7 @@
      "name": "Audi",
      "team": "",
      "color": "#bb0a30",
-     "points": 28
+     "points": 29
     },
     {
      "pos": 9,
@@ -173,7 +173,7 @@
      "points": 7
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "f2",
@@ -187,36 +187,36 @@
    "rows": [
     {
      "pos": 1,
-     "name": "Rafael Câmara",
-     "points": 207,
+     "name": "Alex Dunne",
+     "points": 219,
      "team": "",
      "color": ""
     },
     {
      "pos": 2,
      "name": "Nikola Tsolov",
-     "points": 205,
+     "points": 213,
      "team": "",
      "color": ""
     },
     {
      "pos": 3,
-     "name": "Alex Dunne",
-     "points": 193,
+     "name": "Rafael Câmara",
+     "points": 207,
      "team": "",
      "color": ""
     },
     {
      "pos": 4,
      "name": "Gabriele Minì",
-     "points": 165,
+     "points": 175,
      "team": "",
      "color": ""
     },
     {
      "pos": 5,
      "name": "Noel León",
-     "points": 139,
+     "points": 157,
      "team": "",
      "color": ""
     },
@@ -237,26 +237,26 @@
     {
      "pos": 8,
      "name": "Joshua Dürksen",
-     "points": 98,
+     "points": 100,
      "team": "",
      "color": ""
     },
     {
      "pos": 9,
-     "name": "Kush Maini",
-     "points": 90,
+     "name": "Laurens van Hoepen",
+     "points": 96,
      "team": "",
      "color": ""
     },
     {
      "pos": 10,
-     "name": "Laurens van Hoepen",
-     "points": 90,
+     "name": "Kush Maini",
+     "points": 94,
      "team": "",
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "f3",
@@ -339,7 +339,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "indycar",
@@ -422,7 +422,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "fe",
@@ -505,7 +505,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "sf",
@@ -588,7 +588,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "motogp",
@@ -605,49 +605,49 @@
      "name": "Marc Marquez",
      "team": "Ducati Lenovo Team",
      "color": "#d40000",
-     "points": 439
+     "points": 459
     },
     {
      "pos": 2,
      "name": "Marco Bezzecchi",
      "team": "Aprilia Racing",
      "color": "#41bfaa",
-     "points": 406
+     "points": 419
     },
     {
      "pos": 3,
      "name": "Jorge Martin",
      "team": "Aprilia Racing",
      "color": "#41bfaa",
-     "points": 405
+     "points": 416
     },
     {
      "pos": 4,
      "name": "Pedro Acosta",
      "team": "Red Bull KTM Factory Racing",
      "color": "#ff6600",
-     "points": 318
+     "points": 334
     },
     {
      "pos": 5,
      "name": "Ai Ogura",
      "team": "SuperFile Trackhouse MotoGP Team",
      "color": "#41bfaa",
-     "points": 315
+     "points": 325
     },
     {
      "pos": 6,
      "name": "Fabio Di Giannantonio",
      "team": "Pertamina Enduro VR46 Racing Team",
      "color": "#d40000",
-     "points": 303
+     "points": 310
     },
     {
      "pos": 7,
      "name": "Raul Fernandez",
      "team": "SuperFile Trackhouse MotoGP Team",
      "color": "#41bfaa",
-     "points": 283
+     "points": 308
     },
     {
      "pos": 8,
@@ -668,10 +668,10 @@
      "name": "Enea Bastianini",
      "team": "Red Bull KTM Tech3",
      "color": "#ff6600",
-     "points": 159
+     "points": 167
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "moto2",
@@ -688,14 +688,14 @@
      "name": "Manuel Gonzalez",
      "team": "LIQUI MOLY Dynavolt Intact GP",
      "color": "#9aa29a",
-     "points": 286.5
+     "points": 302.5
     },
     {
      "pos": 2,
      "name": "Izan Guevara",
      "team": "BLU CRU Pramac Yamaha Moto2",
      "color": "#9aa29a",
-     "points": 282
+     "points": 302
     },
     {
      "pos": 3,
@@ -707,14 +707,14 @@
     {
      "pos": 4,
      "name": "Daniel Holgado",
-     "team": "CFMOTO Power Electronics Aspar Team",
+     "team": "CFMOTO Inde Aspar Team",
      "color": "#9aa29a",
      "points": 225
     },
     {
      "pos": 5,
      "name": "David Alonso",
-     "team": "CFMOTO Power Electronics Aspar Team",
+     "team": "CFMOTO Inde Aspar Team",
      "color": "#9aa29a",
      "points": 217
     },
@@ -723,38 +723,38 @@
      "name": "Senna Agius",
      "team": "LIQUI MOLY Dynavolt Intact GP",
      "color": "#9aa29a",
-     "points": 191
+     "points": 216
     },
     {
      "pos": 7,
      "name": "Filip Salac",
      "team": "OnlyFans American Racing Team",
      "color": "#9aa29a",
-     "points": 162
+     "points": 170
     },
     {
      "pos": 8,
+     "name": "Celestino Vietti",
+     "team": "BETA Tools SpeedRS Team",
+     "color": "#9aa29a",
+     "points": 156
+    },
+    {
+     "pos": 9,
      "name": "Alonso Lopez",
      "team": "ITALJET Gresini Moto2",
      "color": "#9aa29a",
      "points": 154.5
     },
     {
-     "pos": 9,
-     "name": "Celestino Vietti",
-     "team": "BETA Tools SpeedRS Team",
-     "color": "#9aa29a",
-     "points": 146
-    },
-    {
      "pos": 10,
      "name": "Daniel Muñoz",
      "team": "Italtrans Racing Team",
      "color": "#9aa29a",
-     "points": 122
+     "points": 131
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "moto3",
@@ -837,7 +837,7 @@
      "points": 124
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "wsbk",
@@ -920,7 +920,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "wec",
@@ -1003,7 +1003,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "wec-m",
@@ -1086,7 +1086,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "imsa",
@@ -1169,7 +1169,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "wrc",
@@ -1252,7 +1252,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "nascar",
@@ -1335,7 +1335,7 @@
      "points": 2306
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "nascar-2",
@@ -1418,7 +1418,7 @@
      "points": 2281
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "nascar-3",
@@ -1501,7 +1501,7 @@
      "points": 2196
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "dtm",
@@ -1584,7 +1584,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "supercars",
@@ -1598,34 +1598,34 @@
    "rows": [
     {
      "pos": 1,
-     "name": "Matt Payne",
-     "points": 5286,
+     "name": "Broc Feeney (SC)",
+     "points": 5388,
      "team": "",
      "color": ""
     },
     {
      "pos": 2,
+     "name": "Matt Payne",
+     "points": 5345,
+     "team": "",
+     "color": ""
+    },
+    {
+     "pos": 3,
      "name": "Brodie Kostecki",
      "points": 5285,
      "team": "",
      "color": ""
     },
     {
-     "pos": 3,
-     "name": "Broc Feeney (SC)",
-     "points": 5263,
-     "team": "",
-     "color": ""
-    },
-    {
      "pos": 4,
      "name": "Chaz Mostert",
-     "points": 5078,
+     "points": 5128,
      "team": "",
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   },
   {
    "id": "btcc",
@@ -1708,7 +1708,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-11-29T11:46:40.811Z"
+   "updated": "2026-11-29T20:22:51.516Z"
   }
  ]
 }

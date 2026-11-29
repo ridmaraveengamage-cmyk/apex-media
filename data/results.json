@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:46:40.808Z",
+ "updated": "2026-11-29T20:22:51.514Z",
  "status": {
   "F1": "ok",
   "MotoGP": "ok",
@@ -679,25 +679,25 @@
     }
    ],
    "lastRace": {
-    "name": "Las Vegas Grand Prix",
-    "place": "Las Vegas Strip Street Circuit",
-    "date": "2026-11-22",
+    "name": "Qatar Grand Prix",
+    "place": "Lusail International Circuit",
+    "date": "2026-11-29",
     "results": [
      {
       "pos": 1,
-      "name": "Max Verstappen",
-      "team": "Red Bull",
-      "color": "#3671c6",
-      "time": "1:27:39.624",
+      "name": "Andrea Kimi Antonelli",
+      "team": "Mercedes",
+      "color": "#27f4d2",
+      "time": "1:23:58.209",
       "points": 25,
-      "fastest": false
+      "fastest": true
      },
      {
       "pos": 2,
-      "name": "Lando Norris",
-      "team": "McLaren",
-      "color": "#ff8000",
-      "time": "+0.639",
+      "name": "George Russell",
+      "team": "Mercedes",
+      "color": "#27f4d2",
+      "time": "+31.476",
       "points": 18,
       "fastest": false
      },
@@ -706,70 +706,70 @@
       "name": "Oscar Piastri",
       "team": "McLaren",
       "color": "#ff8000",
-      "time": "+1.529",
+      "time": "+33.017",
       "points": 15,
       "fastest": false
      },
      {
       "pos": 4,
-      "name": "Andrea Kimi Antonelli",
-      "team": "Mercedes",
-      "color": "#27f4d2",
-      "time": "+2.574",
+      "name": "Max Verstappen",
+      "team": "Red Bull",
+      "color": "#3671c6",
+      "time": "+34.254",
       "points": 12,
       "fastest": false
      },
      {
       "pos": 5,
-      "name": "Pierre Gasly",
-      "team": "Alpine F1 Team",
-      "color": "#ff87bc",
-      "time": "+2.927",
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "color": "#ff8000",
+      "time": "+39.131",
       "points": 10,
       "fastest": false
      },
      {
       "pos": 6,
-      "name": "Franco Colapinto",
-      "team": "Alpine F1 Team",
-      "color": "#ff87bc",
-      "time": "+7.955",
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "color": "#e8002d",
+      "time": "+57.518",
       "points": 8,
       "fastest": false
      },
      {
       "pos": 7,
-      "name": "Lewis Hamilton",
+      "name": "Charles Leclerc",
       "team": "Ferrari",
       "color": "#e8002d",
-      "time": "+12.795",
+      "time": "+58.001",
       "points": 6,
       "fastest": false
      },
      {
       "pos": 8,
-      "name": "Carlos Sainz",
-      "team": "Williams",
-      "color": "#64c4ff",
-      "time": "+12.938",
+      "name": "Isack Hadjar",
+      "team": "Red Bull",
+      "color": "#3671c6",
+      "time": "+59.323",
       "points": 4,
       "fastest": false
      },
      {
       "pos": 9,
-      "name": "George Russell",
-      "team": "Mercedes",
-      "color": "#27f4d2",
-      "time": "+13.192",
+      "name": "Liam Lawson",
+      "team": "RB F1 Team",
+      "color": "#6692ff",
+      "time": "+22.479",
       "points": 2,
       "fastest": false
      },
      {
       "pos": 10,
-      "name": "Charles Leclerc",
-      "team": "Ferrari",
-      "color": "#e8002d",
-      "time": "+17.554",
+      "name": "Gabriel Bortoleto",
+      "team": "Audi",
+      "color": "#bb0a30",
+      "time": "+27.015",
       "points": 1,
       "fastest": false
      }
@@ -782,63 +782,63 @@
       "name": "Andrea Kimi Antonelli",
       "team": "Mercedes",
       "color": "#27f4d2",
-      "points": 402
+      "points": 427
      },
      {
       "pos": 2,
       "name": "Max Verstappen",
       "team": "Red Bull",
       "color": "#3671c6",
-      "points": 304
+      "points": 316
      },
      {
       "pos": 3,
-      "name": "Lewis Hamilton",
-      "team": "Ferrari",
-      "color": "#e8002d",
-      "points": 267
-     },
-     {
-      "pos": 4,
       "name": "George Russell",
       "team": "Mercedes",
       "color": "#27f4d2",
-      "points": 264
+      "points": 282
+     },
+     {
+      "pos": 4,
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "color": "#e8002d",
+      "points": 275
      },
      {
       "pos": 5,
       "name": "Lando Norris",
       "team": "McLaren",
       "color": "#ff8000",
-      "points": 264
+      "points": 274
      },
      {
       "pos": 6,
       "name": "Charles Leclerc",
       "team": "Ferrari",
       "color": "#e8002d",
-      "points": 250
+      "points": 256
      },
      {
       "pos": 7,
       "name": "Oscar Piastri",
       "team": "McLaren",
       "color": "#ff8000",
-      "points": 167
+      "points": 182
      },
      {
       "pos": 8,
       "name": "Isack Hadjar",
       "team": "Red Bull",
       "color": "#3671c6",
-      "points": 122
+      "points": 126
      },
      {
       "pos": 9,
       "name": "Liam Lawson",
       "team": "Red Bull",
       "color": "#3671c6",
-      "points": 89
+      "points": 91
      },
      {
       "pos": 10,
@@ -854,35 +854,35 @@
       "name": "Mercedes",
       "team": "",
       "color": "#27f4d2",
-      "points": 666
+      "points": 709
      },
      {
       "pos": 2,
       "name": "Ferrari",
       "team": "",
       "color": "#e8002d",
-      "points": 517
+      "points": 531
      },
      {
       "pos": 3,
       "name": "Red Bull",
       "team": "",
       "color": "#3671c6",
-      "points": 440
+      "points": 456
      },
      {
       "pos": 4,
       "name": "McLaren",
       "team": "",
       "color": "#ff8000",
-      "points": 431
+      "points": 456
      },
      {
       "pos": 5,
       "name": "RB F1 Team",
       "team": "",
       "color": "#6692ff",
-      "points": 114
+      "points": 116
      },
      {
       "pos": 6,
@@ -903,7 +903,7 @@
       "name": "Audi",
       "team": "",
       "color": "#bb0a30",
-      "points": 28
+      "points": 29
      },
      {
       "pos": 9,
@@ -1214,49 +1214,49 @@
       "name": "Marc Marquez",
       "team": "Ducati Lenovo Team",
       "color": "#d40000",
-      "points": 439
+      "points": 459
      },
      {
       "pos": 2,
       "name": "Marco Bezzecchi",
       "team": "Aprilia Racing",
       "color": "#41bfaa",
-      "points": 406
+      "points": 419
      },
      {
       "pos": 3,
       "name": "Jorge Martin",
       "team": "Aprilia Racing",
       "color": "#41bfaa",
-      "points": 405
+      "points": 416
      },
      {
       "pos": 4,
       "name": "Pedro Acosta",
       "team": "Red Bull KTM Factory Racing",
       "color": "#ff6600",
-      "points": 318
+      "points": 334
      },
      {
       "pos": 5,
       "name": "Ai Ogura",
       "team": "SuperFile Trackhouse MotoGP Team",
       "color": "#41bfaa",
-      "points": 315
+      "points": 325
      },
      {
       "pos": 6,
       "name": "Fabio Di Giannantonio",
       "team": "Pertamina Enduro VR46 Racing Team",
       "color": "#d40000",
-      "points": 303
+      "points": 310
      },
      {
       "pos": 7,
       "name": "Raul Fernandez",
       "team": "SuperFile Trackhouse MotoGP Team",
       "color": "#41bfaa",
-      "points": 283
+      "points": 308
      },
      {
       "pos": 8,
@@ -1277,7 +1277,7 @@
       "name": "Enea Bastianini",
       "team": "Red Bull KTM Tech3",
       "color": "#ff6600",
-      "points": 159
+      "points": 167
      }
     ]
    }
