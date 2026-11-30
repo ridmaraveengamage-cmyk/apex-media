@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:22:46.268Z",
+ "updated": "2026-11-30T02:08:49.396Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 0
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,6 +148,7 @@
  ],
  "bySeries": {
   "F1": 15,
+  "Motorsport": 1,
   "NASCAR": 15,
   "MotoGP": 15,
   "Supercars": 3,
@@ -164,157 +165,167 @@
  },
  "items": [
   {
-   "title": "Hamilton and Leclerc explain Qatar issues amid ‘painful’ run",
-   "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
+   "title": "All the key moments from the 2026 Qatar Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
    "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
+   "date": "2026-11-30T02:08:49.396Z",
    "series": "F1",
    "result": false,
-   "summary": "Lewis Hamilton and Charles Leclerc ended the Qatar Grand Prix in sixth and seventh respectively, a result that secured P2 for Ferrari in the Constructors' Championship.",
+   "summary": "Mercedes reminded everyone why they were crowned this season’s Teams’ Champions with a superlative performance at the Qatar Grand Prix.",
    "image": null
   },
   {
-   "title": "P3 in Qatar ‘definitely the best we could’ve done’ – Piastri",
-   "url": "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
+   "title": "What the teams said – Race day in Qatar",
+   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
    "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
+   "date": "2026-11-30T02:08:49.396Z",
    "series": "F1",
    "result": false,
-   "summary": "McLaren’s Oscar Piastri maintained his record of finishing on the podium in every Qatar Grand Prix he has competed in.",
+   "summary": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix.",
    "image": null
   },
   {
-   "title": "Red Bull drivers detail damage caused to cars in Qatar GP",
-   "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
+   "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+   "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
    "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
+   "date": "2026-11-30T02:08:49.396Z",
    "series": "F1",
    "result": false,
-   "summary": "Max Verstappen and Isack Hadjar have detailed the damage which both suffered in the early stages of the Qatar Grand Prix, as neither Red Bull driver managed to reach the podium.",
+   "summary": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
    "image": null
   },
   {
-   "title": "Russell reacts to damage ruining Qatar GP victory chances",
-   "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
+   "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
+   "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
    "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
+   "date": "2026-11-30T02:08:49.396Z",
    "series": "F1",
    "result": true,
-   "summary": "After leading in the early stages of the Qatar Grand Prix, George Russell saw his race come undone after picking up damage to his Mercedes.",
+   "summary": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race.",
    "image": null
   },
   {
-   "title": "Antonelli clarifies offer to hand Russell Qatar GP win",
-   "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD",
+   "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+   "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
    "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Although Kimi Antonelli beat George Russell to victory by a considerable margin in Qatar, he had initially been willing to let his team mate overtake him.",
-   "image": null
-  },
-  {
-   "title": "Oscar Piastri is your Qatar GP Driver of the Day",
-   "url": "https://www.formula1.com/en/latest/article/driver-of-the-day-piastri-gets-your-vote-for-podium-finish-in-qatar.3Bu1Yxpfgz5JfsrjBaXTHA",
-   "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
+   "date": "2026-11-30T02:08:49.396Z",
    "series": "F1",
    "result": false,
-   "summary": "Oscar Piastri picks up the Driver of the Day vote for the 2026 Qatar Grand Prix.",
+   "summary": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
    "image": null
   },
   {
-   "title": "Antonelli wins Qatar GP as car damage denies Russell",
-   "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
-   "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Kimi Antonelli came out on top in Qatar as debris and car damage prevented Mercedes team mate George Russell from challenging for victory.",
-   "image": null
-  },
-  {
-   "title": "OFFICIAL GRID: Who starts where for the Qatar Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX",
-   "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The full official starting order for the 2026 Qatar Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Our final Qatar Grand Prix betting predictions",
-   "url": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
-   "source": "Formula1.com",
-   "date": "2026-11-29T20:22:46.268Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
-   "url": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/",
+   "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
+   "url": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/",
    "source": "Motorsport.com",
-   "date": "2026-11-29T20:16:07.000Z",
+   "date": "2026-11-29T23:31:08.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Max Verstappen managed to secure fourth in Formula 1's Qatar Grand Prix, but revealed that he had been carrying significant damage throughout the race at the Lusail International Circuit. \"The problem already started on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBeNE6/s6/max-verstappen-red-bull-racing.jpg"
+   "summary": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-year-old Mercedes team principal Toto…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6Vy7LdVY/s6/toto-wolff-mercedes-a10874994-b705-2.jpg"
   },
   {
-   "title": "Max Verstappen lays bare Red Bull damage at Qatar GP:“Half my car was full of holes”",
-   "url": "https://www.crash.net/f1/news/1111551/1/max-verstappen-lays-bare-red-bull-damage-qatar-gphalf-my-car-was-full-holes",
-   "source": "Crash.net",
-   "date": "2026-11-29T20:13:18.000Z",
+   "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+   "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/",
+   "source": "Autosport",
+   "date": "2026-11-29T22:12:58.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Max Verstappen reveals damage to his Red Bull F1 car after the Qatar Grand Prix.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457868_hires.jpg?width=1200"
+   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg"
   },
   {
-   "title": "Winners and losers from the Qatar GP",
-   "url": "https://www.the-race.com/formula-1/winners-and-losers-from-the-qatar-gp/",
+   "title": "Hamilton says he was stuck in VSC mode after the restart",
+   "url": "https://www.racefans.net/2026/11/29/hamilton-says-he-was-stuck-in-vsc-mode-after-the-restart/",
+   "source": "RaceFans",
+   "date": "2026-11-29T22:11:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton said he lost a position to his team mate because the Virtual Safety Car mode on his car did not cancel when it should have done.",
+   "image": null
+  },
+  {
+   "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car",
+   "url": "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
+   "source": "RaceFans",
+   "date": "2026-11-29T21:59:25.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Russell shows how Lindblad's wing stuck in his car",
+   "image": null
+  },
+  {
+   "title": "What Qatar damage cost Russell and Verstappen",
+   "url": "https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/",
    "source": "The Race",
-   "date": "2026-11-29T20:07:59.000Z",
+   "date": "2026-11-29T21:54:02.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Our winners and losers from the Qatar Grand Prix, where Mercedes had a dominant car but even that wasn't straightforward",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458178_HiRes-1.jpg"
+   "summary": "The extent of the damage to the Mercedes of George Russell and the Red Bull of Max Verstappen has become clear after the Qatar F1 race",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/SI202611290792_hires_jpeg_24bit_rgb.jpg"
   },
   {
-   "title": "How Ferrari’s drivers reacted to Qatar GP team orders after recent tension",
-   "url": "https://www.crash.net/f1/news/1111550/1/how-ferraris-drivers-reacted-qatar-gp-team-orders-after-recent-tension",
+   "title": "Doubts around Stroll's fitness for F1 season finale",
+   "url": "https://www.the-race.com/formula-1/doubts-around-strolls-fitness-for-f1-season-finale/",
+   "source": "The Race",
+   "date": "2026-11-29T21:44:31.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Is Lance Stroll about to miss the final race of the 2026 Formula 1 season for Aston Martin? And who is most likely to replace him?",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456471_HiRes.jpg"
+  },
+  {
+   "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
+   "url": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/",
+   "source": "Motorsport.com",
+   "date": "2026-11-29T21:03:27.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on points, the weekend in Qatar could have…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg"
+  },
+  {
+   "title": "Lance Stroll in doubt for Abu Dhabi GP after back injury forces Qatar retirement",
+   "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
    "source": "Crash.net",
-   "date": "2026-11-29T20:00:00.000Z",
+   "date": "2026-11-29T20:52:29.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Lewis Hamilton and Charles Leclerc have revealed their stance on Ferrari's team orders following their recent on-track clashes",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458070_hires.jpg?width=1200"
+   "summary": "Lance Stroll's participation in the season-ending Abu Dhabi Grand Prix is up in the air.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457821_hires.jpg?width=1200"
   },
   {
-   "title": "Why Kimi Antonelli twice offered to give up Qatar GP win - and George Russell’s response",
-   "url": "https://www.crash.net/f1/news/1111549/1/why-kimi-antonelli-twice-offered-give-qatar-gp-win-and-george-russells-response",
+   "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
+   "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/",
+   "source": "Motorsport.com",
+   "date": "2026-11-29T20:51:09.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead –…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QaEy6/s6/george-russell-mercedes.jpg"
+  },
+  {
+   "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
+   "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/",
+   "source": "Autosport",
+   "date": "2026-11-29T20:49:15.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead –…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg"
+  },
+  {
+   "title": "Lando Norris frustrated as McLaren admit fault over Qatar GP setback",
+   "url": "https://www.crash.net/f1/news/1111552/1/lando-norris-frustrated-mclaren-admit-fault-over-qatar-gp-setback",
    "source": "Crash.net",
-   "date": "2026-11-29T19:16:30.000Z",
+   "date": "2026-11-29T20:40:00.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Kimi Antonelli explains why he was willing to give up victory to Mercedes team-mate George Russell.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458362_hires.jpg?width=1200"
+   "summary": "McLaren has identified a clutch issue behind Lando Norris' poor start in Qatar, raising concerns ahead of the F1 season finale",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458107_hires.jpg?width=1200"
   },
   {
-   "title": "Lewis Hamilton explains ‘crazy’ time loss after bizarre Qatar GP issue",
-   "url": "https://www.crash.net/f1/news/1111547/1/lewis-hamilton-explains-crazy-time-loss-after-bizarre-qatar-gp-issue",
-   "source": "Crash.net",
-   "date": "2026-11-29T19:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton has explained the issues he experienced under Virtual Safety Car conditions during the Qatar Grand Prix",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458110_hires.jpg?width=1200"
-  },
-  {
-   "title": "Kyle Larson credits NASCAR's horsepower response; wants more",
+   "title": "Why Kyle Larson believes NASCAR needs more horsepower and more downforce",
    "url": "https://www.motorsport.com/nascar-cup/news/kyle-larson-credits-nascars-horsepower-response-wants-more/10879183/",
    "source": "Motorsport.com",
    "date": "2026-11-29T18:40:52.000Z",
