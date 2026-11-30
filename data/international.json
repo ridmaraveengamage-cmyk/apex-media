@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:08:49.396Z",
+ "updated": "2026-11-30T12:09:56.807Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,15 +148,15 @@
  ],
  "bySeries": {
   "F1": 15,
-  "Motorsport": 1,
-  "NASCAR": 15,
   "MotoGP": 15,
+  "Motorsport": 2,
+  "WRC": 10,
+  "NASCAR": 15,
   "Supercars": 3,
   "DTM": 5,
   "BTCC": 4,
   "IndyCar": 9,
   "WEC": 15,
-  "WRC": 9,
   "Karting": 12,
   "IMSA": 10,
   "Super Formula": 3,
@@ -165,84 +165,214 @@
  },
  "items": [
   {
-   "title": "All the key moments from the 2026 Qatar Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
+   "title": "Why Bearman believes Haas ‘threw away’ chance for Qatar points",
+   "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW",
    "source": "Formula1.com",
-   "date": "2026-11-30T02:08:49.396Z",
+   "date": "2026-11-30T12:09:56.807Z",
    "series": "F1",
    "result": false,
-   "summary": "Mercedes reminded everyone why they were crowned this season’s Teams’ Champions with a superlative performance at the Qatar Grand Prix.",
+   "summary": "Ollie Bearman has explained how Haas’ strategy in Qatar cost him a place in the top 10.",
    "image": null
   },
   {
-   "title": "What the teams said – Race day in Qatar",
-   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
+   "title": "How an 'unfortunate sequence' hindered Red Bull in Qatar",
+   "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK",
    "source": "Formula1.com",
-   "date": "2026-11-30T02:08:49.396Z",
+   "date": "2026-11-30T12:09:56.807Z",
    "series": "F1",
    "result": false,
-   "summary": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix.",
+   "summary": "Red Bull boss Laurent Mekies has clarified how \"an unfortunate sequence\" during the Qatar Grand Prix impacted both Max Verstappen and Isack Hadjar.",
    "image": null
   },
   {
-   "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
-   "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
+   "title": "TAG Heuer retain Megan Bruce for 2027 F1 ACADEMY season",
+   "url": "https://www.formula1.com/en/latest/article/tag-heuer-retain-megan-bruce-for-2027-f1-academy-season.53BtKd6JXbzETbZzpG96Ho",
    "source": "Formula1.com",
-   "date": "2026-11-30T02:08:49.396Z",
+   "date": "2026-11-30T12:09:56.807Z",
    "series": "F1",
    "result": false,
-   "summary": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
+   "summary": "Megan Bruce will be continuing with TAG Heuer for the 2027 F1 ACADEMY season.",
    "image": null
   },
   {
-   "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
-   "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
+   "title": "Why Stella is ‘encouraged’ ahead of McLaren’s fight with Red Bull",
+   "url": "https://www.formula1.com/en/latest/article/why-stella-is-encouraged-ahead-of-mclarens-championship-showdown-with-red-bull.5kp23twZUrWJh6Ez8FdhOE",
    "source": "Formula1.com",
-   "date": "2026-11-30T02:08:49.396Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race.",
-   "image": null
-  },
-  {
-   "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
-   "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
-   "source": "Formula1.com",
-   "date": "2026-11-30T02:08:49.396Z",
+   "date": "2026-11-30T12:09:56.807Z",
    "series": "F1",
    "result": false,
-   "summary": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
+   "summary": "McLaren drew equal on points with Red Bull at the Qatar Grand Prix, meaning that the two teams will go head-to-head in the fight for P3 at the Abu Dhabi season finale.",
    "image": null
   },
   {
-   "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
-   "url": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/",
+   "title": "Vasseur reacts as Ferrari secure P2 in the Teams' Championship",
+   "url": "https://www.formula1.com/en/latest/article/vasseur-praises-drivers-for-perfect-execution-as-ferrari-secure-p2-in-the-teams-championship.3gMUldNB2c7mZeKMvGBAip",
+   "source": "Formula1.com",
+   "date": "2026-11-30T12:09:56.807Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fred Vasseur has shared his thoughts on the Qatar Grand Prix, which saw Ferrari secure P2 in the Teams' Championship.",
+   "image": null
+  },
+  {
+   "title": "The true cost of Russell's race-losing damage in Qatar",
+   "url": "https://www.formula1.com/en/latest/article/the-true-cost-of-russells-race-losing-damage-in-qatar.1MJUQE9fUOGsCbYJMhSHhU",
+   "source": "Formula1.com",
+   "date": "2026-11-30T12:09:56.807Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Michael Lamonato breaks down the lost lap time after George Russell picked up car damage that hindered his victory chances in Qatar.",
+   "image": null
+  },
+  {
+   "title": "The $10m fight that remains wide open heading into F1 season finale",
+   "url": "https://www.crash.net/f1/news/1111564/1/10m-fight-remains-wide-open-heading-f1-season-finale",
+   "source": "Crash.net",
+   "date": "2026-11-30T12:04:53.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull and McLaren is in a finely-poised battle for third heading into an Abu Dhabi F1 showdown.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458261_hires.jpg?width=1200"
+  },
+  {
+   "title": "MotoGP Valencia test: Full schedule, rider line-up and how to watch",
+   "url": "https://www.motorsport.com/motogp/news/motogp-valencia-test-full-schedule-rider-line-up-and-how-to-watch/10879392/",
    "source": "Motorsport.com",
-   "date": "2026-11-29T23:31:08.000Z",
-   "series": "F1",
+   "date": "2026-11-30T11:45:59.000Z",
+   "series": "MotoGP",
    "result": false,
-   "summary": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-year-old Mercedes team principal Toto…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6Vy7LdVY/s6/toto-wolff-mercedes-a10874994-b705-2.jpg"
+   "summary": "With barely any time to digest the end of the 2026 season and everything that came with it, MotoGP is already preparing to usher in the 2027 campaign, which will bring a major shake-up to the premier class. The…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9ED9MY/s6/marco-bezzecchi-aprilia-racing-2.jpg"
   },
   {
-   "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-   "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/",
-   "source": "Autosport",
-   "date": "2026-11-29T22:12:58.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg"
-  },
-  {
-   "title": "Hamilton says he was stuck in VSC mode after the restart",
-   "url": "https://www.racefans.net/2026/11/29/hamilton-says-he-was-stuck-in-vsc-mode-after-the-restart/",
+   "title": "Spotlight: Wolff criticises “all show, no substance” Cadillac shareholders over sale reports",
+   "url": "https://www.racefans.net/2026/11/30/spotlight-wolff-criticises-all-show-no-substance-cadillac-shareholders-over-sale-reports/",
    "source": "RaceFans",
-   "date": "2026-11-29T22:11:00.000Z",
+   "date": "2026-11-30T11:41:10.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Cadillac sale rumours \"exactly what we didn’t want\" - Wolff",
+   "image": null
+  },
+  {
+   "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
+   "url": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T11:35:03.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Lewis Hamilton said he lost a position to his team mate because the Virtual Safety Car mode on his car did not cancel when it should have done.",
+   "summary": "Fred Vasseur had zero patience for another round of Ferrari drama interrogation on Sunday night. Even after Lewis Hamilton and Charles Leclerc crossed the Losail finish line sixth and seventh 0.483 seconds apart under…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10879345-b704-2.jpg"
+  },
+  {
+   "title": "Wales secures new multi-year deal to host European Rally Championship",
+   "url": "https://www.autosport.com/erc/news/wales-secures-new-multi-year-deal-to-host-european-rally-championship-/10879396/",
+   "source": "Autosport",
+   "date": "2026-11-30T11:26:47.000Z",
+   "series": "WRC",
+   "result": false,
+   "summary": "Wales will continue to host a round of the European Rally Championship next year following the announcement of a seven-round 2027 calendar for the championship’s 75th season. Rali Ceredigion joined the ERC on an initial…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qX5gE46/s6/hayden-paddon-john-kennard-hyu.jpg"
+  },
+  {
+   "title": "Valencia MotoGP rider rankings",
+   "url": "https://www.the-race.com/motogp/valencia-motogp-rider-rankings/",
+   "source": "The Race",
+   "date": "2026-11-30T11:21:13.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The actual racing in the MotoGP 2026 season finale might've been secondary to Marc Marquez's shock retirement - but how high could he get in his last rankings appearance?",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1368756_HiRes.jpg"
+  },
+  {
+   "title": "Who slept best last night: Toto Wolff",
+   "url": "https://www.motorsport.com/f1/news/who-slept-best-last-night-toto-wolff-10879386/10879386/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T11:04:12.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "What an offer! “Let me know if you want me to let him by at the end,” Kimi Antonelli radioed the Mercedes pitwall with 14 laps to go in the Qatar Grand Prix. It took the commentators aback - and probably most viewers…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg"
+  },
+  {
+   "title": "Why Mercedes is on the attack against Cadillac",
+   "url": "https://www.the-race.com/formula-1/why-mercedes-is-on-the-attack-against-cadillac/",
+   "source": "The Race",
+   "date": "2026-11-30T10:56:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Toto Wolff has accused Cadillac's majority owner of being 'all show, no substance' as an old row is revived",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Qatar-Sunday-Thumb-003.jpg"
+  },
+  {
+   "title": "Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
+   "url": "https://www.motorsport.com/f1/news/lance-stroll-in-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879372/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T10:36:37.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmAe1x0/s6/lance-stroll-aston-martin-raci-2.jpg"
+  },
+  {
+   "title": "Lewis Hamilton ‘can’t wait’ for F1 season to end: “I don’t know how I’m still doing this”",
+   "url": "https://www.crash.net/f1/news/1111558/1/lewis-hamilton-cant-wait-f1-season-end-i-dont-know-how-im-still-doing",
+   "source": "Crash.net",
+   "date": "2026-11-30T10:34:12.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton says he is already looking forward to a break from F1.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1456715_hires.jpg?width=1200"
+  },
+  {
+   "title": "Formula 1 “will always be hybrid”, says Domenicali",
+   "url": "https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/",
+   "source": "RaceFans",
+   "date": "2026-11-30T10:26:07.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1 CEO Stefano Domenicali says it will never move away from its combination of combustion and electrical energy.",
    "image": null
+  },
+  {
+   "title": "Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T10:23:24.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari left Losail on Sunday night far off the podium, yet with its primary late-season target locked down. By bringing home sixth and seventh behind Mercedes’ dominant 1–2 - with Lewis Hamilton holding off team-mate…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15V8X0/s6/lewis-hamilton-ferrari-a10879339-b704-2.jpg"
+  },
+  {
+   "title": "Fabio Quartararo’s first Honda for Valencia MotoGP test will be black",
+   "url": "https://www.motorsport.com/motogp/news/fabio-quartararos-first-honda-for-valencia-motogp-test-will-be-black/10879347/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T10:15:47.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Fabio Quartararo will embark on his new MotoGP adventure with Honda on Tuesday, having already been welcomed into the Japanese manufacturer's garage just two hours after the conclusion of Sunday's race in Valencia. If…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3Wv2/s6/fabio-quartararo-honda.jpg"
+  },
+  {
+   "title": "Oscar Piastri's \"unmatched\" humour praised as Qatar GP cooldown room comment goes viral",
+   "url": "https://www.motorsport.com/f1/news/oscar-piastris-unmatched-humour-praised-as-qatar-gp-cooldown-room-comment-goes-viral/10879349/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T10:04:41.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren Formula 1 driver Oscar Piastri's dry sense of humour has gone viral after the Qatar Grand Prix, when he asked Mercedes' Kimi Antonelli and George Russell why they had not taken each other out. Piastri finished…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879349-b706-2.jpg"
+  },
+  {
+   "title": "Winners and losers from MotoGP’s season-ending Valencia GP",
+   "url": "https://www.motorsport.com/motogp/news/winners-and-losers-from-motogps-season-ending-valencia-gp-10879307/10879307/",
+   "source": "Motorsport.com",
+   "date": "2026-11-30T10:04:29.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The 2026 Valencia Grand Prix will always be remembered as the final race of Marc Marquez’s glorious MotoGP career. While Marquez failed to score a victory in either the sprint or the grand prix, he was the spiritual…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxWx2/s6/marc-marquez-ducati-team.jpg"
   },
   {
    "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car",
@@ -253,76 +383,6 @@
    "result": false,
    "summary": "Russell shows how Lindblad's wing stuck in his car",
    "image": null
-  },
-  {
-   "title": "What Qatar damage cost Russell and Verstappen",
-   "url": "https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/",
-   "source": "The Race",
-   "date": "2026-11-29T21:54:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The extent of the damage to the Mercedes of George Russell and the Red Bull of Max Verstappen has become clear after the Qatar F1 race",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/SI202611290792_hires_jpeg_24bit_rgb.jpg"
-  },
-  {
-   "title": "Doubts around Stroll's fitness for F1 season finale",
-   "url": "https://www.the-race.com/formula-1/doubts-around-strolls-fitness-for-f1-season-finale/",
-   "source": "The Race",
-   "date": "2026-11-29T21:44:31.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Is Lance Stroll about to miss the final race of the 2026 Formula 1 season for Aston Martin? And who is most likely to replace him?",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456471_HiRes.jpg"
-  },
-  {
-   "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
-   "url": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/",
-   "source": "Motorsport.com",
-   "date": "2026-11-29T21:03:27.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on points, the weekend in Qatar could have…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg"
-  },
-  {
-   "title": "Lance Stroll in doubt for Abu Dhabi GP after back injury forces Qatar retirement",
-   "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
-   "source": "Crash.net",
-   "date": "2026-11-29T20:52:29.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lance Stroll's participation in the season-ending Abu Dhabi Grand Prix is up in the air.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457821_hires.jpg?width=1200"
-  },
-  {
-   "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/",
-   "source": "Motorsport.com",
-   "date": "2026-11-29T20:51:09.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead –…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QaEy6/s6/george-russell-mercedes.jpg"
-  },
-  {
-   "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-   "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/",
-   "source": "Autosport",
-   "date": "2026-11-29T20:49:15.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead –…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg"
-  },
-  {
-   "title": "Lando Norris frustrated as McLaren admit fault over Qatar GP setback",
-   "url": "https://www.crash.net/f1/news/1111552/1/lando-norris-frustrated-mclaren-admit-fault-over-qatar-gp-setback",
-   "source": "Crash.net",
-   "date": "2026-11-29T20:40:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren has identified a clutch issue behind Lando Norris' poor start in Qatar, raising concerns ahead of the F1 season finale",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458107_hires.jpg?width=1200"
   },
   {
    "title": "Why Kyle Larson believes NASCAR needs more horsepower and more downforce",
@@ -443,46 +503,6 @@
    "result": false,
    "summary": "Max Verstappen and other F1 drivers paid tribute to retiring MotoGP rider Marc Marquez",
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1365396_HiRes.jpg"
-  },
-  {
-   "title": "Marc Marquez to race golden Ducati on MotoGP farewell",
-   "url": "https://www.motorsport.com/motogp/news/marc-marquez-to-race-golden-ducati-on-motogp-farewell/10878923/",
-   "source": "Motorsport.com",
-   "date": "2026-11-29T08:57:40.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marc Marquez has unveiled a special gold livery ahead of his final race as a MotoGP rider in Valencia. The Spaniard will bring his MotoGP career to an end at the Valencia Grand Prix, having announced on Friday that this…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeGg0/s6/marquez-last-divery.jpg"
-  },
-  {
-   "title": "Marc Marquez ahead of MotoGP farewell: ‘Emotions making it difficult to perform’",
-   "url": "https://www.motorsport.com/motogp/news/marc-marquez-ahead-of-motogp-farewell-emotions-making-it-difficult-to-perform/10878809/",
-   "source": "Motorsport.com",
-   "date": "2026-11-29T08:00:02.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marc Marquez has admitted that his emotions are affecting his ability to perform at his best ahead of his final MotoGP race at Valencia. The Spaniard will call time on his glittering career in motorcycle racing at the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eRR6/s6/marc-marquez-ducati-team.jpg"
-  },
-  {
-   "title": "Alex Marquez to miss Valencia GP due to severe bronchospasm",
-   "url": "https://www.motorsport.com/motogp/news/alex-marquez-to-miss-valencia-gp-due-to-severe-bronchospasm/10878905/",
-   "source": "Motorsport.com",
-   "date": "2026-11-29T07:59:13.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Alex Marquez will sit out Sunday’s Valencia Grand Prix after being taken to hospital due to a “severe” case of bronchospasm. The Spaniard had already been reporting fever since practice, with the illness already forcing…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VwBM92/s6/alex-marquez-gresini-racing.jpg"
-  },
-  {
-   "title": "Alex Marquez hospitalised and will miss Marc's final MotoGP race",
-   "url": "https://www.the-race.com/motogp/alex-marquez-hospitalised-and-will-miss-marcs-final-motogp-race/",
-   "source": "The Race",
-   "date": "2026-11-29T07:50:17.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Alex Marquez has been taken to hospital from the Valencia track ahead of the MotoGP 2026 season finale - and will thus miss his brother's final race in the category",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1366199_HiRes.jpg"
   },
   {
    "title": "Supercars Adelaide: Feeney seals title with victory in finale",
