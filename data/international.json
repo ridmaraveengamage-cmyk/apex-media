@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:54:01.256Z",
+ "updated": "2026-12-05T01:41:03.708Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,15 +148,15 @@
  ],
  "bySeries": {
   "F1": 15,
+  "Motorsport": 2,
+  "NASCAR": 15,
   "IMSA": 14,
   "WRC": 11,
-  "NASCAR": 15,
   "MotoGP": 15,
   "Karting": 15,
   "WEC": 13,
   "DTM": 5,
   "Formula E": 10,
-  "Motorsport": 1,
   "IndyCar": 12,
   "Dakar": 3,
   "BTCC": 4,
@@ -164,6 +164,76 @@
   "Super Formula": 3
  },
  "items": [
+  {
+   "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
+   "source": "Formula1.com",
+   "date": "2026-12-05T01:41:03.708Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Our expert betting writers share their top picks for Qualifying at the Yas Marina Circuit.",
+   "image": null
+  },
+  {
+   "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP",
+   "url": "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
+   "source": "RaceFans",
+   "date": "2026-12-05T00:01:00.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Bad-tempered Jeddah race leaves Hamilton and Verstappen tied on points",
+   "image": null
+  },
+  {
+   "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
+   "url": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/",
+   "source": "Motorsport.com",
+   "date": "2026-12-04T22:53:16.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina. In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix, Lando Norris set the benchmark at 1m25.178s…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10880478-b705-2.jpg"
+  },
+  {
+   "title": "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli",
+   "url": "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/",
+   "source": "Motorsport.com",
+   "date": "2026-12-04T22:46:36.000Z",
+   "series": "F1",
+   "result": true,
+   "summary": "After months of fielding awkward questions about Lewis Hamilton and Charles Leclerc trading carbon fibre, Fred Vasseur decided Friday was a good time to remind Mercedes that no title-contending garage stays peaceful for…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10880463-b705-2.jpg"
+  },
+  {
+   "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
+   "url": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/",
+   "source": "Motorsport.com",
+   "date": "2026-12-04T22:02:50.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn - and making it clear who should reach for…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arEdzP2/s6/toto-wolff-mercedes-a10880446-b705-2.jpg"
+  },
+  {
+   "title": "Travis Peterson joins Trackhouse as Director of Vehicle Performance",
+   "url": "https://www.motorsport.com/nascar-cup/news/travis-peterson-joins-trackhouse-as-director-of-vehicle-performance/10880552/",
+   "source": "Motorsport.com",
+   "date": "2026-12-04T20:52:05.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Trackhouse Racing continues to make changes after a difficult 2026 season, where all three cars missed the Chase. Travis Peterson has joined the organization as the Director of Vehicle Performance. Peterson most…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmAmM40/s6/shane-van-gisbergen-trackhouse.jpg"
+  },
+  {
+   "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
+   "url": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/",
+   "source": "Motorsport.com",
+   "date": "2026-12-04T18:59:20.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "It was the biggest question in the Formula 1 paddock in Qatar on Sunday evening: how much of Mercedes’ dominant display in Lusail was track-specific, and how much suggests that the Silver Arrows have genuinely unlocked…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrd9Y/s6/george-russell-mercedes.jpg"
+  },
   {
    "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
    "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
@@ -255,16 +325,6 @@
    "image": null
   },
   {
-   "title": "F2: Slater takes dominant pole in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/f2-slater-takes-dominant-pole-dunne-third-and-tsolov-seventh-in-title-battle.1IaGBRRFmiw1uYua7CA81I",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Freddie Slater secured his first pole position in Formula 2 in dominant fashion on Friday around Yas Marina Circuit.",
-   "image": null
-  },
-  {
    "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
    "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
    "source": "The Race",
@@ -303,46 +363,6 @@
    "result": false,
    "summary": "Brothers Marcus and Hampus Ericsson will share a cockpit for the 65th Rolex 24 At Daytona in January, headline-anchoring TR3 Racing’s return to the IMSA WeatherTech SportsCar Championship. The Swedish siblings will join…",
    "image": "https://cdn-1.motorsport.com/images/amp/YXyK75K6/s6/hampus-and-marcus-ericsson-ind.jpg"
-  },
-  {
-   "title": "Lewis Hamilton reveals why he set up the annual F1 drivers’ dinner",
-   "url": "https://www.crash.net/f1/news/1111957/1/lewis-hamilton-reveals-why-he-set-annual-f1-drivers-dinner",
-   "source": "Crash.net",
-   "date": "2026-12-04T16:53:41.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton sheds light on the annual F1 drivers' dinner in Abu Dhabi.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/1_0.png?width=1200"
-  },
-  {
-   "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
-   "url": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/",
-   "source": "Autosport",
-   "date": "2026-12-04T16:46:36.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg"
-  },
-  {
-   "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
-   "url": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T16:43:31.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "In an otherwise uneventful Formula 1 practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his throttle…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg"
-  },
-  {
-   "title": "Winners and losers from F1 2026 Abu Dhabi GP Friday practice",
-   "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/",
-   "source": "The Race",
-   "date": "2026-12-04T16:37:19.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Our winners and losers from the final Friday of F1 2026 in Abu Dhabi",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459319_HiRes.jpg"
   },
   {
    "title": "Hyundai clarifies i20 N Rally2 kit testing speculation",
@@ -1243,16 +1263,6 @@
    "result": false,
    "summary": "Peugeot’s decision to step away from the World Endurance Championship at the end of 2026 has come as a major surprise. It was one of the first mainstream manufacturers to commit to the new Hypercar regulations, making…",
    "image": "https://cdn-1.motorsport.com/images/amp/2eZx9v3Y/s6/93-peugeot-totalenergies-peuge-2.jpg"
-  },
-  {
-   "title": "Spire returns check to Joe Gibbs Racing; rejects attempt to settle countersuit",
-   "url": "https://www.motorsport.com/nascar-cup/news/spire-returns-check-to-joe-gibbs-racing-rejects-attempt-to-settle-countersuit/10877332/",
-   "source": "Motorsport.com",
-   "date": "2026-11-24T05:09:47.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Spire Motorsports has returned the check for over $100,000 that Joe Gibbs Racing wrote to satisfy a countersuit filed in the ongoing legal matter regarding Chris Gabehart and intellectual property misappropriation…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXRDrBY/s6/image20241015133134.jpg"
   },
   {
    "title": "Nikita Johnson targets Alex Palou’s rookie benchmark with Coyne ahead of 2027 IndyCar debut",
