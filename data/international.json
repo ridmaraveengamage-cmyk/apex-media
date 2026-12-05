@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:41:03.708Z",
+ "updated": "2026-12-05T10:29:21.932Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,11 +148,11 @@
  ],
  "bySeries": {
   "F1": 15,
-  "Motorsport": 2,
-  "NASCAR": 15,
-  "IMSA": 14,
-  "WRC": 11,
   "MotoGP": 15,
+  "NASCAR": 15,
+  "Motorsport": 2,
+  "IMSA": 13,
+  "WRC": 11,
   "Karting": 15,
   "WEC": 13,
   "DTM": 5,
@@ -164,6 +164,166 @@
   "Super Formula": 3
  },
  "items": [
+  {
+   "title": "LIVE COVERAGE: Final practice for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
+   "source": "Formula1.com",
+   "date": "2026-12-05T10:29:21.932Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Live coverage of Saturday's third practice session for the 2026 Abu Dhabi Grand Prix.",
+   "image": null
+  },
+  {
+   "title": "Why Vasseur won't change Ferrari's approach",
+   "url": "https://www.formula1.com/en/latest/article/vasseur-insists-ferrari-wont-change-approach-despite-missing-out-on-2026-title.3YZOX5KvS4zIHzBnopmZl4",
+   "source": "Formula1.com",
+   "date": "2026-12-05T10:29:21.932Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fred Vasseur believes Ferrari are on the right path despite missing out on the 2026 constructors' title, with the team focused on continued improvement.",
+   "image": null
+  },
+  {
+   "title": "Pirelli confirms second intermediate tyre and six slick compounds for 2027 season",
+   "url": "https://www.racefans.net/2026/12/05/pirelli-confirms-second-intermediate-tyre-and-six-slick-compounds-for-2027-season/",
+   "source": "RaceFans",
+   "date": "2026-12-05T10:18:39.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Pirelli will expand its range of Formula 1 tyres from seven different types to nine next year.",
+   "image": null
+  },
+  {
+   "title": "Gary Anderson's verdict on Mercedes' revolving rear wing",
+   "url": "https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/",
+   "source": "The Race",
+   "date": "2026-12-05T10:15:36.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Mercedes finally has its own version of a 'Macarena' revolving F1 rear wing. Gary Anderson inspects its design",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/highlightedcomparison-flap-flip-flop-Mercedes-close-abu-dhabi-1.jpg"
+  },
+  {
+   "title": "McLaren reveals ‘plan in place’ with Red Bull for Gianpiero Lambiase move",
+   "url": "https://www.crash.net/f1/news/1111966/1/mclaren-reveals-plan-place-red-bull-gianpiero-lambiase-move",
+   "source": "Crash.net",
+   "date": "2026-12-05T09:52:28.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren has revealed it has \"a plan\" in place with Red Bull for Gianpiero Lambiase's transition to the team.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/si202607190147.jpg?width=1200"
+  },
+  {
+   "title": "Higher-deg tyres and two intermediates in Pirelli's 2027 F1 range",
+   "url": "https://www.the-race.com/formula-1/higher-degradation-tyres-two-intermediates-pirelli-f1-2027-range/",
+   "source": "The Race",
+   "date": "2026-12-05T09:42:23.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Higher-degradation tyres, a new C6 soft compound, and two intermediates are key changes that Pirelli will introduce in F1 for 2027",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447684_HiRes--1-.jpg"
+  },
+  {
+   "title": "Elon Musk hits back at Lewis Hamilton's criticism of the world's richest people",
+   "url": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/",
+   "source": "Motorsport.com",
+   "date": "2026-12-05T09:31:44.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Tech multi-billionaire Elon Musk has branded Lewis Hamilton \"the hypocrite\" after the seven-time Formula 1 champion criticised the gap between the world's richest people and children going hungry. Hamilton made the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKajpY/s6/lewis-hamilton-ferrari-a10880607-b708-2.jpg"
+  },
+  {
+   "title": "Brad Binder has 'made his peace' with end of MotoGP career",
+   "url": "https://www.motorsport.com/motogp/news/brad-binder-has-made-his-peace-with-end-of-motogp-career/10879384/",
+   "source": "Motorsport.com",
+   "date": "2026-12-05T09:27:38.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "After a disappointing end to his time with KTM in MotoGP, Brad Binder says he is looking forward to moving on to new pastures in the World Superbike Championship. The South African's career in the premier class tailed…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw55Q2/s6/brad-binder-red-bull-ktm-facto.jpg"
+  },
+  {
+   "title": "Lewis Hamilton branded a ‘hypocrite’ by Elon Musk after calling out trillionaire",
+   "url": "https://www.crash.net/f1/news/1111960/1/lewis-hamilton-branded-hypocrite-elon-musk-after-calling-out-trillionaire",
+   "source": "Crash.net",
+   "date": "2026-12-05T09:15:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Elon Musk has hit back at Lewis Hamilton after the Ferrari driver's criticism of the world's first trillionaire.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458663_hires.jpg?width=1200"
+  },
+  {
+   "title": "Pirelli reveals new F1 tyres for 2027",
+   "url": "https://www.crash.net/f1/news/1111959/1/pirelli-reveals-new-f1-tyres-2027",
+   "source": "Crash.net",
+   "date": "2026-12-05T09:15:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Pirelli has unveiled its revised Formula 1 tyre range for the 2027 season, featuring a new slick compound and significant changes to its wet-weather tyres",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1450993_hires.jpg?width=1200"
+  },
+  {
+   "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+   "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/",
+   "source": "Autosport",
+   "date": "2026-12-05T09:11:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg"
+  },
+  {
+   "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+   "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/",
+   "source": "Autosport",
+   "date": "2026-12-05T08:13:28.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program…",
+   "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg"
+  },
+  {
+   "title": "‘They’re little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first",
+   "url": "https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/",
+   "source": "RaceFans",
+   "date": "2026-12-05T07:15:54.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Mercedes team principal Toto Wolff says Formula 1 drivers find it hard to put the team first because they spend their junior careers fighting for themselves.",
+   "image": null
+  },
+  {
+   "title": "Matt Kaulig, Chris Rice silence the skeptic, right now, with Dodge roll out",
+   "url": "https://www.motorsport.com/nascar-cup/news/matt-kaulig-chris-rice-silence-the-skeptic-right-now-with-dodge-roll-out/10880570/",
+   "source": "Motorsport.com",
+   "date": "2026-12-05T06:21:58.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "They keep telling Kaulig Racing that it can’t be done. Matt Kaulig was a sponsor first, putting his LeafFilter Gutter Protection brand on GoFas Racing and TriStar Motorsports cars in 2014 and 2015, ultimately deciding…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJGpY/s6/l-r-matt-kaulig-owner-of-kauli.jpg"
+  },
+  {
+   "title": "Brian Deegan wins Dodge Sno-Brawl late model race at Five Flags Speedway",
+   "url": "https://www.motorsport.com/general/news/brian-deegan-wins-dodge-sno-brawl-late-model-race-at-five-flags-speedway/10880567/",
+   "source": "Motorsport.com",
+   "date": "2026-12-05T03:47:31.000Z",
+   "series": "NASCAR",
+   "result": true,
+   "summary": "After qualifying for the prestigious Snowball Derby, ten late model stock cars with matching Dodge branding went out on track for a 50-lap exhibition race. At the midway break, Dodge unveiled its Dodge Charger SRT as…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBrA16/s6/gettyimages-2308329089.jpg"
+  },
+  {
+   "title": "Dodge unveils 2027 NASCAR Cup Charger SRT",
+   "url": "https://www.motorsport.com/nascar-cup/news/dodge-unveils-2027-nascar-cup-charger/10880555/",
+   "source": "Motorsport.com",
+   "date": "2026-12-05T02:01:23.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Executives from both Dodge and Kaulig Racing have revealed the Charger SRT that will compete in the NASCAR Cup Series in 2027. The covers came off following qualifying for prestigious Snowball Derby Super Late Model…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoXKK0/s6/gettyimages-2308329276-2.jpg"
+  },
   {
    "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
    "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
@@ -205,16 +365,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10880463-b705-2.jpg"
   },
   {
-   "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T22:02:50.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn - and making it clear who should reach for…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEdzP2/s6/toto-wolff-mercedes-a10880446-b705-2.jpg"
-  },
-  {
    "title": "Travis Peterson joins Trackhouse as Director of Vehicle Performance",
    "url": "https://www.motorsport.com/nascar-cup/news/travis-peterson-joins-trackhouse-as-director-of-vehicle-performance/10880552/",
    "source": "Motorsport.com",
@@ -223,116 +373,6 @@
    "result": false,
    "summary": "Trackhouse Racing continues to make changes after a difficult 2026 season, where all three cars missed the Chase. Travis Peterson has joined the organization as the Director of Vehicle Performance. Peterson most…",
    "image": "https://cdn-1.motorsport.com/images/amp/6lmAmM40/s6/shane-van-gisbergen-trackhouse.jpg"
-  },
-  {
-   "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
-   "url": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T18:59:20.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "It was the biggest question in the Formula 1 paddock in Qatar on Sunday evening: how much of Mercedes’ dominant display in Lusail was track-specific, and how much suggests that the Silver Arrows have genuinely unlocked…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrd9Y/s6/george-russell-mercedes.jpg"
-  },
-  {
-   "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
-   "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Team Principal Alan Permane has shared details about the problems Racing Bulls endured throughout FP1 and FP2 in Abu Dhabi.",
-   "image": null
-  },
-  {
-   "title": "What the teams said – Friday in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The drivers and teams report back on all the action from the final Friday of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
-   "url": "https://www.formula1.com/en/latest/article/are-we-set-for-a-mclaren-vs-red-bull-shootout-in-abu-dhabi.1rrRJdgboEw0URChQSjjRt",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com takes a closer look at the data after Friday's track action at the Abu Dhabi Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Hamilton reflects on difficult day for Ferrari in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/weve-got-some-more-performance-to-find-hamilton-reflects-on-difficult-friday-for-ferrari-in-abu-dhabi.2rYF4nC2MEQtP5sHjT1N3o",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton reflected on a difficult Friday for Ferrari in Abu Dhabi as the team looks to find more performance ahead of Saturday’s Qualifying.",
-   "image": null
-  },
-  {
-   "title": "McLaren's pace 'surprised me' in Abu Dhabi practice – Hadjar",
-   "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Isack Hadjar admits that McLaren's pace during Friday practice ahead of the Abu Dhabi Grand Prix \"surprised me\", as Red Bull look to beat their rivals to third in the Constructors' Championship.",
-   "image": null
-  },
-  {
-   "title": "Piastri upbeat as McLaren eye Abu Dhabi pole",
-   "url": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Oscar Piastri was encouraged by McLaren’s pace in Abu Dhabi as Lando Norris topped FP2, with the team hopeful of challenging for pole position.",
-   "image": null
-  },
-  {
-   "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
-   "url": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Mercedes were significantly off the pace set by McLaren and Red Bull during practice in Abu Dhabi, leading George Russell to admit that they had anticipated the lack of performance.",
-   "image": null
-  },
-  {
-   "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2",
-   "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren's Lando Norris returned to the top of the times in the second hour of practice at the Abu Dhabi Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Wolff explains key lessons learned in managing drivers",
-   "url": "https://www.formula1.com/en/latest/article/i-love-ego-if-its-channelled-in-the-right-way-wolff-explains-key-lessons-learned-in-managing-drivers.1Oufo5tQF6MyV1tnsDveFv",
-   "source": "Formula1.com",
-   "date": "2026-12-04T18:54:01.256Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Having gained experience of managing two competitive drivers within a team, Mercedes Team Principal Toto Wolff has shared his reflections on how to deal with such a situation.",
-   "image": null
-  },
-  {
-   "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
-   "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
-   "source": "The Race",
-   "date": "2026-12-04T18:33:22.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Right now, it looks like McLaren and Red Bull will be fighting for the Abu Dhabi GP win. Mercedes and Ferrari have work to do to join them",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459371_HiRes.jpg"
   },
   {
    "title": "GTD Pro champions Verhagen, De Phillippi reunite at newcomer Hanley Motorsports for 2027 IMSA campaign",
@@ -373,16 +413,6 @@
    "result": false,
    "summary": "Hyundai Motorsport has clarified that its new i20 N Rally2 Evo testing this week didn’t feature World Rally Championship Rally1 update kit components. The Korean marque officially unveiled a heavily-revised…",
    "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg"
-  },
-  {
-   "title": "Rick Ware Racing creates new NASCAR O'Reilly team around Carson Ware",
-   "url": "https://www.motorsport.com/nascar-os/news/rick-ware-racing-creates-new-nascar-oreilly-team-around-carson-ware/10880272/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T15:20:02.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Rick Ware Racing is entering the NASCAR O'Reilly Auto Parts Series with a full-time effort in 2027, and Carson Ware (Rick's son) will pilot the No. 15 Chevrolet in a multi-year commitment. The team will also have a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VwpGD2/s6/carsonware.jpg"
   },
   {
    "title": "Marc Marquez: ‘When I won the title, I didn’t want to retire, but I had already made my decision’",
@@ -645,16 +675,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6x7LaOJY/s6/chase1-2.jpg"
   },
   {
-   "title": "Spotlight: Verstappen to enter next month’s Daytona 24 Hours with Juncadella and Gounon",
-   "url": "https://www.racefans.net/2026/12/02/spotlight-verstappen-to-enter-next-months-daytona-24-hours-with-juncadella-and-gounon/",
-   "source": "RaceFans",
-   "date": "2026-12-02T15:28:13.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Verstappen confirms he will enter Daytona 24 Hours",
-   "image": null
-  },
-  {
    "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
    "url": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/",
    "source": "Motorsport.com",
@@ -893,16 +913,6 @@
    "result": false,
    "summary": "Hyundai Motorsport has unveiled the updated i20 N Evo Rally2 car that will form the basis of its continuation in the World Rally Championship, albeit from a customer-racing standpoint. The Korean marque has spent…",
    "image": "https://cdn-1.motorsport.com/images/amp/6lmAek80/s6/hyundai-rally2.jpg"
-  },
-  {
-   "title": "MotoGP Valencia test: Full schedule, rider line-up and how to watch",
-   "url": "https://www.motorsport.com/motogp/news/motogp-valencia-test-full-schedule-rider-line-up-and-how-to-watch/10879392/",
-   "source": "Motorsport.com",
-   "date": "2026-12-01T07:51:02.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "With barely any time to digest the end of the 2026 season and everything that came with it, MotoGP is already preparing to usher in the 2027 campaign, which will bring a major shake-up to the premier class. The…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9ED9MY/s6/marco-bezzecchi-aprilia-racing-2.jpg"
   },
   {
    "title": "Steve O'Donnell had one condition to NASCAR drivers for power increase",
@@ -1165,16 +1175,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6AlvMXGY/s6/robert-virves.jpg"
   },
   {
-   "title": "Lennix Busch tests kart for the first time, okay after \"pretty big\" crash",
-   "url": "https://www.motorsport.com/nascar-cup/news/lennix-busch-tests-race-car-for-first-time-all-smiles-despite-crash/10877574/",
-   "source": "Motorsport.com",
-   "date": "2026-11-25T12:40:03.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Kyle and his wife Samantha Busch made a point of documenting their son Brexton's racing development on YouTube, which has continued even after Kyle's tragic passing earlier this year at the age of 41. Kyle was recently…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbNEG2/s6/kyle-busch-s-son-brexton-busch.jpg"
-  },
-  {
    "title": "Luke Browning reveals hardest aspect of maiden Super Formula season",
    "url": "https://www.motorsport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877640/",
    "source": "Motorsport.com",
@@ -1203,16 +1203,6 @@
    "result": true,
    "summary": "In 2024, the DTM junior programme \"Road to DTM\" was launched - and in 2026, with Finn Wiebelhaus, a winner of the programme made it into the DTM for the first time. The young driver from Hesse impressed in the HRT Ford…",
    "image": "https://cdn-1.motorsport.com/images/amp/725jaW9Y/s6/marco-wittmann-schuetzling-triumphiert-wer-sind-die-road-to-dtm-sieger-2026-26110801.jpg"
-  },
-  {
-   "title": "Joe Gibbs Racing constructs timeline of Chris Gabehart's alleged theft",
-   "url": "https://www.motorsport.com/nascar-cup/news/joe-gibbs-racing-constructs-timeline-of-chris-gabeharts-alleged-theft/10877570/",
-   "source": "Motorsport.com",
-   "date": "2026-11-24T23:12:55.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "While most of the information contained within is familiar to anyone that has followed the entire legal process, Joe Gibbs Racing has now used everything acquired during discovery to construct a timeline to validate its…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vjVe6/s6/gettyimages-2291455874.jpg"
   },
   {
    "title": "IndyCar adds Kansas Speedway to 2027 schedule in joint NASCAR weekend",
