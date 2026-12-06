@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:51:57.541Z",
+ "updated": "2026-12-06T08:42:08.713Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,8 +22,9 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Formula1.com",
@@ -164,6 +165,76 @@
  },
  "items": [
   {
+   "title": "What To Watch For in the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
+   "source": "Formula1.com",
+   "date": "2026-12-06T08:42:08.713Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit.",
+   "image": null
+  },
+  {
+   "title": "Will Max Verstappen help Isack Hadjar to his first F1 victory?",
+   "url": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/",
+   "source": "Motorsport.com",
+   "date": "2026-12-06T08:19:26.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg"
+  },
+  {
+   "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
+   "url": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/",
+   "source": "Autosport",
+   "date": "2026-12-06T08:19:21.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg"
+  },
+  {
+   "title": "McLaren joins Mercedes in criticising rumoured Cadillac F1 sale",
+   "url": "https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale/",
+   "source": "The Race",
+   "date": "2026-12-06T08:07:19.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren has joined Mercedes in criticising the rumoured sale of the Cadillac Formula 1 team's majority shareholding",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1430969_HiRes.jpg"
+  },
+  {
+   "title": "Max Verstappen and Gianpiero Lambiase’s last F1 race: Five of their best radio exchanges",
+   "url": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
+   "source": "Crash.net",
+   "date": "2026-12-06T07:57:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Max Verstappen and Gianpiero Lambiase have provided plenty of F1 radio gold over the years.",
+   "image": "https://www.crash.net/sites/default/files/2026-04/si202411240350.jpg?width=1200"
+  },
+  {
+   "title": "F1 Abu Dhabi Grand Prix: Full starting grid after qualifying",
+   "url": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
+   "source": "Crash.net",
+   "date": "2026-12-06T07:45:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Isack Hadjar starts on pole for the first time in F1 in Abu Dhabi",
+   "image": "https://www.crash.net/sites/default/files/2026-12/si202612040286.jpg?width=1200"
+  },
+  {
+   "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
+   "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
+   "source": "Crash.net",
+   "date": "2026-12-06T07:30:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The final round of the 2026 Formula 1 season takes place at the Abu Dhabi Grand Prix in the United Arab Emirates.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459949_hires.jpg?width=1200"
+  },
+  {
    "title": "Our final Abu Dhabi Grand Prix betting predictions",
    "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
    "source": "Formula1.com",
@@ -181,16 +252,6 @@
    "series": "F1",
    "result": false,
    "summary": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
-   "image": null
-  },
-  {
-   "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
-   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
-   "source": "Formula1.com",
-   "date": "2026-12-06T00:51:57.541Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
    "image": null
   },
   {
@@ -262,66 +323,6 @@
    "result": false,
    "summary": "Lando Norris believes that McLaren were \"just not quick enough\" in Qualifying ahead of the Abu Dhabi Grand Prix, as he and team mate Oscar Piastri are set to start from outside the front two rows.",
    "image": null
-  },
-  {
-   "title": "Hadjar 'was on fire' to grab pole in Abu Dhabi – Verstappen",
-   "url": "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
-   "source": "Formula1.com",
-   "date": "2026-12-05T18:53:32.942Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen admits that Red Bull team mate Isack Hadjar \"was on fire in Qualifying\", as the Frenchman claimed his maiden pole position ahead of the Abu Dhabi Grand Prix.",
-   "image": null
-  },
-  {
-   "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
-   "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/",
-   "source": "Motorsport.com",
-   "date": "2026-12-05T18:35:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval. The car, named FORM1DABUL…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg"
-  },
-  {
-   "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
-   "url": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/",
-   "source": "Motorsport.com",
-   "date": "2026-12-05T18:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht. Six private charter yachts have taken up berths for…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg"
-  },
-  {
-   "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
-   "url": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/",
-   "source": "Autosport",
-   "date": "2026-12-05T17:59:23.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg"
-  },
-  {
-   "title": "The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap",
-   "url": "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/",
-   "source": "The Race",
-   "date": "2026-12-05T17:53:24.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen has been beaten to pole position by his Red Bull team-mate for the first time since early 2023 - so how exactly did Isack Hadjar manage it",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459869_HiRes.jpg"
-  },
-  {
-   "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
-   "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
-   "source": "Crash.net",
-   "date": "2026-12-05T17:24:45.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The final round of the 2026 Formula 1 season takes place at the Abu Dhabi Grand Prix in the United Arab Emirates.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459949_hires.jpg?width=1200"
   },
   {
    "title": "Tony Stewart blasts \"pansy ass\" electric cars in unfiltered interview",
