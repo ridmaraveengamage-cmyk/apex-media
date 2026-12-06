@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:53:32.942Z",
+ "updated": "2026-12-06T00:51:57.541Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -148,10 +148,9 @@
  ],
  "bySeries": {
   "F1": 15,
+  "IMSA": 11,
   "NASCAR": 15,
   "MotoGP": 15,
-  "Motorsport": 2,
-  "IMSA": 11,
   "WEC": 14,
   "IndyCar": 13,
   "WRC": 11,
@@ -164,6 +163,56 @@
   "Super Formula": 3
  },
  "items": [
+  {
+   "title": "Our final Abu Dhabi Grand Prix betting predictions",
+   "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
+   "source": "Formula1.com",
+   "date": "2026-12-06T00:51:57.541Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Our expert betting writers bring you their final predictions and latest odds before the Abu Dhabi Grand Prix.",
+   "image": null
+  },
+  {
+   "title": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
+   "url": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
+   "source": "Formula1.com",
+   "date": "2026-12-06T00:51:57.541Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
+   "image": null
+  },
+  {
+   "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
+   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
+   "source": "Formula1.com",
+   "date": "2026-12-06T00:51:57.541Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
+   "image": null
+  },
+  {
+   "title": "Porsche Penske Motorsport targets IMSA GTP title return with revised 2027 lineup",
+   "url": "https://www.motorsport.com/imsa/news/porsche-penske-motorsport-targets-imsa-gtp-title-return-with-revised-2027-lineup/10880844/",
+   "source": "Motorsport.com",
+   "date": "2026-12-05T22:18:35.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Porsche Penske Motorsport has finalized its driver pairings for the 2027 IMSA WeatherTech SportsCar Championship, pairing Felipe Nasr with Julien Andlauer in the #7 Porsche 963 and Kevin Estre with Laurin Heinrich in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXRVaBY/s6/6-porsche-penske-motorsport-po.jpg"
+  },
+  {
+   "title": "Three factors behind F1's Abu Dhabi pecking order shake-up",
+   "url": "https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/",
+   "source": "The Race",
+   "date": "2026-12-05T19:39:47.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Why did McLaren fade after a strong Friday in Abu Dhabi? How did Mercedes improve and did Ferrari make an under-the-radar step?",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459835_HiRes.jpg"
+  },
   {
    "title": "What the teams said – Qualifying in Abu Dhabi",
    "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
@@ -192,16 +241,6 @@
    "series": "F1",
    "result": false,
    "summary": "There was disappointment for Gabriel Bortoleto during Qualifying at the Abu Dhabi Grand Prix, with the Audi driver experiencing an issue on his car in Q2.",
-   "image": null
-  },
-  {
-   "title": "What To Watch For in the Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
-   "source": "Formula1.com",
-   "date": "2026-12-05T18:53:32.942Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit.",
    "image": null
   },
   {
@@ -235,36 +274,6 @@
    "image": null
   },
   {
-   "title": "‘There’s no way we could have predicted this’ – Russell",
-   "url": "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh",
-   "source": "Formula1.com",
-   "date": "2026-12-05T18:53:32.942Z",
-   "series": "F1",
-   "result": false,
-   "summary": "George Russell was thrilled to secure P3 on the grid for the Abu Dhabi Grand Prix, marking a step forward for Mercedes from their form earlier in the weekend.",
-   "image": null
-  },
-  {
-   "title": "Antonelli praises Mercedes turnaround in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC",
-   "source": "Formula1.com",
-   "date": "2026-12-05T18:53:32.942Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli praised Mercedes’ progress following a difficult Friday in Abu Dhabi as he secured second on the grid for the final race of 2026.",
-   "image": null
-  },
-  {
-   "title": "Betting mistakes to avoid at the Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/betting-mistakes-to-avoid-while-watching-the-abu-dhabi-grand-prix.3GtxWEmfWQ0zoafSLbIBAG",
-   "source": "Formula1.com",
-   "date": "2026-12-05T18:53:32.942Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Safer gambling is important, so we’ve flagged some key areas where you should keep a cool head when betting during Sunday's race at the Yas Marina Circuit.",
-   "image": null
-  },
-  {
    "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
    "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/",
    "source": "Motorsport.com",
@@ -295,7 +304,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg"
   },
   {
-   "title": "The key details behind Hadjar's Verstappen-beating Abu Dhabi pole lap",
+   "title": "The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap",
    "url": "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/",
    "source": "The Race",
    "date": "2026-12-05T17:53:24.000Z",
@@ -305,14 +314,14 @@
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459869_HiRes.jpg"
   },
   {
-   "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap",
-   "url": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
-   "source": "RaceFans",
-   "date": "2026-12-05T17:46:39.000Z",
+   "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
+   "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
+   "source": "Crash.net",
+   "date": "2026-12-05T17:24:45.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Andrea Kimi Antonelli says he lost time on his final flying lap in qualifying because of the mistake his team mate made in front of him.",
-   "image": null
+   "summary": "The final round of the 2026 Formula 1 season takes place at the Abu Dhabi Grand Prix in the United Arab Emirates.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459949_hires.jpg?width=1200"
   },
   {
    "title": "Tony Stewart blasts \"pansy ass\" electric cars in unfiltered interview",
@@ -333,16 +342,6 @@
    "result": false,
    "summary": "The joy Fabio Quartararo experienced on Tuesday at the MotoGP’s Valencia test, where he was fastest on his factory Honda debut, was overshadowed by bad news from his Andorran home, which was broken into over the…",
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw5bl2/s6/fabio-quartararo-yamaha-factor-2.jpg"
-  },
-  {
-   "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident",
-   "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
-   "source": "RaceFans",
-   "date": "2026-12-05T13:14:50.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Stroll's \"potentially dangerous\" act got a lenient penalty",
-   "image": null
   },
   {
    "title": "Why Fernandez doesn't want to compare MotoGP's new 850cc bikes with 1000cc machines",
@@ -393,16 +392,6 @@
    "result": false,
    "summary": "Executives from both Dodge and Kaulig Racing have revealed the Charger SRT that will compete in the NASCAR Cup Series in 2027. The covers came off following qualifying for prestigious Snowball Derby Super Late Model…",
    "image": "https://cdn-1.motorsport.com/images/amp/27NoXKK0/s6/gettyimages-2308329276-2.jpg"
-  },
-  {
-   "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP",
-   "url": "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
-   "source": "RaceFans",
-   "date": "2026-12-05T00:01:00.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Bad-tempered Jeddah race leaves Hamilton and Verstappen tied",
-   "image": null
   },
   {
    "title": "Travis Peterson joins Trackhouse as Director of Vehicle Performance",
@@ -1263,16 +1252,6 @@
    "result": false,
    "summary": "Nikita Johnson is using Alex Palou’s 2020 rookie run with Dale Coyne Racing as the exact benchmark for his own IndyCar Series debut next season. Before Palou became a five-time IndyCar champion with Chip Ganassi Racing…",
    "image": "https://cdn-1.motorsport.com/images/amp/6AlvMq1Y/s6/nikita-johnson-barber-motorspo-3.jpg"
-  },
-  {
-   "title": "Tsunami RT announces 2027 IMSA Michelin Endurance Cup entry in GTD",
-   "url": "https://www.motorsport.com/imsa/news/tsunami-rt-announces-2027-imsa-michelin-endurance-cup-entry-in-gtd/10877265/",
-   "source": "Motorsport.com",
-   "date": "2026-11-23T16:42:26.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "San Marino-based racing team Tsunami RT will make its IMSA debut in 2027, entering a Porsche 911 GT3 R (992) in the Grand Touring Daytona (GTD) class for all five rounds of the IMSA Michelin Endurance Cup. The team’s…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0k7Wkpl0/s6/79-tsunami-rt-porsche-911-gt3-.jpg"
   },
   {
    "title": "All manufacturers to have exited WEC Hypercar or IMSA GTP since 2021",
