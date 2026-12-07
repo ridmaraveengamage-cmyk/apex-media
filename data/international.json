@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:03:54.234Z",
+ "updated": "2026-12-07T07:49:27.739Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,8 +148,9 @@
  ],
  "bySeries": {
   "F1": 15,
-  "F2 / F3": 3,
-  "Motorsport": 1,
+  "Super Formula": 4,
+  "Motorsport": 2,
+  "F2 / F3": 2,
   "WRC": 12,
   "IMSA": 11,
   "NASCAR": 15,
@@ -161,10 +162,69 @@
   "Formula E": 9,
   "Dakar": 3,
   "BTCC": 4,
-  "Supercars": 3,
-  "Super Formula": 3
+  "Supercars": 3
  },
  "items": [
+  {
+   "title": "P7 in standings 'best possible way to sign off' – Bearman",
+   "url": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
+   "source": "Formula1.com",
+   "date": "2026-12-07T07:49:27.739Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
+   "image": null
+  },
+  {
+   "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
+   "source": "Formula1.com",
+   "date": "2026-12-07T07:49:27.739Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix.",
+   "image": null
+  },
+  {
+   "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
+   "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
+   "source": "Formula1.com",
+   "date": "2026-12-07T07:49:27.739Z",
+   "series": "F1",
+   "result": false,
+   "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
+   "image": null
+  },
+  {
+   "title": "Sainz surprised F1 drivers are skipping Abu Dhabi test",
+   "url": "https://www.the-race.com/formula-1/sainz-surprised-f1-drivers-are-skipping-abu-dhabi-test/",
+   "source": "The Race",
+   "date": "2026-12-07T07:26:37.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Carlos Sainz is surprised how many race drivers are skipping F1's post-season Abu Dhabi test, with Max Verstappen saying \"absolutely not\" to the chance",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459289_HiRes.jpg"
+  },
+  {
+   "title": "Leclerc says he never ‘noticed so much fuss around Ferrari’ before 2026",
+   "url": "https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/",
+   "source": "RaceFans",
+   "date": "2026-12-07T07:15:56.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Charles Leclerc says the media attention around Ferrari has been unusually high this season, following his clashes with Lewis Hamilton.",
+   "image": null
+  },
+  {
+   "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
+   "url": "https://www.autosport.com/super-formula/news/iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881158/",
+   "source": "Autosport",
+   "date": "2026-12-07T04:14:57.000Z",
+   "series": "Super Formula",
+   "result": false,
+   "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg"
+  },
   {
    "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
    "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
@@ -246,6 +306,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg"
   },
   {
+   "title": "Podcast: How McLaren lost to Red Bull twice in Abu Dhabi",
+   "url": "https://www.the-race.com/all/podcast-how-mclaren-lost-to-red-bull-twice-in-abu-dhabi/",
+   "source": "The Race",
+   "date": "2026-12-06T23:37:00.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Edd Straw is joined by Jon Noble and Samarth Kanal to review the final race of 2026 in Abu Dhabi in The Race F1 Podcast",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460637_HiRes-1.jpg"
+  },
+  {
    "title": "Our verdict on McLaren's $10million-losing penalty",
    "url": "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/",
    "source": "The Race",
@@ -266,36 +336,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg"
   },
   {
-   "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
-   "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/",
-   "source": "Motorsport.com",
-   "date": "2026-12-06T20:15:32.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms. Lewis Hamilton and Charles Leclerc crossed the line sixth and seventh at Sunday’s Abu Dhabi Grand Prix -…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg"
-  },
-  {
-   "title": "McLaren weighing up challenging costly Norris penalty",
-   "url": "https://www.the-race.com/formula-1/mclaren-weighs-up-challenging-lando-norris-f1-abu-dhabi-penalty/",
-   "source": "The Race",
-   "date": "2026-12-06T20:10:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren will explore the possibility of requesting a right of review of the decision that cost it third place in F1's constructors' championship",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460631_HiRes-1.jpg"
-  },
-  {
-   "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
-   "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/",
-   "source": "Motorsport.com",
-   "date": "2026-12-06T19:04:46.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang. The Yas…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg"
-  },
-  {
    "title": "Social Media: Taponen’s fire causes red flag in Formula 2 finale",
    "url": "https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/",
    "source": "RaceFans",
@@ -303,26 +343,6 @@
    "series": "F2 / F3",
    "result": false,
    "summary": "Marshal gets a shock as F2 car goes up in flames during final race",
-   "image": null
-  },
-  {
-   "title": "Piastri suspects late pit stop cost him best chance to win",
-   "url": "https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/",
-   "source": "RaceFans",
-   "date": "2026-12-06T18:32:49.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Oscar Piastri says pitting a lap earlier than he did would have been \"quite helpful\" in his efforts to keep Max Verstappen behind.",
-   "image": null
-  },
-  {
-   "title": "Verstappen is “very happy that I never have to drive this car again”",
-   "url": "https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/",
-   "source": "RaceFans",
-   "date": "2026-12-06T18:05:26.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen says \"I'm not touching this car ever again\" and told Red Bull he won't take part in post-season testing.",
    "image": null
   },
   {
@@ -354,16 +374,6 @@
    "result": true,
    "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite…",
    "image": "https://cdn-1.motorsport.com/images/amp/2Qed11O2/s6/alexander-dunne-rodin-motorspo-2.jpg"
-  },
-  {
-   "title": "Former McLaren junior Dunne wins Formula 2 title on first lap as Tsolov crashes out",
-   "url": "https://www.racefans.net/2026/12/06/former-mclaren-junior-dunne-wins-formula-2-title-on-first-lap-as-tsolov-crashes-out/",
-   "source": "RaceFans",
-   "date": "2026-12-06T09:52:15.000Z",
-   "series": "F2 / F3",
-   "result": true,
-   "summary": "Former McLaren junior driver Alex Dunne overturned a 59-point deficit to beat Red Bull's Nikola Tsolov to the Formula 2 title.",
-   "image": null
   },
   {
    "title": "Porsche Penske Motorsport targets IMSA GTP title return with revised 2027 lineup",
