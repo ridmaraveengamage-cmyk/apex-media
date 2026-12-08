@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:41:51.565Z",
+ "updated": "2026-12-08T07:32:05.845Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -147,24 +147,54 @@
   }
  ],
  "bySeries": {
+  "Supercars": 4,
   "F1": 15,
-  "IMSA": 12,
   "NASCAR": 15,
-  "Motorsport": 2,
+  "IMSA": 12,
+  "Motorsport": 1,
   "MotoGP": 15,
   "Karting": 15,
   "DTM": 6,
   "WEC": 13,
   "Super Formula": 4,
-  "F2 / F3": 2,
   "WRC": 12,
+  "F2 / F3": 1,
   "IndyCar": 12,
   "Formula E": 6,
   "Dakar": 3,
-  "BTCC": 4,
-  "Supercars": 3
+  "BTCC": 4
  },
  "items": [
+  {
+   "title": "Valentino Rossi announces Bathurst 12 Hour return for 2027",
+   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/valentino-rossi-announces-bathurst-12-hour-return-for-2027/10881403/",
+   "source": "Motorsport.com",
+   "date": "2026-12-08T07:28:02.000Z",
+   "series": "Supercars",
+   "result": false,
+   "summary": "Valentino Rossi has announced his participation in the 2027 Bathurst 12 Hour, which will kick off the 2027 Intercontinental GT Challenge season on 12-14 February. While the organisers of the Mount Panorama event are…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQg8m0/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
+  },
+  {
+   "title": "All 11 F1 teams join forces for London Marathon charity effort",
+   "url": "https://www.the-race.com/extra/all-11-f1-teams-join-forces-for-london-marathon-charity-effort/",
+   "source": "The Race",
+   "date": "2026-12-08T06:00:23.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1, the FIA and all 11 teams will join forces for a charity fundraising effort at the 2027 London Marathon",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Grand-Prix-Trust_Racing-Rivals-Running-Together3-1.jpg"
+  },
+  {
+   "title": "From Crown Vics to Cup dreams: Cleetus McFarland's NASCAR push",
+   "url": "https://www.motorsport.com/nascar-cup/news/from-crown-vics-to-cup-dreams-cleetus-mcfarlands-nascar-push/10881386/",
+   "source": "Motorsport.com",
+   "date": "2026-12-07T23:38:41.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "NASCAR and Cleetus McFarland appear to be going all in on each other. The popular YouTuber, whose government name is Garrett Mitchell, is all over the stock-car-adjacent internet these days. The past month alone has…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyK9qNY/s6/carson-hocevar-and-cleetus-mcf.jpg"
+  },
   {
    "title": "Gasly keen to make ‘big jump forward’ with Alpine",
    "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
@@ -376,16 +406,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2dEo1bDY/s6/120-wright-motorsports-porsche.jpg"
   },
   {
-   "title": "Everything we learned from F1's 2026 Abu Dhabi Grand Prix",
-   "url": "https://www.the-race.com/formula-1/everything-we-learned-from-f1s-2026-abu-dhabi-grand-prix/",
-   "source": "The Race",
-   "date": "2026-12-07T16:35:33.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1 2026 ended with head-scratching for some and a big turnaround from the start of the season",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460390_HiRes.jpg"
-  },
-  {
    "title": "BMW and Porsche issue clear commitment to motorsport after Stellantis exit",
    "url": "https://www.motorsport.com/wec/news/bmw-and-porsche-issue-clear-commitment-to-motorsport-after-stellantis-exit/10881185/",
    "source": "Motorsport.com",
@@ -446,16 +466,6 @@
    "image": null
   },
   {
-   "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team",
-   "url": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/",
-   "source": "RaceFans",
-   "date": "2026-12-07T11:49:50.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Krack leaves Aston Martin after five years for \"new challenges\"",
-   "image": null
-  },
-  {
    "title": "Porsche extends Preining deal as 2027 driver line-up leaves questions",
    "url": "https://www.motorsport.com/dtm/news/porsche-extends-preining-deal-as-2027-driver-line-up-leaves-questions/10880842/",
    "source": "Motorsport.com",
@@ -494,16 +504,6 @@
    "result": false,
    "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…",
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg"
-  },
-  {
-   "title": "Social Media: Taponen’s fire causes red flag in Formula 2 finale",
-   "url": "https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/",
-   "source": "RaceFans",
-   "date": "2026-12-06T18:38:07.000Z",
-   "series": "F2 / F3",
-   "result": false,
-   "summary": "Marshal gets a shock as F2 car goes up in flames during final race",
-   "image": null
   },
   {
    "title": "Rovanpera victorious on rallying return, Pajari crashes after 'fans' throw snow on road",
@@ -1074,16 +1074,6 @@
    "result": false,
    "summary": "In giving Cup Series drivers the horsepower boost in 2027 that they have wanted back for nearly a decade, NASCAR CEO Steve O’Donnell had one condition. We’re in this together A year after increasing the horsepower on…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjgwvY/s6/7sk6f6ptabn7vb55x5sq7x34jq.jpg"
-  },
-  {
-   "title": "Kevin Harvick offers retirement advice to Denny Hamlin",
-   "url": "https://www.motorsport.com/nascar-cup/news/kevin-harvick-offers-retirement-advice-to-denny-hamlin-/10879525/",
-   "source": "Motorsport.com",
-   "date": "2026-11-30T20:54:53.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "From recent experience, and an observation, Kevin Harvick has one bit of NASCAR Cup Series retirement advice to give. When you retire, stay retire “I mean that’s why I did it the way I did,” said Harvick on his…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vwd892/s6/denny-hamlin-no-11-joe-gibbs-r.jpg"
   },
   {
    "title": "RAFA Racing Team and Velocity Racing Launch Fast Track Program with $210,000 in Driver Scholarships",
