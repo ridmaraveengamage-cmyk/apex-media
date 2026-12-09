@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:39:51.254Z",
+ "updated": "2026-12-09T18:46:52.122Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,72 +148,332 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IndyCar": 15,
   "NASCAR": 15,
-  "Karting": 15,
-  "IMSA": 11,
+  "IMSA": 10,
   "MotoGP": 15,
-  "Motorsport": 3,
-  "WEC": 13,
-  "F2 / F3": 2,
-  "Super Formula": 6,
-  "Supercars": 4,
-  "DTM": 6,
+  "Karting": 15,
+  "Motorsport": 5,
+  "Formula E": 5,
+  "WEC": 14,
+  "DTM": 7,
+  "IndyCar": 15,
+  "Dakar": 3,
+  "F2 / F3": 1,
+  "Super Formula": 5,
   "WRC": 11,
-  "Formula E": 6,
-  "Dakar": 2,
-  "BTCC": 4
+  "BTCC": 4,
+  "Supercars": 3
  },
  "items": [
   {
-   "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+   "title": "The 5 drivers who could win the 2027 F1 title",
+   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
    "source": "Formula1.com",
-   "date": "2026-12-09T04:39:51.254Z",
+   "date": "2026-12-09T18:46:52.122Z",
    "series": "F1",
    "result": false,
-   "summary": "",
+   "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
    "image": null
   },
   {
-   "title": "Gasly keen to make ‘big jump forward’ with Alpine",
-   "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
+   "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
+   "url": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
    "source": "Formula1.com",
-   "date": "2026-12-09T04:39:51.254Z",
+   "date": "2026-12-09T18:46:52.122Z",
    "series": "F1",
    "result": false,
-   "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish.",
+   "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season.",
    "image": null
   },
   {
-   "title": "Kim Kardashian, Matt Damon and Neymar: the stars at F1’s Abu Dhabi finale",
-   "url": "https://www.motorsport.com/culture/news/kim-kardashian-matt-damon-and-neymar-the-stars-at-f1s-abu-dhabi-finale/10881472/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T00:53:42.000Z",
+   "title": "Official race start times for 2027 F1 season confirmed",
+   "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+   "source": "Formula1.com",
+   "date": "2026-12-09T18:46:52.122Z",
    "series": "F1",
    "result": false,
-   "summary": "Max Verstappen may have stolen the on-track headlines with a penultimate-lap comeback victory at Sunday’s 2026 Abu Dhabi Grand Prix, but Yas Marina’s paddock delivered just as much star power off the asphalt. Leading…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BOVE2/s6/oscar-piastri-mclaren-max-vers-a10881472-b708-2.jpg"
+   "summary": "Formula 1 has announced its race start times for the 2027 season.",
+   "image": null
   },
   {
-   "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
-   "url": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T00:47:29.000Z",
+   "title": "Perez and Bottas reflect on Cadillac ‘journey’ in first year",
+   "url": "https://www.formula1.com/en/latest/article/its-been-a-journey-perez-and-bottas-reflect-on-first-season-for-cadillac-and-the-big-step-expected-in-2027.5WTJlgIWNkzg2h5kNFzMqf",
+   "source": "Formula1.com",
+   "date": "2026-12-09T18:46:52.122Z",
    "series": "F1",
    "result": false,
-   "summary": "Twelve months ago, Maranello belonged unmistakably to Charles Leclerc. By the chequered flag of the 2026 Abu Dhabi Grand Prix, the balance of power inside Ferrari looked very different. Debating which driver enters the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881539-b704-2.jpg"
+   "summary": "At the end of Cadillac's maiden season in Formula 1, Sergio Perez and Valtteri Bottas have given their take on how the campaign unfolded.",
+   "image": null
   },
   {
-   "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
-   "url": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T00:38:20.000Z",
+   "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+   "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/",
+   "source": "Autosport",
+   "date": "2026-12-09T17:25:41.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday. When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of new C5 softs, he rejoined sixth on the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBrV16/s6/max-verstappen-red-bull-racing-a10881537-b707-2.jpg"
+   "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg"
+  },
+  {
+   "title": "FIA to hear McLaren’s request to review Norris’s penalty on Friday",
+   "url": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
+   "source": "RaceFans",
+   "date": "2026-12-09T17:05:54.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren's bid to overturn Lando Norris's Abu Dhabi Grand Prix penalty will be heard on Friday.",
+   "image": null
+  },
+  {
+   "title": "Championship-winning crew chief Jim Pohlman joins Viking Motorsports for 2027",
+   "url": "https://www.motorsport.com/nascar-os/news/championship-winning-crew-chief-jim-pohlman-joins-viking-motorsports-for-2027/10881841/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T16:59:45.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Viking Motorsports made a big hire this week as they nabbed Jim Pohlman, a crew chief with extensive experience and even a championship, winning the 2024 NASCAR O'Reilly Auto Parts Series crown with Justin Allgaier…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24vxrQq6/s6/jr-motorsports-crew-chief-jame.jpg"
+  },
+  {
+   "title": "Richard Childress Racing reveals 2027 NASCAR crew chief lineup",
+   "url": "https://www.motorsport.com/nascar-cup/news/richard-childress-racing-announces-2027-crew-chief-lineup/10881839/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T16:51:42.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Richard Childress Racing's 2027 NASCAR Cup lineup will continue with Austin Dillon and Austin Hill, while their NASCAR O'Reilly Auto Parts Series program will look very different with Carson Brown and Chander Smith as…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoo3eY/s6/austin-dillon-richard-childres.jpg"
+  },
+  {
+   "title": "What gives Fernando Alonso cause for optimism in 2027?",
+   "url": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T16:44:09.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "When Fernando Alonso stepped out of his AMR26 at the end of Formula 1's Abu Dhabi Grand Prix, having finished 16th, he showed no signs of relief or pleasure at actually seeing the chequered flag. This was only the sixth…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r-2.jpg"
+  },
+  {
+   "title": "Lionel announces the top-selling NASCAR diecasts of 2026",
+   "url": "https://www.motorsport.com/nascar-cup/news/lionel-announces-the-top-selling-nascar-diecasts-of-2026/10881830/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T16:32:25.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Lionel has announced the ten best-selling diecasts from the 2026 NASCAR season, with some interesting names making the list. In 2025, Justin Allgaier's No. 40 JR Motorsports entry from the Earnhardt-led team's NASCAR…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqABDR6/s6/carson-hocevar-spire-motorspor.jpg"
+  },
+  {
+   "title": "Max Verstappen unveils Rolex 24 at Daytona livery",
+   "url": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T16:18:21.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Max Verstappen has unveiled the livery that will don his Mercedes-AMG GT3 for the 2027 Rolex 24 at Daytona. It comes a week after the four-time Formula 1 world champion announced his entry for the IMSA SportsCar…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/si202612090012.jpg"
+  },
+  {
+   "title": "Guenther Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull",
+   "url": "https://www.motorsport.com/motogp/news/guenther-steiner-reveals-tech3-still-searching-for-new-title-sponsor-to-replace-red-bull/10881696/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T15:50:38.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The MotoGP Tech3 outfit has yet to find a new title sponsor to replace the departing Red Bull in 2027, according to team boss Guenther Steiner. The French squad has been carrying prominent Red Bull branding on its bikes…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVj7oMY/s6/pol-espargaro-red-bull-ktm-tec.jpg"
+  },
+  {
+   "title": "Ex-F1 technical director launches new V10 racing series",
+   "url": "https://www.the-race.com/business/ex-f1-technical-director-launches-new-v10-racing-series/",
+   "source": "The Race",
+   "date": "2026-12-09T15:20:44.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "A new V10-powered single-seater series called Formula VX (FVX) has been announced",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/fvy.png"
+  },
+  {
+   "title": "Pfaff Kartsport Sets Sights on Florida for 2027 Winter Campaign",
+   "url": "https://www.ekartingnews.com/2026/12/09/pfaff-kartsport-sets-sights-on-florida-for-2027-winter-campaign/",
+   "source": "eKartingNews",
+   "date": "2026-12-09T14:40:24.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "With its Las Vegas campaign complete, Pfaff Kartsport is turning its attention to Florida- welcoming drivers looking to make the most of their winter on track. The team is planning appearances at the CKNA Winter…",
+   "image": null
+  },
+  {
+   "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
+   "url": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T13:36:52.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "George Russell reckons his progress in the final five races of a very poor 2026 Formula 1 season has been masked by the pecking order ‘closing up’. The Mercedes driver finished third in the 2026 standings and a damning…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg"
+  },
+  {
+   "title": "Top five roles on Motorsport Jobs this week",
+   "url": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10881762/10881762/",
+   "source": "Autosport",
+   "date": "2026-12-09T12:17:52.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "1. Arrow McLaren IndyCar Team - Register Your Interest – Engineering Internships - Indianapolis The Arrow McLaren IndyCar Team has the opportunity to register your interest for future Engineering Internships. You will…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg"
+  },
+  {
+   "title": "Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP",
+   "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T11:49:42.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Max Verstappen and Gianpiero Lambiase closed out 11 seasons together with a storybook victory at the 2026 Abu Dhabi Grand Prix, yet minutes before lights out at Yas Marina, Red Bull’s pitwall mastermind feared they had…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6D1P9QG0/s6/max-verstappen-red-bull-racing-a10881487-b707-2.jpg"
+  },
+  {
+   "title": "Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar",
+   "url": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
+   "source": "RaceFans",
+   "date": "2026-12-09T11:46:46.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Add the 2027 F1 session start times to your calendar",
+   "image": null
+  },
+  {
+   "title": "Inside a “full spec” home racing simulator, with motion, a wind machine and a roof that closes",
+   "url": "https://www.motorsport.com/culture/news/inside-a-full-spec-home-racing-simulator-with-motion-a-wind-machine-and-a-roof-that-closes/10881478/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T11:39:18.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Home sim racing has come a long way from clamping a plastic wheel onto a desk. In a walkaround reel shared on Instagram, Kaunas, Lithuania-based turnkey builder Helente breaks down what a \"full spec\" Helente H1 looks…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAJqN0/s6/george-russell-mercedes-isack-a10881478-b708-2.jpg"
+  },
+  {
+   "title": "Formula E launches new initiative to help female karters",
+   "url": "https://www.autosport.com/formula-e/news/formula-e-launches-new-initiative-to-help-female-karters/10881739/",
+   "source": "Autosport",
+   "date": "2026-12-09T11:03:18.000Z",
+   "series": "Formula E",
+   "result": false,
+   "summary": "Formula E has launched a new initiative called the Women’s Driver Programme (WDP) that aims to boost the chances of female racers reaching the grid. The programme directly targets the structural and financial barriers…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QG7vdY/s6/track-action.jpg"
+  },
+  {
+   "title": "FIA pushing for General Motors to take Cadillac F1 majority share",
+   "url": "https://www.the-race.com/business/fia-pushing-for-general-motors-to-take-cadillac-f1-majority-share/",
+   "source": "The Race",
+   "date": "2026-12-09T10:51:39.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "FIA president Mohammed Ben Sulayem says the governing body is speaking to General Motors about taking the majority share in a Cadillac Formula 1 team that the FIA \"went through hell\" to get on the grid, as rumours about…",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1461198_HiRes.jpg"
+  },
+  {
+   "title": "Mercedes still chasing first WEC victory after two LMGT3 seasons",
+   "url": "https://www.motorsport.com/wec/news/mercedes-still-chasing-first-wec-victory-after-two-lmgt3-seasons/10881698/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T10:31:34.000Z",
+   "series": "WEC",
+   "result": true,
+   "summary": "Mercedes admits it made “significant steps forward” in its sophomore campaign in the World Endurance Championship’s LMGT3 division, but ultimately fell short of achieving its targets. After making a belated entry into…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNdZr0/s6/79-iron-lynx-mercedes-amg-lmgt.jpg"
+  },
+  {
+   "title": "Why MotoGP 'most definitely' wants an F1-like cost cap",
+   "url": "https://www.the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap/",
+   "source": "The Race",
+   "date": "2026-12-09T10:30:57.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "MotoGP boss Carlos Ezpeleta has, in an exclusive interview with The Race Business, floated the idea of introducing a Formula 1-style cost cap for the two-wheeled series for the first time",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1369933_HiRes.jpg"
+  },
+  {
+   "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers?",
+   "url": "https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/",
+   "source": "RaceFans",
+   "date": "2026-12-09T10:25:06.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Does Helmut Marko's latest headline-grabbing claim about Max Verstappen and George Russell stack up?",
+   "image": null
+  },
+  {
+   "title": "BMW confirms Marco Wittmann for IMSA: Is a DTM exit inevitable?",
+   "url": "https://www.motorsport.com/dtm/news/bmw-confirms-marco-wittmann-for-imsa-is-a-dtm-exit-inevitable/10881726/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T10:24:11.000Z",
+   "series": "DTM",
+   "result": false,
+   "summary": "The struggle over Marco Wittmann's DTM future continues: the BMW works driver was confirmed by BMW on Friday as a full-season driver in the IMSA SportsCar Championship for 2027. That means the threat scenario has indeed…",
+   "image": "https://cdn-1.motorsport.com/images/amp/b6n4jqA2/s6/bmw-bestaetigt-marco-wittmann-fuer-imsa-ist-das-dtm-aus-jetzt-unausweichlich-26120801.jpg"
+  },
+  {
+   "title": "Popular F1 presenter announces shock exit after Abu Dhabi GP",
+   "url": "https://www.crash.net/f1/news/1112293/1/popular-f1-presenter-announces-shock-exit-after-abu-dhabi-gp",
+   "source": "Crash.net",
+   "date": "2026-12-09T10:17:32.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "A popular F1 presenter and broadcaster is \"off to pastures new\" in 2027.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460344_hires.jpg?width=1200"
+  },
+  {
+   "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+   "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/",
+   "source": "Autosport",
+   "date": "2026-12-09T10:06:58.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg"
+  },
+  {
+   "title": "Herta to drive fourth Team Penske entry in Indianapolis 500",
+   "url": "https://www.autosport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881703/",
+   "source": "Autosport",
+   "date": "2026-12-09T09:26:19.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "Colton Herta will drive a fourth Team Penske entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organisations. The move reshapes the 26-year-old's…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-3.jpg"
+  },
+  {
+   "title": "Nissan reveals new-look Formula E challenger ahead of Gen4 debut",
+   "url": "https://www.motorsport.com/formula-e/news/nissan-reveals-new-look-formula-e-challenger-ahead-of-gen4-debut/10881686/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T09:21:14.000Z",
+   "series": "Formula E",
+   "result": false,
+   "summary": "Nissan has unveiled the livery of its Gen4 Formula E challenger at the NISMO Festival in Japan, just over a month before the new generation of electric single-seaters makes its competitive debut in Mexico City. Having…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O7zvzX6/s6/nissan-formula-e-livery-reveal.jpg"
+  },
+  {
+   "title": "Agostini responds to Rossi and his \"vulgar remarks\" about Marquez",
+   "url": "https://www.autosport.com/motogp/news/agostini-responds-to-rossi-and-his-vulgar-statements-about-marquez/10881688/",
+   "source": "Autosport",
+   "date": "2026-12-09T08:28:22.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Motorcycle racing legend Giacomo Agostini has expressed his disappointment at Valentino Rossi’s reaction to his proposal for a peace dinner with Marc Marquez, insisting he had only tried to bring the two rivals…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y3NmGn6/s6/giacomo-agostini.jpg"
+  },
+  {
+   "title": "Rallycross star Kristoffersson to make top-class Dakar debut with Toyota",
+   "url": "https://www.autosport.com/dakar/news/rallycross-star-kristoffersson-to-make-top-class-dakar-debut-with-toyota/10881596/",
+   "source": "Autosport",
+   "date": "2026-12-09T08:00:02.000Z",
+   "series": "Dakar",
+   "result": false,
+   "summary": "Eight-time World Rallycross champion Johan Kristoffersson will fight for outright honours in the Dakar Rally for the first time in 2027, driving a Toyota Hilux for SVR on a customer basis. Having made his Dakar debut…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLBDX2/s6/420-loeb-fraymedia-motorsport--2.jpg"
   },
   {
    "title": "Spotlight: Penske adds fourth car to run Herta in 2027 Indianapolis 500",
@@ -222,7 +482,7 @@
    "date": "2026-12-08T21:35:11.000Z",
    "series": "IndyCar",
    "result": false,
-   "summary": "Herta to return to Indianapolis 500 with Penske in 2027",
+   "summary": "Colton Herta to return to Indianapolis 500 with Penske in 2027",
    "image": null
   },
   {
@@ -246,116 +506,6 @@
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1448159_HiRes.jpg"
   },
   {
-   "title": "McLaren launches bid to overturn Norris's costly penalty",
-   "url": "https://www.the-race.com/formula-1/mclaren-launches-bid-to-overturn-norriss-costly-penalty/",
-   "source": "The Race",
-   "date": "2026-12-08T20:37:10.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren is formally seeking a review of the Lando Norris penalty that cost the team third place in the constructors' championship",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460636_HiRes.jpg"
-  },
-  {
-   "title": "McLaren requests review of Norris’s penalty which cost team third in championship",
-   "url": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
-   "source": "RaceFans",
-   "date": "2026-12-08T20:27:23.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren has confirmed it has request the Abu Dhabi Grand Prix stewards review the decision to penalise Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
-   "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/",
-   "source": "Autosport",
-   "date": "2026-12-08T20:18:25.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors'…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg"
-  },
-  {
-   "title": "McLaren lodges right of review request over costly Lando Norris Abu Dhabi GP penalty",
-   "url": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
-   "source": "Crash.net",
-   "date": "2026-12-08T20:11:15.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren confirms it is challenging the penalty issued to Lando Norris in Abu Dhabi.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460658_hires_0.jpg?width=1200"
-  },
-  {
-   "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
-   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But…",
-   "image": null
-  },
-  {
-   "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
-   "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi.",
-   "image": null
-  },
-  {
-   "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ella Hakkinen, daughter of two-time World Champion Mika Hakkinen, is set to join the 2027 F1 ACADEMY grid with McLaren.",
-   "image": null
-  },
-  {
-   "title": "Check out the best images from the Abu Dhabi post-season test",
-   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit.",
-   "image": null
-  },
-  {
-   "title": "Win 'encapsulated everything we've been through' – Lambiase",
-   "url": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years…",
-   "image": null
-  },
-  {
-   "title": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-register-interest.7eHLOETquiwVpriVfhCEP",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-   "image": null
-  },
-  {
-   "title": "Colton Herta to drive fourth Team Penske entry in Indianapolis 500",
-   "url": "https://www.motorsport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881636/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T19:33:21.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "Colton Herta will drive a fourth Chevrolet-powered Team Penske #22 Menards entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organizations. The move…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrpJY/s6/screenshot-2026-12-08-at-2-40--2.jpg"
-  },
-  {
    "title": "GFC Karting to Host Annual Two-Day Winter Camp",
    "url": "https://www.ekartingnews.com/2026/12/08/gfc-karting-to-host-annual-two-day-winter-camp/",
    "source": "eKartingNews",
@@ -370,7 +520,7 @@
    "url": "https://www.motorsport.com/imsa/news/chevrolet-reveals-corvette-z06-gt3r-evo-with-targeted-updates-for-2027/10881611/",
    "source": "Motorsport.com",
    "date": "2026-12-08T16:49:55.000Z",
-   "series": "IMSA",
+   "series": "WEC",
    "result": false,
    "summary": "Chevrolet and Corvette Racing have revealed the Corvette Z06 GT3.R EVO, an updated version of the program’s GT3 racecar set to debut at the 2027 Rolex 24 At Daytona. Built on lessons from the car’s first three seasons…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAJ1z0/s6/corvette-z06-gt3r-evo-2.jpg"
@@ -456,14 +606,14 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QN71q0/s6/jorge-martin-aprilia-leads-mar.jpg"
   },
   {
-   "title": "WEC announces entry list for 2027 as Ford and McLaren join Hypercar",
-   "url": "https://www.autosport.com/wec/news/wec-announces-entry-list-for-2027/10881467/",
-   "source": "Autosport",
-   "date": "2026-12-08T10:30:44.000Z",
+   "title": "WEC announces 35-car entry list as Ford and McLaren join Hypercar",
+   "url": "https://www.motorsport.com/wec/news/wec-announces-35-car-entry-list-as-ford-and-mclaren-join-hypercar/10881464/",
+   "source": "Motorsport.com",
+   "date": "2026-12-08T10:25:28.000Z",
    "series": "WEC",
    "result": false,
    "summary": "The World Endurance Championship field will remain stable at 35 cars following the arrival of Ford and McLaren in the Hypercar ranks in 2027. Both manufacturers, already present in the LMGT3 division through customer…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGqKzY/s6/race-start-2.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyjaX6/s6/12-cadillac-hertz-team-jota-ca.jpg"
   },
   {
    "title": "Formula 2’s newest driver is older than most Formula 1 racers",
@@ -476,16 +626,6 @@
    "image": null
   },
   {
-   "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
-   "url": "https://www.autosport.com/formula2/news/super-formula-champion-makes-formula-2-switch/10881432/",
-   "source": "Autosport",
-   "date": "2026-12-08T09:15:12.000Z",
-   "series": "Super Formula",
-   "result": false,
-   "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Autosport revealed earlier this year that Tsuboi, who won the 2024 Super Formula title, was…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6D1ykgD0/s6/sho-tsuboi-vantelin-team-tom-s-2.jpg"
-  },
-  {
    "title": "Toyota star Sho Tsuboi secures Formula 2 move with Prema",
    "url": "https://www.motorsport.com/fia-f2/news/toyota-star-sho-tsuboi-secures-formula-2-move-with-prema/10881426/",
    "source": "Motorsport.com",
@@ -494,16 +634,6 @@
    "result": false,
    "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Motorsport.com revealed earlier this year that Tsuboi, who won the 2024 Super Formula title…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jXPrJE6/s6/sho-tsuboi-vantelin-team-tom-s.jpg"
-  },
-  {
-   "title": "Rossi announces Bathurst 12 Hour return for 2027",
-   "url": "https://www.autosport.com/intercontinental-gt-challenge/news/valentino-rossi-announces-bathurst-12-hour-return-for-2027/10881412/",
-   "source": "Autosport",
-   "date": "2026-12-08T08:23:45.000Z",
-   "series": "Supercars",
-   "result": false,
-   "summary": "Valentino Rossi has announced his participation in the 2027 Bathurst 12 Hour, which will kick off the 2027 Intercontinental GT Challenge season on 12-14 February. While the organisers of the Mount Panorama event are…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQg8m0/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
   },
   {
    "title": "From Crown Vics to Cup dreams: Cleetus McFarland's NASCAR push",
@@ -684,16 +814,6 @@
    "result": false,
    "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…",
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg"
-  },
-  {
-   "title": "Social Media: Taponen’s fire causes red flag in Formula 2 finale",
-   "url": "https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/",
-   "source": "RaceFans",
-   "date": "2026-12-06T18:38:07.000Z",
-   "series": "F2 / F3",
-   "result": false,
-   "summary": "Marshal gets a shock as F2 car goes up in flames during final race",
-   "image": null
   },
   {
    "title": "Kalle Rovanpera victorious on rallying return, Sami Pajari crashes after 'fans' throw snow on road",
@@ -936,16 +1056,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDa5k0/s6/callum-ilot-honda-indy-200-at-.jpg"
   },
   {
-   "title": "NBC Sports announces 2027 IMSA slate highlighted by expanded Rolex 24 network coverage",
-   "url": "https://www.motorsport.com/imsa/news/nbc-sports-announces-2027-imsa-slate-highlighted-by-expanded-rolex-24-network-coverage/10880214/",
-   "source": "Motorsport.com",
-   "date": "2026-12-03T16:21:33.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "NBC Sports will return in 2027 with comprehensive, multi-platform coverage of the IMSA season, anchored by the premier IMSA WeatherTech SportsCar Championship across NBC, Peacock, and NBCSN. The 2027 broadcast slate…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQegGY/s6/ben-barker-tirerack-com-battle-2.jpg"
-  },
-  {
    "title": "RFK Racing to replace No. 60 with No. 99 in full 2027 NASCAR Cup campaign",
    "url": "https://www.motorsport.com/nascar-cup/news/rfk-racing-to-replace-no-60-with-no-99-in-full-2027-nascar-cup-campaign/10880212/",
    "source": "Motorsport.com",
@@ -984,26 +1094,6 @@
    "result": false,
    "summary": "The decision appears to have been made: According to sister site Motorsport-Total.com's sources, former DTM champion Ayhancan Guven will be allowed to compete in Formula E in the upcoming season, even though he does not…",
    "image": "https://cdn-1.motorsport.com/images/amp/YE9wj91Y/s6/ayhancan-guven-porsche-formula.jpg"
-  },
-  {
-   "title": "Alex Marquez shares health update after Valencia MotoGP test",
-   "url": "https://www.motorsport.com/motogp/news/alex-marquez-health-update-ktm-valencia-test/10880006/",
-   "source": "Motorsport.com",
-   "date": "2026-12-03T10:24:47.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Alex Marquez completed his first laps aboard the factory KTM RC16 at Tuesday's Valencia test, but his running was severely limited by an illness that he was still recovering from. Marquez's participation in the test had…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7Qaxp6/s6/alex-marquez-red-bull-ktm-fact.jpg"
-  },
-  {
-   "title": "The features that made Honda’s 2027 MotoGP bike so complex",
-   "url": "https://www.autosport.com/motogp/news/the-features-that-made-hondas-2027-motogp-bike-so-complex/10880014/",
-   "source": "Autosport",
-   "date": "2026-12-03T09:05:55.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Honda is breaking with its recent past. The Japanese manufacturer has made a clear break from the disappointing end of the 1000cc era, dropping factory riders Luca Marini and Joan Mir while signing Fabio Quartararo to…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7Qa9p6/s6/david-alonso-team-lcr-honda.jpg"
   },
   {
    "title": "Adrien Fourmaux set for WRC co-driver change in 2027",
@@ -1046,16 +1136,6 @@
    "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/Rotax-2026-GrandFinals-USA-Team-Karts-300x200.jpg"
   },
   {
-   "title": "Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: \"Maybe even bigger than that\"",
-   "url": "https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/",
-   "source": "Motorsport.com",
-   "date": "2026-12-02T18:25:16.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Max Verstappen will make his Rolex 24 at Daytona debut in January, driving a Mercedes-AMG GT3 entry alongside co-drivers Jules Gounon and Daniel Juncadella, competing in the GTD Pro class. It's set to be a huge moment…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NobPR0/s6/gettyimages-78605405.jpg"
-  },
-  {
    "title": "Würth named title sponsor for 2027 IndyCar race at Phoenix Raceway; February Open Test set",
    "url": "https://www.motorsport.com/indycar/news/wurth-named-title-sponsor-for-2027-indycar-race-at-phoenix-raceway-february-open-test-set/10879950/",
    "source": "Motorsport.com",
@@ -1064,16 +1144,6 @@
    "result": false,
    "summary": "The Würth Group has signed on as the title sponsor for the 2027 NTT IndyCar Series race at Phoenix Raceway, officials from the company, IndyCar, and the track announced Wednesday. The event, officially named the Würth…",
    "image": "https://cdn-1.motorsport.com/images/amp/YK138Db0/s6/david-malukas-team-penske-jose.jpg"
-  },
-  {
-   "title": "Chase Elliott's updated NAPA paint scheme revealed for 2027",
-   "url": "https://www.motorsport.com/nascar-cup/news/chase-elliotts-2027-napa-paint-scheme-revealed/10879941/",
-   "source": "Motorsport.com",
-   "date": "2026-12-02T16:28:57.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Hendrick Motorsports have unveiled the new NAPA Auto Parts paint scheme for Chase Elliott and the No. 9 Chevrolet team ahead of the 2027 NASCAR Cup season. Along with the return of Hendrick's iconic neon yellow car…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7LaOJY/s6/chase1-2.jpg"
   },
   {
    "title": "Ford GT41's naturally-aspirated V8 earns \"best-sounding\" praise from Logan Sargeant",
@@ -1094,26 +1164,6 @@
    "result": false,
    "summary": "Reigning Dakar Rally champion Nasser Al-Attiyah has signed a high-profile deal with Ford for 2027 following Dacia’s exit from the World Rally-Raid Championship. Al-Attiyah had been searching for a new seat ever since…",
    "image": "https://cdn-1.motorsport.com/images/amp/6x7La1RY/s6/2027-fordracing-nasseralattiya.jpg"
-  },
-  {
-   "title": "The performance drop from MotoGP's 1000cc bikes to 850cc as shown in Valencia test",
-   "url": "https://www.autosport.com/motogp/news/performance-drop-from-motogp-1000cc-bikes-to-850cc/10879811/",
-   "source": "Autosport",
-   "date": "2026-12-02T09:40:25.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "That MotoGP’s new breed of 850cc bikes will be slower than their predecessors had been known for years. Slashing speed and making racing safer had been one of the key goals for MotoGP when it began devising the 2027…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3gg2/s6/marco-bezzecchi-aprilia-racing-2.jpg"
-  },
-  {
-   "title": "NASCAR talks future in Brazil, possible tournament for international champions",
-   "url": "https://www.motorsport.com/nascar-cup/news/nascar-brazil-future-adam-layton/10879542/",
-   "source": "Motorsport.com",
-   "date": "2026-12-01T18:15:05.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Adam Layton, a former UFC executive, now works as the senior vice president of NASCAR International after taking on the unique role a few months ago. The position focuses on strategy development, event operations and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmAQRL0/s6/brazilian-fans.jpg"
   },
   {
    "title": "Meyer Shank Racing rebrands as MSR ENVE under new multiyear title agreement ahead of 2027 IndyCar season",
@@ -1304,16 +1354,6 @@
    "result": false,
    "summary": "Tom Ingram’s bid for a third British Touring Car Championship title in 2027 will be powered by a customer TOCA engine. Excelr8 Motorsport, the team with which Ingram has raced since 2021 and won both his crowns, has…",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7AxQe6/s6/tom-ingram-team-vertu.jpg"
-  },
-  {
-   "title": "EKN Debrief: Episode 176 – Superkarts! USA SuperNationals 29 – Part 2",
-   "url": "https://www.ekartingnews.com/2026/11/25/ekn-debrief-episode-176-superkarts-usa-supernationals-29-part-2/",
-   "source": "eKartingNews",
-   "date": "2026-11-25T21:31:19.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "The Superkarts! USA SuperNationals 29 were held over November 11-15 outside the Las Vegas Motor Speedway. A total of 600 entries across 11 categories battled for five days, leading up to the final laps on SuperSunday to…",
-   "image": null
   },
   {
    "title": "Jack Harvey named Special Advisor at Dreyer & Reinbold, will sit out 2027 Indy 500",
@@ -1554,46 +1594,6 @@
    "result": false,
    "summary": "New World Rally Championship constructor Project Rally One is set to field its all-new WRC car at an event for the first time next week. The Belgian squad is one of two new tuner teams set to join the WRC next year…",
    "image": "https://cdn-1.motorsport.com/images/amp/2wlEeZWY/s6/project-rally-one-render-01.jpg"
-  },
-  {
-   "title": "Is Peugeot ending its WEC Hypercar programme with immediate effect?",
-   "url": "https://www.motorsport.com/wec/news/peugeot-set-to-end-hypercar-programme-after-2026/10875666/",
-   "source": "Motorsport.com",
-   "date": "2026-11-19T16:38:18.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Peugeot is set to shut down its Hypercar programme and withdraw from the World Endurance Championship with immediate effect, Motorsport.com's sister title Motorsport-Total.com has learned from several sources. The…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK13Zq80/s6/94-peugeot-totalenergies-peuge.jpg"
-  },
-  {
-   "title": "Formula E Jarama test: Edoardo Mortara tops day two of Gen4 running",
-   "url": "https://www.motorsport.com/formula-e/news/formulae-jarama-testing-edoardo-mortara-tops-day-two/10875343/",
-   "source": "Motorsport.com",
-   "date": "2026-11-18T18:00:49.000Z",
-   "series": "Formula E",
-   "result": false,
-   "summary": "Formula E completed the second of its three-day pre-season test on Wednesday at Jarama and there were three hours of testing in the morning, a race simulation in the afternoon (the first with the Gen4) and a final two…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEG9y2/s6/track-action-2.jpg"
-  },
-  {
-   "title": "A new era begins: Why Gen4 is Formula E’s best chance yet to redefine how it is perceived",
-   "url": "https://www.motorsport.com/formula-e/news/why-gen-4-is-formula-es-best-chance-yet/10875296/",
-   "source": "Motorsport.com",
-   "date": "2026-11-18T15:07:57.000Z",
-   "series": "Formula E",
-   "result": false,
-   "summary": "“The Gen4 is incredibly fast and a lot of fun to drive. I think it will be a real eye-opener for many fans and observers,” said Pascal Wehrlein a few months ago, when Formula E unveiled its new car. But now the wait is…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZxkgbY/s6/felipe-drugovich-andretti-form-2.jpg"
-  },
-  {
-   "title": "‘It’s impossible not to be impressed by the Gen4’ – Formula E’s plan to win over skeptics",
-   "url": "https://www.motorsport.com/formula-e/news/its-impossible-not-to-be-impressed-by-the-gen4-formula-es-plan-to-win-over-skeptics/10875223/",
-   "source": "Motorsport.com",
-   "date": "2026-11-18T10:04:14.000Z",
-   "series": "Formula E",
-   "result": false,
-   "summary": "Formula E is entering what could become the defining era of its history. The Gen4 has a clear objective: to redefine the championship's place in motorsport and win over those who remain skeptical of electric racing. For…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EbMpY/s6/jeff-dodds-formula-e-gen4-2.jpg"
   }
  ]
 }
