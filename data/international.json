@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:42:46.523Z",
+ "updated": "2026-12-09T04:39:51.254Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,12 +148,12 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IndyCar": 13,
+  "IndyCar": 15,
+  "NASCAR": 15,
+  "Karting": 15,
   "IMSA": 11,
   "MotoGP": 15,
   "Motorsport": 3,
-  "NASCAR": 15,
-  "Karting": 15,
   "WEC": 13,
   "F2 / F3": 2,
   "Super Formula": 6,
@@ -165,6 +165,126 @@
   "BTCC": 4
  },
  "items": [
+  {
+   "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
+   "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+   "source": "Formula1.com",
+   "date": "2026-12-09T04:39:51.254Z",
+   "series": "F1",
+   "result": false,
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Gasly keen to make ‘big jump forward’ with Alpine",
+   "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
+   "source": "Formula1.com",
+   "date": "2026-12-09T04:39:51.254Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish.",
+   "image": null
+  },
+  {
+   "title": "Kim Kardashian, Matt Damon and Neymar: the stars at F1’s Abu Dhabi finale",
+   "url": "https://www.motorsport.com/culture/news/kim-kardashian-matt-damon-and-neymar-the-stars-at-f1s-abu-dhabi-finale/10881472/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T00:53:42.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Max Verstappen may have stolen the on-track headlines with a penultimate-lap comeback victory at Sunday’s 2026 Abu Dhabi Grand Prix, but Yas Marina’s paddock delivered just as much star power off the asphalt. Leading…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7BOVE2/s6/oscar-piastri-mclaren-max-vers-a10881472-b708-2.jpg"
+  },
+  {
+   "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
+   "url": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T00:47:29.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Twelve months ago, Maranello belonged unmistakably to Charles Leclerc. By the chequered flag of the 2026 Abu Dhabi Grand Prix, the balance of power inside Ferrari looked very different. Debating which driver enters the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881539-b704-2.jpg"
+  },
+  {
+   "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
+   "url": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T00:38:20.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday. When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of new C5 softs, he rejoined sixth on the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBrV16/s6/max-verstappen-red-bull-racing-a10881537-b707-2.jpg"
+  },
+  {
+   "title": "Spotlight: Penske adds fourth car to run Herta in 2027 Indianapolis 500",
+   "url": "https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/",
+   "source": "RaceFans",
+   "date": "2026-12-08T21:35:11.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "Herta to return to Indianapolis 500 with Penske in 2027",
+   "image": null
+  },
+  {
+   "title": "Supercar champ Broc Feeney coming to NASCAR with humility and confidence",
+   "url": "https://www.motorsport.com/nascar-cup/news/supercar-champ-broc-feeney-coming-to-nascar-with-humility-and-confidence/10881661/",
+   "source": "Motorsport.com",
+   "date": "2026-12-08T21:18:52.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Broc Feeney is set to become the latest Australian export to make his way over to NASCAR but at 24-years-old, it is his every intention to make this the story and not a merely a chapter. That isn’t a shot at Shane Van…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZAJzK6/s6/broc-feeney-triple-eight-race--2.jpg"
+  },
+  {
+   "title": "Herta heads back to Indy 500 - but with Penske not TWG",
+   "url": "https://www.the-race.com/formula-1/herta-heads-back-to-indy-500-but-with-penske-not-twg/",
+   "source": "The Race",
+   "date": "2026-12-08T20:57:24.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "Official Colton Herta still has a Cadillac F1 reserve offer open. But he's now doing the 2027 Indy 500 with Penske",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1448159_HiRes.jpg"
+  },
+  {
+   "title": "McLaren launches bid to overturn Norris's costly penalty",
+   "url": "https://www.the-race.com/formula-1/mclaren-launches-bid-to-overturn-norriss-costly-penalty/",
+   "source": "The Race",
+   "date": "2026-12-08T20:37:10.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren is formally seeking a review of the Lando Norris penalty that cost the team third place in the constructors' championship",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460636_HiRes.jpg"
+  },
+  {
+   "title": "McLaren requests review of Norris’s penalty which cost team third in championship",
+   "url": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
+   "source": "RaceFans",
+   "date": "2026-12-08T20:27:23.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren has confirmed it has request the Abu Dhabi Grand Prix stewards review the decision to penalise Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+   "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/",
+   "source": "Autosport",
+   "date": "2026-12-08T20:18:25.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors'…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg"
+  },
+  {
+   "title": "McLaren lodges right of review request over costly Lando Norris Abu Dhabi GP penalty",
+   "url": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
+   "source": "Crash.net",
+   "date": "2026-12-08T20:11:15.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren confirms it is challenging the penalty issued to Lando Norris in Abu Dhabi.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460658_hires_0.jpg?width=1200"
+  },
   {
    "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
    "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
@@ -226,26 +346,6 @@
    "image": null
   },
   {
-   "title": "Ticket sale date confirmed for 2027 season launch in Milan",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, will be available to purchase later this week.",
-   "image": null
-  },
-  {
-   "title": "All the drivers taking part in the Abu Dhabi post-season test",
-   "url": "https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1",
-   "source": "Formula1.com",
-   "date": "2026-12-08T19:42:46.523Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The Abu Dhabi Grand Prix might have been the final race of the season, but the action is not quite over in 2026 with one testing day yet to come. Who is driving in F1's post-season Abu Dhabi test?",
-   "image": null
-  },
-  {
    "title": "Colton Herta to drive fourth Team Penske entry in Indianapolis 500",
    "url": "https://www.motorsport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881636/",
    "source": "Motorsport.com",
@@ -253,37 +353,17 @@
    "series": "IndyCar",
    "result": false,
    "summary": "Colton Herta will drive a fourth Chevrolet-powered Team Penske #22 Menards entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organizations. The move…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrpJY/s6/screenshot-2026-12-08-at-2-40--2.jpg"
   },
   {
-   "title": "Hamilton responds after Musk disputes his claim children are starving in Gaza",
-   "url": "https://www.racefans.net/2026/12/08/hamilton-responds-after-musk-disputes-his-claim-children-are-starving-in-gaza/",
-   "source": "RaceFans",
-   "date": "2026-12-08T18:58:00.000Z",
-   "series": "F1",
+   "title": "GFC Karting to Host Annual Two-Day Winter Camp",
+   "url": "https://www.ekartingnews.com/2026/12/08/gfc-karting-to-host-annual-two-day-winter-camp/",
+   "source": "eKartingNews",
+   "date": "2026-12-08T18:24:00.000Z",
+   "series": "Karting",
    "result": false,
-   "summary": "Lewis Hamilton has hit back after Elon Musk denied his warnings about children suffering starvation.",
-   "image": null
-  },
-  {
-   "title": "Liam Lawson to drive in 2027 Race of Champions",
-   "url": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T18:06:16.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in January. The Kiwi will join fellow current Formula 1 driver…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg"
-  },
-  {
-   "title": "Lewis Hamilton hits back after Elon Musk criticism: “I'm going to keep speaking up”",
-   "url": "https://www.crash.net/f1/news/1112283/1/lewis-hamilton-hits-back-after-elon-musk-criticism-im-going-keep-speaking",
-   "source": "Crash.net",
-   "date": "2026-12-08T17:10:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton has issued a response to criticism of his recent humanitarian plea, insisting he will not be deterred from speaking out despite questions over his own wealth and privilege",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458071_hires-1.jpg?width=1200"
+   "summary": "Building off an expansive and successful 2026 season, GFC Karting is set to host their annual Winter Camp this coming weekend. The event will take place on December 12-13 at the Kinsmen Kart Club in Dixon, California…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/GFC-WinterCamp-2026-300x200.jpg"
   },
   {
    "title": "Chevrolet reveals Corvette Z06 GT3.R EVO with targeted updates for 2027",
@@ -294,36 +374,6 @@
    "result": false,
    "summary": "Chevrolet and Corvette Racing have revealed the Corvette Z06 GT3.R EVO, an updated version of the program’s GT3 racecar set to debut at the 2027 Rolex 24 At Daytona. Built on lessons from the car’s first three seasons…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAJ1z0/s6/corvette-z06-gt3r-evo-2.jpg"
-  },
-  {
-   "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
-   "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T16:45:57.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime. The latest episode in their ongoing feud, repeatedly played out through the media, came last weekend following Isack Hadjar's pole…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg"
-  },
-  {
-   "title": "Pictures: Hadjar leads final test of 2026 at Yas Marina",
-   "url": "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/",
-   "source": "RaceFans",
-   "date": "2026-12-08T16:42:41.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull ended the 2026 Formula 1 season on top again as Isack Hadjar led the final day of testing.",
-   "image": null
-  },
-  {
-   "title": "F1 announces return of live season launch event in 2027",
-   "url": "https://www.crash.net/f1/news/1112278/1/f1-announces-return-live-season-launch-event-2027",
-   "source": "Crash.net",
-   "date": "2026-12-08T16:40:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Formula 1 will bring together all 22 drivers and 11 teams in Milan as part of a three-day 2027 season launch event",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1326694_hires.jpg?width=1200"
   },
   {
    "title": "Aprilia tests different aero solutions on 2027 MotoGP bike",
@@ -344,16 +394,6 @@
    "result": false,
    "summary": "JDC-Miller MotorSports and its partner, Mustang Sampling Racing, have announced their driver lineup for the 2027 IMSA WeatherTech Championship season, which kicks off with the 65th running of the Rolex 24 at Daytona…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjEn8Y/s6/5-jdc-miller-motorsports-porsc.jpg"
-  },
-  {
-   "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
-   "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T15:53:12.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen and Gianpiero Lambiase spent 11 seasons becoming Formula 1’s most recognisable pitwall partnership, and on Monday the four-time world champion delivered a simple, heartfelt farewell online. In a joint…",
-   "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg"
   },
   {
    "title": "Fan Voting for second wave of new Autosport Awards opens",
@@ -1076,16 +1116,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6lmAQRL0/s6/brazilian-fans.jpg"
   },
   {
-   "title": "StarCom Racing to make surprise NASCAR Cup return in 2027",
-   "url": "https://www.motorsport.com/nascar-cup/news/starcom-racing-is-returning-to-nascar-cup-competition-in-2027/10879756/",
-   "source": "Motorsport.com",
-   "date": "2026-12-01T18:05:14.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "StarCom Racing will be back on the NASCAR Cup grid in 2027, announcing plans to compete part-time as an open entry with the driver or drivers yet to be revealed. The team has been absent from the grid since 2022…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZKxY/s6/00-2.jpg"
-  },
-  {
    "title": "Meyer Shank Racing rebrands as MSR ENVE under new multiyear title agreement ahead of 2027 IndyCar season",
    "url": "https://www.motorsport.com/indycar/news/meyer-shank-racing-rebrands-as-msr-enve-under-new-multiyear-title-agreement-ahead-of-2027-indycar-s/10879752/",
    "source": "Motorsport.com",
@@ -1284,16 +1314,6 @@
    "result": false,
    "summary": "The Superkarts! USA SuperNationals 29 were held over November 11-15 outside the Las Vegas Motor Speedway. A total of 600 entries across 11 categories battled for five days, leading up to the final laps on SuperSunday to…",
    "image": null
-  },
-  {
-   "title": "eKartingNews.com Driver of the Month: October 2026 – Brady Schad",
-   "url": "https://www.ekartingnews.com/2026/11/25/ekartingnews-com-driver-of-the-month-october-2026-brady-schad/",
-   "source": "eKartingNews",
-   "date": "2026-11-25T19:29:50.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "In a continued effort to highlight the many outstanding performances by drivers around the country, eKartingNews.com is proud to introduce the ‘Driver of the Month’ program. Each month, the staff at EKN will determine…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/10/CKNA-GNX-Sun-Brady-Schad-300x200.jpg"
   },
   {
    "title": "Jack Harvey named Special Advisor at Dreyer & Reinbold, will sit out 2027 Indy 500",
