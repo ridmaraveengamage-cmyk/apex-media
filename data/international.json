@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:57:22.440Z",
+ "updated": "2026-12-12T09:21:30.215Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -149,23 +149,183 @@
  ],
  "bySeries": {
   "F1": 18,
-  "WEC": 14,
-  "MotoGP": 15,
-  "Super Formula": 7,
-  "WRC": 11,
-  "F2 / F3": 2,
-  "IndyCar": 15,
-  "Karting": 15,
-  "DTM": 8,
   "IMSA": 11,
   "NASCAR": 15,
-  "Motorsport": 2,
+  "IndyCar": 16,
+  "Karting": 14,
+  "WEC": 14,
+  "MotoGP": 15,
+  "Super Formula": 6,
+  "WRC": 11,
+  "F2 / F3": 2,
+  "DTM": 8,
   "Formula E": 5,
   "Dakar": 2,
+  "Motorsport": 1,
   "BTCC": 4,
   "Supercars": 3
  },
  "items": [
+  {
+   "title": "Why Aston Martin turned to Wheatley",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
+   "source": "Formula1.com",
+   "date": "2026-12-12T09:21:30.215Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a…",
+   "image": null
+  },
+  {
+   "title": "Aston Martin announce Wheatley as new Team Principal",
+   "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+   "source": "Formula1.com",
+   "date": "2026-12-12T09:21:30.215Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
+   "image": null
+  },
+  {
+   "title": "F1 The Show Official Watch Party. Tickets Coming Soon",
+   "url": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
+   "source": "Formula1.com",
+   "date": "2026-12-12T09:21:30.215Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1 The Show Official Watch Party. Tickets Coming Soon",
+   "image": null
+  },
+  {
+   "title": "QUIZ: Can you identify the stars of the 2026 F1 season?",
+   "url": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
+   "source": "Formula1.com",
+   "date": "2026-12-12T09:21:30.215Z",
+   "series": "F1",
+   "result": false,
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "The highs and lows of Williams’ season",
+   "url": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
+   "source": "Formula1.com",
+   "date": "2026-12-12T09:21:30.215Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9.",
+   "image": null
+  },
+  {
+   "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
+   "source": "Formula1.com",
+   "date": "2026-12-12T09:21:30.215Z",
+   "series": "F1",
+   "result": false,
+   "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data…",
+   "image": null
+  },
+  {
+   "title": "FIA rejects crucial McLaren penalty appeal as new evidence “not significant”",
+   "url": "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant",
+   "source": "Crash.net",
+   "date": "2026-12-12T09:08:20.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The FIA has rejected McLaren’s appeal to overturn Lando Norris penalty",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460658_hires.jpg?width=1200"
+  },
+  {
+   "title": "Watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
+   "url": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+   "source": "Crash.net",
+   "date": "2026-12-12T09:05:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200"
+  },
+  {
+   "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+   "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/",
+   "source": "Autosport",
+   "date": "2026-12-12T09:03:53.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg"
+  },
+  {
+   "title": "F1 Abu Dhabi 2021: What happened in controversy involving Lewis Hamilton, Max Verstappen and Michael Masi?",
+   "url": "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
+   "source": "Crash.net",
+   "date": "2026-12-12T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Five years ago, the 2021 F1 season ended in controversial circumstances as Max Verstappen clinched his maiden drivers' title. This is what happened in Abu Dhabi...",
+   "image": "https://www.crash.net/sites/default/files/pa/3011576.0064.jpg?width=1200"
+  },
+  {
+   "title": "How F1 has changed in the five years since the 2021 Abu Dhabi GP controversy",
+   "url": "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy",
+   "source": "Crash.net",
+   "date": "2026-12-12T08:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "What has changed in F1 since the 2021 Abu Dhabi Grand Prix five years ago today.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1126175_hires.jpg?width=1200"
+  },
+  {
+   "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
+   "url": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
+   "source": "Crash.net",
+   "date": "2026-12-12T04:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The FIA has unveiled a new affordable racing kart in a bid to more than halve the cost of purchasing a ready-to-race kart, with F1 world champion Kimi Antonelli appointed as an ambassador for the project",
+   "image": "https://www.crash.net/sites/default/files/2026-12/261211_fia_aga_2026_jd31426.jpg?width=1200"
+  },
+  {
+   "title": "Nato, Wayne Taylor Racing Cadillac stand fastest overall as Daytona IMSA Test concludes",
+   "url": "https://www.motorsport.com/imsa/news/nato-cadillac-stand-fastest-overall-as-daytona-imsa-test-concludes/10882361/",
+   "source": "Motorsport.com",
+   "date": "2026-12-12T00:22:51.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Norman Nato’s Thursday afternoon lap time of 1m36.860s remained unbeaten through cooler Friday conditions, giving Cadillac the overall fastest time as IMSA’s two-day December Sanctioned Test concluded at Daytona…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7wm9j6/s6/40-cadillac-wayne-taylor-racin.jpg"
+  },
+  {
+   "title": "Carson Hocevar to drive for JR Motorsports at Daytona and Indianapolis in 2027",
+   "url": "https://www.motorsport.com/nascar-os/news/carson-hocevar-to-drive-for-jr-motorsports-at-daytona-and-indianapolis-in-2027/10882345/",
+   "source": "Motorsport.com",
+   "date": "2026-12-11T20:33:22.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Dale Earnhardt Jr. previously said that Carson Hocevar will drive for the JR Motorsports team in some 2027 NASCAR O'Reilly Auto Parts Series (NOAPS) races, and we won't have to wait long for his first of two starts with…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1a72/s6/carsonjrm.jpg"
+  },
+  {
+   "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
+   "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/",
+   "source": "Motorsport.com",
+   "date": "2026-12-11T19:36:56.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg"
+  },
+  {
+   "title": "2026 eKartingNews.com Driver Rankings presented by Stilo USA – TaG – Final",
+   "url": "https://www.ekartingnews.com/2026/12/11/2026-ekartingnews-com-driver-rankings-presented-by-stilo-usa-tag-final/",
+   "source": "eKartingNews",
+   "date": "2026-12-11T18:50:03.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "December marks the end of the calendar year, and also the release of the final standings for the 2026 eKartingNews.com TaG Driver Rankings presented by Stilo USA. A total of 47 races across the United States over the…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2025/04/EKN-Driver-Rankings-2025-logo-300x200.jpg"
+  },
   {
    "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
    "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
@@ -197,66 +357,6 @@
    "image": null
   },
   {
-   "title": "V8 power unit framework approved by FIA for 2030",
-   "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
-   "source": "Formula1.com",
-   "date": "2026-12-11T17:57:22.440Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
-   "image": null
-  },
-  {
-   "title": "When did Formula 1 become so fashionable?",
-   "url": "https://www.the-race.com/business/when-did-formula-1-become-so-fashionable/",
-   "source": "The Race",
-   "date": "2026-12-11T17:48:42.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "As F1 attracts a younger, more diverse fanbase, its merchandise is getting a fashion makeover, moving beyond sponsor-laden teamwear and into everyday wardrobes.",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Artboard15_b3a14927-fa58-448b-9a7f-3982a77ab882-2-1.webp"
-  },
-  {
-   "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
-   "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T17:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time world champion. Lambiase and Verstappen…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg"
-  },
-  {
-   "title": "How to watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
-   "url": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
-   "source": "Crash.net",
-   "date": "2026-12-11T16:55:35.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200"
-  },
-  {
-   "title": "FIA demands Russian motorsport federation close offices in occupied Ukraine",
-   "url": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
-   "source": "Crash.net",
-   "date": "2026-12-11T16:55:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The Russian Automobile Federation has been given three months to close its offices in Ukrainian territory after the FIA ruled that its presence breached the governing body's statutes and International Sporting Code",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1374089_hires.jpg?width=1200"
-  },
-  {
-   "title": "Oscar Piastri urged to start exploring options away from McLaren",
-   "url": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
-   "source": "Crash.net",
-   "date": "2026-12-11T16:35:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Guenther Steiner believes Oscar Piastri should already be putting himself on the F1 driver market despite being contracted to McLaren",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459501_hires.jpg?width=1200"
-  },
-  {
    "title": "Logan Sargeant feels \"more at home in hypercar” ahead of 2027 debut",
    "url": "https://www.motorsport.com/wec/news/logan-sargeant-feels-more-at-home-in-hypercar-ahead-of-2027-debut/10882135/",
    "source": "Motorsport.com",
@@ -267,16 +367,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Qk3o6/s6/ford-lmdh-silverstone-test.jpg"
   },
   {
-   "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T16:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton has explained that his eye-catching entrance at the Italian Grand Prix, behind the wheel of his Ferrari F40, involved only a very short drive. Hamilton arrived for Thursday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg"
-  },
-  {
    "title": "How rising Honda star Diogo Moreira exceeded his goals for rookie MotoGP season",
    "url": "https://www.motorsport.com/motogp/news/how-rising-honda-star-diogo-moreira-exceeded-his-goals-for-rookie-motogp-season/10882132/",
    "source": "Motorsport.com",
@@ -285,56 +375,6 @@
    "result": false,
    "summary": "Diogo Moreira feels he exceeded his goals in his rookie MotoGP season after earning a promotion to the factory Honda team. The Brazilian marked himself out as a future star having stepped up to the premier class this…",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVPkm50/s6/diogo-moreira-team-lcr-honda.jpg"
-  },
-  {
-   "title": "Why Herta turned down 2027 Cadillac F1 reserve offer",
-   "url": "https://www.the-race.com/formula-1/why-herta-turned-down-2027-cadillac-f1-reserve-offer/",
-   "source": "The Race",
-   "date": "2026-12-11T15:15:35.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Colton Herta has explained why he turned down the offer of being the reserve driver for Cadillac’s Formula 1 team in 2027 amid a split with long-time backer TWG",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1428632_HiRes.jpg"
-  },
-  {
-   "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
-   "url": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T15:09:19.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "When Max Verstappen said his Red Bull Formula 1 car felt like it was \"made of paper\" after qualifying for September's Italian Grand Prix, he was trying to articulate a technical issue which had been vexing him and the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg"
-  },
-  {
-   "title": "Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
-   "url": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T15:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Isack Hadjar has never been shy about wearing his heart on his sleeve inside a Formula 1 cockpit, but closing out his first season at Red Bull has given the 22-year-old time to reflect on the moments his temper crossed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg"
-  },
-  {
-   "title": "Kim Kardashian addresses controversial Martin Brundle snub at Monaco Grand Prix",
-   "url": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
-   "source": "Crash.net",
-   "date": "2026-12-11T15:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kim Kardashian has explained why she avoided an interview with Martin Brundle during her first F1 appearance, insisting she did not want to take the spotlight away from Lewis Hamilton",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200"
-  },
-  {
-   "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
-   "url": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T14:07:33.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Haas Formula 1 team principal Guenther Steiner urged Oscar Piastri to put himself on the driver market, arguing that McLaren's strategy in Abu Dhabi cost him a first win of the season. Piastri finished second at…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg"
   },
   {
    "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
@@ -368,9 +408,9 @@
   },
   {
    "title": "ORECA replaces Mecachrome as F2 and F3 engine supplier",
-   "url": "https://www.motorsport.com/fia-f2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882182/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T10:52:33.000Z",
+   "url": "https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332/",
+   "source": "Autosport",
+   "date": "2026-12-11T10:55:00.000Z",
    "series": "F2 / F3",
    "result": false,
    "summary": "Formula 1's official feeder series - Formula 2 and Formula 3 - will part ways with engine builder Mecachrome, moving to fellow French engineering firm ORECA instead. Mecachrome engines have powered both championships…",
@@ -415,16 +455,6 @@
    "result": false,
    "summary": "eKartingNews has launched a new program for social media and the EKN Radio Network – Face2Face. The show is broadcasted live over Facebook and YouTube, with the audio version making its way to the only 24 hour / 7 days…",
    "image": null
-  },
-  {
-   "title": "2026 eKartingNews.com Driver Rankings presented by Stilo USA – Shifterkart – Final",
-   "url": "https://www.ekartingnews.com/2026/12/10/2026-ekartingnews-com-driver-rankings-presented-by-stilo-usa-shifterkart-final/",
-   "source": "eKartingNews",
-   "date": "2026-12-10T18:45:36.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "The final standings for the 2026 eKartingNews.com Shifterkart Driver Rankings presented by Stilo USA have been tabulated. A total of 186 drivers took part in the 49 selected races across the United States over the last…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2025/04/EKN-Driver-Rankings-2025-logo-300x200.jpg"
   },
   {
    "title": "Quartararo's Yamaha 'uncle' will miss him more than you may think",
@@ -627,16 +657,6 @@
    "image": null
   },
   {
-   "title": "Top five roles on Motorsport Jobs this week",
-   "url": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10881762/10881762/",
-   "source": "Autosport",
-   "date": "2026-12-09T12:17:52.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "1. Arrow McLaren IndyCar Team - Register Your Interest – Engineering Internships - Indianapolis The Arrow McLaren IndyCar Team has the opportunity to register your interest for future Engineering Internships. You will…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg"
-  },
-  {
    "title": "Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar",
    "url": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
    "source": "RaceFans",
@@ -648,13 +668,13 @@
   },
   {
    "title": "Formula E launches new initiative to help female karters",
-   "url": "https://www.autosport.com/formula-e/news/formula-e-launches-new-initiative-to-help-female-karters/10881739/",
-   "source": "Autosport",
-   "date": "2026-12-09T11:03:18.000Z",
+   "url": "https://www.motorsport.com/formula-e/news/formula-e-launches-new-initiative-to-help-female-karters/10881737/",
+   "source": "Motorsport.com",
+   "date": "2026-12-09T11:01:40.000Z",
    "series": "Formula E",
    "result": false,
    "summary": "Formula E has launched a new initiative called the Women’s Driver Programme (WDP) that aims to boost the chances of female racers reaching the grid. The programme directly targets the structural and financial barriers…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QG7vdY/s6/track-action.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEDAwE0/s6/women-drivers-2.jpg"
   },
   {
    "title": "Mercedes still chasing first WEC victory after two LMGT3 seasons",
@@ -1117,16 +1137,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6lmAmM40/s6/shane-van-gisbergen-trackhouse.jpg"
   },
   {
-   "title": "GTD Pro champions Verhagen, De Phillippi reunite at newcomer Hanley Motorsports for 2027 IMSA campaign",
-   "url": "https://www.motorsport.com/imsa/news/gtd-pro-champions-verhagen-de-phillippi-reunite-at-newcomer-hanley-motorsports-for-2027-imsa-campai/10880496/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T18:03:42.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Reigning IMSA WeatherTech SportsCar Championship GTD Pro champions Neil Verhagen and Connor De Phillippi will reunite for a full-season title defense in 2027, joined by Max Hesse and Jordan Pepper to complete the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgr39Y/s6/hyvjeu-wuaatcg.jpg"
-  },
-  {
    "title": "BMW finalizes 2027 prototype lineups with Dan Harper joining IMSA GTP squad",
    "url": "https://www.motorsport.com/imsa/news/bmw-finalizes-2027-prototype-lineups-with-dan-harper-joining-imsa-gtp-squad/10880529/",
    "source": "Motorsport.com",
@@ -1267,16 +1277,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2dEoVRLY/s6/adrien-fourmaux-alexandre-cori.jpg"
   },
   {
-   "title": "Carson Hocevar to represent United States at Race of Champions with Travis Pastrana",
-   "url": "https://www.motorsport.com/nascar-cup/news/carson-hocevar-to-represent-united-states-at-race-of-champions-with-travis-pastrana/10879973/",
-   "source": "Motorsport.com",
-   "date": "2026-12-03T00:09:13.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Team USA will feature Travis Pastrana and Carson Hocevar at the Race of Champions in New Zealand next month. The event is set to be held in Wellington from January 9-10 ahead of the 2027 racing season. Hocevar is one of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7AyJK6/s6/carson-hocevar-spire-motorspor.jpg"
-  },
-  {
    "title": "This Week In Karting: EP103 – November 30, 2026",
    "url": "https://www.ekartingnews.com/2026/12/02/this-week-in-karting-ep103-november-30-2026/",
    "source": "eKartingNews",
@@ -1285,16 +1285,6 @@
    "result": false,
    "summary": "eKartingNews.com is the hub of the karting world, providing you with all the latest news, insider information and race reports from events around the globe. ‘This Week In Karting’ helps to tie everything together in one…",
    "image": null
-  },
-  {
-   "title": "2026 Rotax Max Challenge Grand Finals – Team USA – Report",
-   "url": "https://www.ekartingnews.com/2026/12/02/2026-rotax-max-challenge-grand-finals-team-usa-report/",
-   "source": "eKartingNews",
-   "date": "2026-12-02T18:42:43.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "The 2026 Rotax Max Challenge Grand Finals is scheduled for November 7-14 at the Kartodromo Internacional do Algarve in Portimão, Portugal. A total of 424 drivers from over 50 countries will compete in eight categories…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/Rotax-2026-GrandFinals-USA-Team-Karts-300x200.jpg"
   },
   {
    "title": "Würth named title sponsor for 2027 IndyCar race at Phoenix Raceway; February Open Test set",
@@ -1625,16 +1615,6 @@
    "result": true,
    "summary": "Tomoki Nojiri ended a year-long Super Formula win drought in the final race of the season at Suzuka on Sunday, beating newly-crowned champion Kakunoshin Ohta. Team Mugen driver Nojiri converted a record-extending 26th…",
    "image": "https://cdn-1.motorsport.com/images/amp/YMXb8LG2/s6/tomoki-nojiri-team-mugen-autob.jpg"
-  },
-  {
-   "title": "Super Formula Suzuka: Kakunoshin Ohta secures title in dramatic fashion as Ayumu Iwasa wins Race 1",
-   "url": "https://www.motorsport.com/super-formula/news/super-formula-suzuka-kakunoshin-ohta-secures-title-in-dramatic-fashion-as-ayumu-iwasa-wins-race-1/10876353/",
-   "source": "Motorsport.com",
-   "date": "2026-11-21T07:16:49.000Z",
-   "series": "Super Formula",
-   "result": true,
-   "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXykEG6/s6/kakunoshin-ohta-docomo-team-da.jpg"
   }
  ]
 }
