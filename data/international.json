@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:27:52.986Z",
+ "updated": "2026-12-13T14:56:50.942Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,14 +148,14 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IndyCar": 15,
   "MotoGP": 15,
-  "Formula E": 6,
   "IMSA": 11,
+  "Karting": 15,
+  "IndyCar": 15,
+  "Formula E": 6,
   "NASCAR": 14,
-  "Karting": 14,
-  "WEC": 14,
-  "Super Formula": 6,
+  "WEC": 13,
+  "Super Formula": 5,
   "WRC": 11,
   "F2 / F3": 1,
   "Motorsport": 1,
@@ -166,54 +166,204 @@
  },
  "items": [
   {
-   "title": "What struck me most about Antonelli just hours after his title win",
-   "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+   "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
+   "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
    "source": "Formula1.com",
-   "date": "2026-12-13T01:27:52.986Z",
+   "date": "2026-12-13T14:56:50.942Z",
    "series": "F1",
    "result": false,
-   "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
+   "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
    "image": null
   },
   {
-   "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
-   "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+   "title": "The 5 teams who could win the 2027 F1 title",
+   "url": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
    "source": "Formula1.com",
-   "date": "2026-12-13T01:27:52.986Z",
+   "date": "2026-12-13T14:56:50.942Z",
    "series": "F1",
    "result": false,
-   "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+   "summary": "We take a look at which teams are most likely to be celebrating winning the team title in 2027.",
    "image": null
   },
   {
-   "title": "V8 power unit framework approved by FIA for 2030",
-   "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+   "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
+   "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
    "source": "Formula1.com",
-   "date": "2026-12-13T01:27:52.986Z",
+   "date": "2026-12-13T14:56:50.942Z",
    "series": "F1",
    "result": false,
-   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
+   "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
    "image": null
   },
   {
-   "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
-   "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/",
+   "title": "Inside the operation to photograph an F1 season finale",
+   "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+   "source": "Formula1.com",
+   "date": "2026-12-13T14:56:50.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
+   "image": null
+  },
+  {
+   "title": "Norris has been a great Champion – and doubtless will be again",
+   "url": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
+   "source": "Formula1.com",
+   "date": "2026-12-13T14:56:50.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025.",
+   "image": null
+  },
+  {
+   "title": "Why Aston Martin turned to Wheatley",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
+   "source": "Formula1.com",
+   "date": "2026-12-13T14:56:50.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a…",
+   "image": null
+  },
+  {
+   "title": "Aston Martin announce Wheatley as new Team Principal",
+   "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+   "source": "Formula1.com",
+   "date": "2026-12-13T14:56:50.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
+   "image": null
+  },
+  {
+   "title": "Marc Marquez finally celebrates his 10th title in Cervera with Ducati",
+   "url": "https://www.motorsport.com/motogp/news/video-marquez-finally-celebrates-his-10th-title-in-cervera-with-ducati/10882618/",
    "source": "Motorsport.com",
-   "date": "2026-12-12T19:00:04.000Z",
-   "series": "F1",
+   "date": "2026-12-13T14:17:02.000Z",
+   "series": "MotoGP",
    "result": false,
-   "summary": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them. On Anas Bukhash’s #ABtalks podcast, the 22-year-old Red Bull Racing driver offered a strikingly…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg"
+   "summary": "After the planned celebration of his eighth MotoGP title at Circuit de Barcelona-Catalunya was postponed until 2027, Marc Marquez has finally held an intimate celebration in his hometown of Cervera, accompanied by his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AadwY/s6/marc-marquez-ducati-team-2.jpg"
   },
   {
-   "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
-   "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/",
+   "title": "Why Diogo Moreira isn't feeling the pressure of becoming Fabio Quartararo's team-mate",
+   "url": "https://www.motorsport.com/motogp/news/why-diogo-moreira-isnt-feeling-the-pressure-of-becoming-fabio-quartararos-team-mate/10882284/",
    "source": "Motorsport.com",
-   "date": "2026-12-12T18:00:05.000Z",
+   "date": "2026-12-13T14:00:02.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Diogo Moreira believes teaming up with Fabio Quartararo at the factory Honda squad will help him raise his bar in MotoGP in 2027. In his rookie campaign in the premier class, the 22-year-old completed every grand prix…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L7RmY/s6/diogo-moreira-team-lcr-honda.jpg"
+  },
+  {
+   "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
+   "url": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T13:00:01.000Z",
    "series": "F1",
    "result": false,
-   "summary": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc. The seven-time champion finished ahead of Leclerc in the drivers'…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg"
+   "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg"
+  },
+  {
+   "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
+   "url": "https://www.motorsport.com/wec/news/whats-new-in-the-aston-martin-valkyrie-evo-update-for-2027/10882270/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T12:30:03.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Aston Martin is set to introduce the first major upgrade to its Valkyrie Le Mans Hypercar in 2027, incorporating a host of developments ahead of its third season in both the World Endurance Championship and the IMSA…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zpq32/s6/aston-martin-valkyrie-silverst.jpg"
+  },
+  {
+   "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
+   "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T12:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari Formula 1 driver Charles Leclerc has been spotted driving his personalised Ferrari 812 Competizione Aperta around Monte Carlo's Casino Square after the season-ending Abu Dhabi Grand Prix last weekend. Footage of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg"
+  },
+  {
+   "title": "Liam Lawson questioned whether “they were waiting for me to fail” amid F1 contract delay",
+   "url": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
+   "source": "Crash.net",
+   "date": "2026-12-13T12:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Liam Lawson has opened up about the delay behind his new F1 contract.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460272_hires.jpg?width=1200"
+  },
+  {
+   "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
+   "url": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T11:45:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren's Lando Norris has swapped helmets with Mercedes' Kimi Antonelli, who succeeded him as Formula 1 world champion in 2026. Norris shared a video and seven photos of the exchange on Instagram on Saturday, under the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg"
+  },
+  {
+   "title": "Nico Hulkenberg and Kevin Magnussen reunite for karting rematch: “Here we go again”",
+   "url": "https://www.motorsport.com/culture/news/here-we-go-again-nico-hulkenberg-and-kevin-magnussen-reunite-for-karting-rematch/10882512/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T11:30:03.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "Two years after sharing a Formula 1 garage at Haas, Nico Hulkenberg and Kevin Magnussen are back trading apexes - this time indoors on electric karts. On Saturday, 12 December, mutual cybersecurity partner Admin By…",
+   "image": "https://cdn-1.motorsport.com/images/amp/254gB3M0/s6/kevin-magnussen-haas-f1-team-n-a10882512-b708-2.jpg"
+  },
+  {
+   "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
+   "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T11:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton has explained why he feels “two and a half years younger” to guard against an increased risk of burnout as Formula 1 seasons become continuously more demanding. The championship is currently hosting its…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg"
+  },
+  {
+   "title": "Why Honda's 2027 F1 engine is already in trouble",
+   "url": "https://www.the-race.com/formula-1/why-hondas-2027-f1-engine-is-already-in-trouble/",
+   "source": "The Race",
+   "date": "2026-12-13T10:39:38.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There are already worrying signs for Honda's 2027 engine...",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1461196_HiRes.jpg"
+  },
+  {
+   "title": "Collectors can buy official Formula 1 show cars at new F1 Authentics Las Vegas showroom",
+   "url": "https://www.motorsport.com/culture/news/f1-authentics-previews-first-international-showroom-opening-at-las-vegass-grand-prix-plaza-in-2027/10882499/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T10:16:45.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1 collectors heading to Las Vegas will soon be able to walk into a showroom just off the Strip and buy a full-scale grand prix show car straight off the floor. On 8 December, F1 Authentics - operated by UK-based…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAMzOY/s6/andrea-kimi-antonelli-mercedes-a10882499-b708-2.jpg"
+  },
+  {
+   "title": "Reviewing all MotoGP supersubs in 2026",
+   "url": "https://www.motorsport.com/motogp/news/reviewing-all-motogp-supersubs-in-2026/10882275/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T10:00:04.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Stand-in riders were in high demand in MotoGP this year, with nine of the 22 full-season entrants sidelined from races due to injury or illness at some point. Four other riders withdrew mid-weekend on at least one…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDoX2/s6/cal-crutchlow-team-lcr-honda.jpg"
+  },
+  {
+   "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+   "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/",
+   "source": "Autosport",
+   "date": "2026-12-13T09:15:24.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg"
   },
   {
    "title": "FIA grants NASCAR and IndyCar ten-year permit for international events",
@@ -226,124 +376,24 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YMdwNyV2/s6/general-view.jpg"
   },
   {
-   "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-   "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/",
+   "title": "Crash statistics revealed for 2026 MotoGP season",
+   "url": "https://www.autosport.com/motogp/news/crash-stats-revealed-for-motogp-2026/10882421/",
    "source": "Autosport",
-   "date": "2026-12-12T17:04:09.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg"
-  },
-  {
-   "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T16:00:47.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Mercedes Formula 1 boss Toto Wolff was supposed to pick up a trophy at the FIA Awards in Shanghai. First, though, he had something to hand over himself: a used piston from the Mercedes engine that powered George Russell…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg"
-  },
-  {
-   "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
-   "url": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T16:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "1997 Formula 1 champion Jacques Villeneuve believes Max Verstappen's end to the 2026 season should worry the rest of the Formula 1 grid going into 2027. The Red Bull driver won five of the final eight grands prix…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg"
-  },
-  {
-   "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
-   "url": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T15:05:01.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item. Trading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", which will be found in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg"
-  },
-  {
-   "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
-   "url": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T14:05:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Oscar Piastri found a new way to save weight at the end of what was a mixed Formula 1 season for the Australian, by cutting off a team member's beard. The McLaren driver posted photos on Instagram from Yas Marina…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDBPe0/s6/oscar-piastri-mclaren-a10882440-b708-2.jpg"
-  },
-  {
-   "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
-   "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T14:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari.jpg"
-  },
-  {
-   "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
-   "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/",
-   "source": "Autosport",
-   "date": "2026-12-12T14:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg"
-  },
-  {
-   "title": "Kimi Antonelli finally lifts F1 world championship trophy as Max Verstappen misses FIA gala in Shanghai",
-   "url": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-   "source": "Crash.net",
-   "date": "2026-12-12T14:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/8db2548d-3b36-7bfd-f16f-86470abe1a46.jpg?width=1200"
-  },
-  {
-   "title": "Isack Hadjar reflects on the “shame” of his 2025 F1 debut crash: “My world collapsed”",
-   "url": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T13:35:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Before Isack Hadjar became a Red Bull Racing polesitter, his Formula 1 career began with one of the cruellest starts in modern grand prix history. Speaking on Anas Bukhash’s #ABtalks podcast, the 22-year-old revisited…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyZr0/s6/isack-hadjar-red-bull-racing-a10882098-b707-2.jpg"
-  },
-  {
-   "title": "MotoGP crash statistics: Who fell the most during the 2026 season?",
-   "url": "https://www.motorsport.com/motogp/news/motogp-crash-statistics-2026-who-fell-the-most-during-the-season/10882294/",
-   "source": "Motorsport.com",
    "date": "2026-12-12T13:00:03.000Z",
    "series": "MotoGP",
    "result": false,
    "summary": "The 2026 MotoGP season, comprising 22 race weekends with a sprint and a grand prix scheduled at each round, is now complete. Alongside the final standings in the riders' championship, manufacturers' championship and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmoZ6/s6/raul-fernandez-trackhouse-raci-2.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAmG90/s6/alex-marquez-gresini-racing-2.jpg"
   },
   {
-   "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
-   "url": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T12:57:19.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Life as the 2026 Formula 1 world champion has kept Kimi Antonelli busy since the season came to an end, but this hasn't stopped him from squeeaing in some screen time on the biggest game of the year. A picture has gone…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJor2/s6/andrea-kimi-antonelli-mercedes-a10882438-b708-2.jpg"
-  },
-  {
-   "title": "How the FIA manages track-by-track energy limits to unlock GEN4’s potential",
-   "url": "https://www.motorsport.com/formula-e/news/how-the-fia-manages-energy-limits-in-gen4/10882308/",
-   "source": "Motorsport.com",
+   "title": "Over 40 layouts simulated: how the FIA will unlock Gen4's potential with energy limits",
+   "url": "https://www.autosport.com/formula-e/news/over-40-layouts-simulated-how-fia-will-unlock-gen-4-potential/10882420/",
+   "source": "Autosport",
    "date": "2026-12-12T12:15:02.000Z",
    "series": "Formula E",
    "result": false,
    "summary": "Gen4 marks the biggest and most ambitious technical leap in Formula E's history. More power, greater energy recovery capability, more than double the downforce of the Gen3 and increased freedom for manufacturers. Small…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXR7BMY/s6/track-action-2.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/0Lder1m0/s6/track-action-2.jpg"
   },
   {
    "title": "Why claims about Nicolo Bulega's 850cc advantage were overblown",
@@ -546,14 +596,14 @@
    "image": "https://cdn-1.motorsport.com/images/amp/725jKyJY/s6/wec-hypercar-eckpunkte-fuer-2030-durch-fia-fixiert-aber-26121001.jpg"
   },
   {
-   "title": "WRC introduces superlicence amid wider 2027 changes",
-   "url": "https://www.autosport.com/wrc/news/wrc-introduces-superlicence-for-2027/10881995/",
-   "source": "Autosport",
-   "date": "2026-12-10T12:23:23.000Z",
+   "title": "FIA introduces WRC superlicence, ratifies 2027 structure changes",
+   "url": "https://www.motorsport.com/wrc/news/fia-introduces-wrc-superlicence-ratifies-2027-structure-changes/10881993/",
+   "source": "Motorsport.com",
+   "date": "2026-12-10T12:11:00.000Z",
    "series": "WRC",
    "result": false,
    "summary": "The FIA has introduced a superlicence requirement for drivers competing in the Rally1 class of the World Rally Championship, while ratifying proposed changes to the class structure for 2027. Confirmation of the new…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEXDX2/s6/sebastien-ogier-vincent-landai-2.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/2d1k4q7Y/s6/all-wrc-drivers.jpg"
   },
   {
    "title": "Jorge Martin: ‘Francesco Bagnaia has no idea how strong a rival he will face at Aprilia’",
@@ -956,16 +1006,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6grBvmnY/s6/cleetus-mcfarland-no-33-richar.jpg"
   },
   {
-   "title": "Rossi takes dig at Agostini and Marquez over 10th title celebration",
-   "url": "https://www.autosport.com/motogp/news/rossi-takes-dig-at-agostini-and-marquez-over-10th-title-celebration/10881319/",
-   "source": "Autosport",
-   "date": "2026-12-07T15:28:25.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Valentino Rossi has taken swipe at the way Marc Marquez celebrated his 10th world title with Giacomo Agostini, as the rift between the two MotoGP stars refuses to die down. During Marquez's championship celebrations in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9Erq5Y/s6/giacomo-agostini-marc-marquez--2.jpg"
-  },
-  {
    "title": "Wayne Taylor Racing confirms 2027 IMSA GTD lineup with new Lamborghini Temerario GT3",
    "url": "https://www.motorsport.com/imsa/news/wayne-taylor-racing-confirms-2027-imsa-gtd-lineup-with-new-lamborghini-temerario-gt3/10881301/",
    "source": "Motorsport.com",
@@ -974,16 +1014,6 @@
    "result": false,
    "summary": "Wayne Taylor Racing announced today the drivers set to contest in the #45 DEX Lamborghini Temerario GT3 for the 2027 IMSA WeatherTech SportsCar Championship. The upcoming campaign marks the organization’s fourth full…",
    "image": "https://cdn-1.motorsport.com/images/amp/YpbPRZj0/s6/45-wayne-taylor-racing-lamborg.jpg"
-  },
-  {
-   "title": "Aprilia: Pecco Bagnaia bringing new energy but needs time to adapt",
-   "url": "https://www.motorsport.com/motogp/news/aprilia-pecco-bagnaia-bringing-new-energy-but-needs-time-to-adapt/10881171/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T13:49:47.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Aprilia believes Pecco Bagnaia’s arrival has injected fresh blood into the team, but admits the two-time MotoGP champion needs more time to adapt to the new 2027 regulations. The Noale factory has signed the former…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdK9JMY/s6/francesco-bagnaia-aprilia-raci.jpg"
   },
   {
    "title": "Quad Cities Grand Prix Established for 2027",
@@ -1004,16 +1034,6 @@
    "result": false,
    "summary": "Porsche has officially confirmed at its traditional end-of-season celebration, the \"Night of Champions\", that DTM champion Thomas Preining's works contract has been extended. The 28-year-old Austrian, whose two-year…",
    "image": "https://cdn-1.motorsport.com/images/amp/e2d4qmn2/s6/preining-vertrag-verlaengert-porsche-fahrerkader-fuer-2027-laesst-fragen-offen-26120502.jpg"
-  },
-  {
-   "title": "Yamaha's 850cc bike still lacks top speed, but shows promise in other areas",
-   "url": "https://www.motorsport.com/motogp/news/topspeed-bleibt-yamaha-problem-aber-lob-fur-turning-und-kurvenspeed/10880246/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T10:43:32.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Yamaha's new 850cc MotoGP prototype was not among the fastest bikes at the Valencia test, as Ai Ogura and Jorge Martin rode the M1 and the new Pirelli tyres for the first time. The opening day of testing in MotoGP's new…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaVAJ2/s6/jorge-martin-yamaha-factory-ra.jpg"
   },
   {
    "title": "Victor Martins lands Aston Martin Hypercar seat after Alpine’s WEC exit",
@@ -1044,16 +1064,6 @@
    "result": true,
    "summary": "Kalle Rovanpera claimed victory on his return to rallying by winning Rallye National Hivernal du Devoluy in preparation for a World Rally Championship comeback in 2027. The two-time world champion was among a host of…",
    "image": "https://cdn-1.motorsport.com/images/amp/63QaRGJ2/s6/kalle-rovnapera.jpg"
-  },
-  {
-   "title": "Porsche Penske Motorsport targets IMSA GTP title return with revised 2027 lineup",
-   "url": "https://www.motorsport.com/imsa/news/porsche-penske-motorsport-targets-imsa-gtp-title-return-with-revised-2027-lineup/10880844/",
-   "source": "Motorsport.com",
-   "date": "2026-12-05T22:18:35.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Porsche Penske Motorsport has finalized its driver pairings for the 2027 IMSA WeatherTech SportsCar Championship, pairing Felipe Nasr with Julien Andlauer in the #7 Porsche 963 and Kevin Estre with Laurin Heinrich in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXRVaBY/s6/6-porsche-penske-motorsport-po.jpg"
   },
   {
    "title": "Tony Stewart blasts \"pansy ass\" electric cars in unfiltered interview",
@@ -1516,16 +1526,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgOQDY/s6/kakunoshin-ohta-docomo-team-da.jpg"
   },
   {
-   "title": "Why Peugeot is quitting WEC’s Hypercar class",
-   "url": "https://www.motorsport.com/wec/news/why-peugeot-is-quitting-wecs-hypercar-class/10877358/",
-   "source": "Motorsport.com",
-   "date": "2026-11-24T09:11:32.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Peugeot’s decision to step away from the World Endurance Championship at the end of 2026 has come as a major surprise. It was one of the first mainstream manufacturers to commit to the new Hypercar regulations, making…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZx9v3Y/s6/93-peugeot-totalenergies-peuge-2.jpg"
-  },
-  {
    "title": "Peugeot quits WEC, Citroen and Opel to wind down Formula E programmes",
    "url": "https://www.motorsport.com/wec/news/peugeot-quits-wec-citroen-and-opel-wind-down-formula-e-programmes/10877193/",
    "source": "Motorsport.com",
@@ -1554,16 +1554,6 @@
    "result": false,
    "summary": "Timo Glock had a broad grin on his face after his surprise test day in the Land Porsche at the Hockenheimring on the 12th of October. \"Now I definitely feel like carrying on,\" says the 44-year-old, who has two tough DTM…",
    "image": "https://cdn-1.motorsport.com/images/amp/B6b4vGB2/s6/glock-nach-land-porsche-test-freude-seit-zwei-jahren-nicht-mehr-so-gross-26111301.jpg"
-  },
-  {
-   "title": "Super Formula Suzuka: Tomoki Nojiri breaks drought with win in season finale",
-   "url": "https://www.motorsport.com/super-formula/news/super-formula-suzuka-tomoki-nojiri-breaks-drought-with-win-in-season-finale/10876716/",
-   "source": "Motorsport.com",
-   "date": "2026-11-22T06:32:41.000Z",
-   "series": "Super Formula",
-   "result": true,
-   "summary": "Tomoki Nojiri ended a year-long Super Formula win drought in the final race of the season at Suzuka on Sunday, beating newly-crowned champion Kakunoshin Ohta. Team Mugen driver Nojiri converted a record-extending 26th…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXb8LG2/s6/tomoki-nojiri-team-mugen-autob.jpg"
   }
  ]
 }
