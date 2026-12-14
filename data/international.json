@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:56:50.942Z",
+ "updated": "2026-12-14T05:32:44.318Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -148,6 +148,7 @@
  ],
  "bySeries": {
   "F1": 15,
+  "Motorsport": 1,
   "MotoGP": 15,
   "IMSA": 11,
   "Karting": 15,
@@ -158,13 +159,102 @@
   "Super Formula": 5,
   "WRC": 11,
   "F2 / F3": 1,
-  "Motorsport": 1,
   "DTM": 8,
   "Dakar": 2,
   "BTCC": 4,
   "Supercars": 3
  },
  "items": [
+  {
+   "title": "What struck me most about Antonelli just hours after his title win",
+   "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+   "source": "Formula1.com",
+   "date": "2026-12-14T05:32:44.318Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
+   "image": null
+  },
+  {
+   "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+   "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+   "source": "Formula1.com",
+   "date": "2026-12-14T05:32:44.318Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+   "image": null
+  },
+  {
+   "title": "V8 power unit framework approved by FIA for 2030",
+   "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+   "source": "Formula1.com",
+   "date": "2026-12-14T05:32:44.318Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
+   "image": null
+  },
+  {
+   "title": "George Russell and Kimi Antonelli reveal dream racing series away from F1",
+   "url": "https://www.motorsport.com/culture/news/before-fighting-back-in-27-russell-and-antonelli-reveal-dream-series-winter-plans-and-2027-mindset-/10882648/",
+   "source": "Motorsport.com",
+   "date": "2026-12-14T00:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fresh off collecting their silverware at Saturday’s 2026 FIA Awards in Shanghai, Mercedes team-mates Kimi Antonelli and George Russell traded race telemetry for fan-submitted questions - revealing shared…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10882648-b708-2.jpg"
+  },
+  {
+   "title": "George Russell reveals his dream car in heartwarming FIA awards video",
+   "url": "https://www.motorsport.com/culture/news/george-russell-reveals-his-dream-car-daily-driver-and-biggest-dream-in-heartwarming-fia-awards-chat/10882645/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T23:23:42.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Even in a tuxedo at Formula 1’s most formal night of the year, George Russell found time to answer a nine-year-old’s biggest questions - and offered a surprisingly grounded glimpse beyond the race track. Attending…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbAapg0/s6/george-russell-mercedes-a10882645-b708-2.jpg"
+  },
+  {
+   "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
+   "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+   "source": "Crash.net",
+   "date": "2026-12-13T20:59:13.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200"
+  },
+  {
+   "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+   "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
+   "source": "Autosport",
+   "date": "2026-12-13T19:33:21.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg"
+  },
+  {
+   "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
+   "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T19:28:59.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg"
+  },
+  {
+   "title": "The story behind F1's world championship trophy",
+   "url": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/",
+   "source": "Motorsport.com",
+   "date": "2026-12-13T16:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg"
+  },
   {
    "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
    "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
@@ -256,16 +346,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6x7L7RmY/s6/diogo-moreira-team-lcr-honda.jpg"
   },
   {
-   "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
-   "url": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/",
-   "source": "Motorsport.com",
-   "date": "2026-12-13T13:00:01.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg"
-  },
-  {
    "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
    "url": "https://www.motorsport.com/wec/news/whats-new-in-the-aston-martin-valkyrie-evo-update-for-2027/10882270/",
    "source": "Motorsport.com",
@@ -274,36 +354,6 @@
    "result": false,
    "summary": "Aston Martin is set to introduce the first major upgrade to its Valkyrie Le Mans Hypercar in 2027, incorporating a host of developments ahead of its third season in both the World Endurance Championship and the IMSA…",
    "image": "https://cdn-1.motorsport.com/images/amp/6b8Zpq32/s6/aston-martin-valkyrie-silverst.jpg"
-  },
-  {
-   "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
-   "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/",
-   "source": "Motorsport.com",
-   "date": "2026-12-13T12:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari Formula 1 driver Charles Leclerc has been spotted driving his personalised Ferrari 812 Competizione Aperta around Monte Carlo's Casino Square after the season-ending Abu Dhabi Grand Prix last weekend. Footage of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg"
-  },
-  {
-   "title": "Liam Lawson questioned whether “they were waiting for me to fail” amid F1 contract delay",
-   "url": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
-   "source": "Crash.net",
-   "date": "2026-12-13T12:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Liam Lawson has opened up about the delay behind his new F1 contract.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460272_hires.jpg?width=1200"
-  },
-  {
-   "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
-   "url": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/",
-   "source": "Motorsport.com",
-   "date": "2026-12-13T11:45:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren's Lando Norris has swapped helmets with Mercedes' Kimi Antonelli, who succeeded him as Formula 1 world champion in 2026. Norris shared a video and seven photos of the exchange on Instagram on Saturday, under the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg"
   },
   {
    "title": "Nico Hulkenberg and Kevin Magnussen reunite for karting rematch: “Here we go again”",
@@ -316,36 +366,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/254gB3M0/s6/kevin-magnussen-haas-f1-team-n-a10882512-b708-2.jpg"
   },
   {
-   "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
-   "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/",
-   "source": "Motorsport.com",
-   "date": "2026-12-13T11:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton has explained why he feels “two and a half years younger” to guard against an increased risk of burnout as Formula 1 seasons become continuously more demanding. The championship is currently hosting its…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg"
-  },
-  {
-   "title": "Why Honda's 2027 F1 engine is already in trouble",
-   "url": "https://www.the-race.com/formula-1/why-hondas-2027-f1-engine-is-already-in-trouble/",
-   "source": "The Race",
-   "date": "2026-12-13T10:39:38.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "There are already worrying signs for Honda's 2027 engine...",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1461196_HiRes.jpg"
-  },
-  {
-   "title": "Collectors can buy official Formula 1 show cars at new F1 Authentics Las Vegas showroom",
-   "url": "https://www.motorsport.com/culture/news/f1-authentics-previews-first-international-showroom-opening-at-las-vegass-grand-prix-plaza-in-2027/10882499/",
-   "source": "Motorsport.com",
-   "date": "2026-12-13T10:16:45.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Formula 1 collectors heading to Las Vegas will soon be able to walk into a showroom just off the Strip and buy a full-scale grand prix show car straight off the floor. On 8 December, F1 Authentics - operated by UK-based…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YWKAMzOY/s6/andrea-kimi-antonelli-mercedes-a10882499-b708-2.jpg"
-  },
-  {
    "title": "Reviewing all MotoGP supersubs in 2026",
    "url": "https://www.motorsport.com/motogp/news/reviewing-all-motogp-supersubs-in-2026/10882275/",
    "source": "Motorsport.com",
@@ -354,16 +374,6 @@
    "result": false,
    "summary": "Stand-in riders were in high demand in MotoGP this year, with nine of the 22 full-season entrants sidelined from races due to injury or illness at some point. Four other riders withdrew mid-weekend on at least one…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDoX2/s6/cal-crutchlow-team-lcr-honda.jpg"
-  },
-  {
-   "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-   "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/",
-   "source": "Autosport",
-   "date": "2026-12-13T09:15:24.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg"
   },
   {
    "title": "FIA grants NASCAR and IndyCar ten-year permit for international events",
@@ -516,10 +526,10 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YpbA35Z0/s6/race-start-2.jpg"
   },
   {
-   "title": "Fukuzumi tops Suzuka test as rookies sample Super Formula machinery",
-   "url": "https://www.autosport.com/super-formula/news/fukuzumi-tops-suzuka-test-as-rookies-sample-super-formula-machinery/10882127/",
-   "source": "Autosport",
-   "date": "2026-12-11T07:12:58.000Z",
+   "title": "Nirei Fukuzumi tops Suzuka test as several newcomers sample Super Formula cars",
+   "url": "https://www.motorsport.com/super-formula/news/nirei-fukuzumi-tops-suzuka-test-as-several-newcomers-sample-super-formula-cars/10882125/",
+   "source": "Motorsport.com",
+   "date": "2026-12-11T07:12:07.000Z",
    "series": "Super Formula",
    "result": false,
    "summary": "Nirei Fukuzumi concluded post-season Super Formula testing at Suzuka with the fastest time overall as Honda junior Taito Kato set the best time of the rookie drivers present. Rookie Racing Toyota driver Fukuzumi posted…",
@@ -574,16 +584,6 @@
    "result": false,
    "summary": "American karting standout Dutch Westbrook has put an exclamation point on an impressive 2026 season, showcasing his talent and the performance of the Benik chassis against some of the best young kart racers in the…",
    "image": "https://www.ekartingnews.com/wp-content/uploads/2016/08/Benik-logo-300x200.jpg"
-  },
-  {
-   "title": "Featured Comment: Hamilton focused attention where it belongs in row with Musk",
-   "url": "https://www.racefans.net/2026/12/10/featured-comment-hamilton-focused-attention-where-it-belongs-in-row-with-musk/",
-   "source": "RaceFans",
-   "date": "2026-12-10T13:27:41.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Hamilton was right not to \"take the bait\" in argument with Musk",
-   "image": null
   },
   {
    "title": "FIA locks in 2030 WEC Hypercar framework, but major questions remain",
