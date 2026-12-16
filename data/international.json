@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:58:17.068Z",
+ "updated": "2026-12-16T07:57:14.140Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,22 +148,172 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IMSA": 12,
+  "NASCAR": 15,
+  "IMSA": 11,
+  "DTM": 8,
+  "IndyCar": 15,
   "MotoGP": 15,
   "Motorsport": 4,
-  "NASCAR": 14,
   "Karting": 14,
-  "WRC": 13,
+  "WRC": 12,
   "Supercars": 4,
-  "WEC": 13,
+  "WEC": 14,
   "Super Formula": 6,
-  "DTM": 7,
-  "IndyCar": 15,
   "Formula E": 5,
   "Dakar": 2,
   "BTCC": 3
  },
  "items": [
+  {
+   "title": "Which drivers made the overall 2026 Power Rankings list?",
+   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
+   "source": "Formula1.com",
+   "date": "2026-12-16T07:57:14.140Z",
+   "series": "F1",
+   "result": false,
+   "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the…",
+   "image": null
+  },
+  {
+   "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
+   "url": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
+   "source": "Formula1.com",
+   "date": "2026-12-16T07:57:14.140Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin.",
+   "image": null
+  },
+  {
+   "title": "6 Winners and 5 Losers from the 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
+   "source": "Formula1.com",
+   "date": "2026-12-16T07:57:14.140Z",
+   "series": "F1",
+   "result": false,
+   "summary": "As the dust settles on a memorable 2026 season, which featured a range of emotions for drivers and teams up and down the grid, we pick our winners and losers…",
+   "image": null
+  },
+  {
+   "title": "Why Vasseur has walked away from Ferrari on his own terms",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+   "source": "Formula1.com",
+   "date": "2026-12-16T07:57:14.140Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Following the news that Fred Vasseur has resigned from his role as Ferrari Team Principal, Lawrence Barretto examines what led up to his departure, as well as what steps the team might take next.",
+   "image": null
+  },
+  {
+   "title": "The key moments of Vasseur’s stint as Ferrari team boss",
+   "url": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
+   "source": "Formula1.com",
+   "date": "2026-12-16T07:57:14.140Z",
+   "series": "F1",
+   "result": false,
+   "summary": "On Monday morning, Ferrari made the shock announcement that they had accepted Fred Vasseur’s resignation as Team Principal – ending a four-year stint full of highs, lows and everything in between. With the dust settling…",
+   "image": null
+  },
+  {
+   "title": "Piastri takes a step backwards as Norris is McLaren’s only race-winner in 2026 | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
+   "source": "RaceFans",
+   "date": "2026-12-16T07:15:43.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Oscar Piastri pushed Lando Norris harder and harder over their first three seasons as team mates but his progress reversed as he struggled with McLaren's 2026 car.",
+   "image": null
+  },
+  {
+   "title": "Judge to JGR: 'This can't be a trial by surprise' in Gabehart, Spire case",
+   "url": "https://www.motorsport.com/nascar-cup/news/judge-to-jgr-this-cant-be-a-trial-by-surprise-in-gabehart-spire-case/10883095/",
+   "source": "Motorsport.com",
+   "date": "2026-12-16T05:10:22.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Judge Susan C. Rodriguez told Joe Gibbs Racing on Tuesday that its trade secrets lawsuits against Chris Gabehart and Spire Motorsports cannot become 'a trial by surprise at the 11th hour.' This came during a summary…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXRkppY/s6/wesdisnc.jpg"
+  },
+  {
+   "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+   "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/",
+   "source": "Motorsport.com",
+   "date": "2026-12-16T00:40:18.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing \"personal reasons\"…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg"
+  },
+  {
+   "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+   "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/",
+   "source": "Motorsport.com",
+   "date": "2026-12-16T00:30:16.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs. Speaking on Sky Sports News hours after Vasseur stepped down citing \"personal…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg"
+  },
+  {
+   "title": "Bell, Gurney, Ickx and Miles headline Sebring’s Fourth “Class of 75”",
+   "url": "https://www.motorsport.com/imsa/news/bell-gurney-ickx-and-miles-headline-sebrings-fourth-class-of-75-/10883085/",
+   "source": "Motorsport.com",
+   "date": "2026-12-15T23:32:47.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Overall race winners, class champions and endurance standouts from the 12 Hours of Sebring including Derek Bell, Dan Gurney, Jacky Ickx and Ken Miles have been selected as part of the fourth \"Class of 75\" driver group…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GzWdEO0/s6/dan-gurney.jpg"
+  },
+  {
+   "title": "Kris Wright secures full-time NASCAR Truck ride for 2027",
+   "url": "https://www.motorsport.com/nascar-truck/news/kris-wright-secures-full-time-nascar-truck-ride-for-2027/10883070/",
+   "source": "Motorsport.com",
+   "date": "2026-12-15T21:07:59.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Kris Wright will pilot the No. 76 Chevrolet Silverado for Freedom Racing Enterprises next year, competing full-time in the NASCAR FedEx Freight Truck Series. “I’m probably more excited about this than I ever imagined I…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmXvY/s6/gettyimages-2295831144.jpg"
+  },
+  {
+   "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
+   "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/",
+   "source": "Motorsport.com",
+   "date": "2026-12-15T19:46:11.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Cadillac F1 executives Marc Hynes and Pat Symonds have both left the US outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg"
+  },
+  {
+   "title": "Max Verstappen tests Class 1 DTM Mercedes: What is going on in Portimao?",
+   "url": "https://www.motorsport.com/dtm/news/max-verstappen-tests-class-1-mercedes-dtm-car-at-portimao/10883045/",
+   "source": "Motorsport.com",
+   "date": "2026-12-15T18:18:06.000Z",
+   "series": "DTM",
+   "result": false,
+   "summary": "Onlookers could barely believe their eyes on Tuesday when they spotted a Mercedes DTM prototype on track in Portimao just before 10:00 a.m. local time. Instead of sporting a livery known from DTM history, the Class 1…",
+   "image": "https://cdn-1.motorsport.com/images/amp/10RkZNo2/s6/max-verstappen-testet-class-1-mercedes-aus-der-dtm-was-laeuft-da-in-portimao-26121501.jpg"
+  },
+  {
+   "title": "Start times for 2027 IndyCar schedule revealed, including Phoenix prime-time showcase",
+   "url": "https://www.motorsport.com/indycar/news/start-times-for-2027-indycar-schedule-revealed-including-phoenix-prime-time-showcase/10883035/",
+   "source": "Motorsport.com",
+   "date": "2026-12-15T18:00:20.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "FOX Sports and IndyCar announced race broadcast start times for the 2027 NTT IndyCar Series season on Tuesday. The slate features all 18 races on FOX, 21 total network television appearances, expanded prerace…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZgNRKY/s6/david-malukas-team-penske.jpg"
+  },
+  {
+   "title": "Ferrari drivers react to Vasseur's exit",
+   "url": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/",
+   "source": "Autosport",
+   "date": "2026-12-15T16:59:28.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg"
+  },
   {
    "title": "Red Bull confirm departure of Lambiase as new structure announced",
    "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
@@ -215,16 +365,6 @@
    "image": null
   },
   {
-   "title": "Charles Leclerc releases statement after Fred Vasseur leaves Ferrari",
-   "url": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
-   "source": "Crash.net",
-   "date": "2026-12-15T16:57:18.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Charles Leclerc issues statement in the wake of Fred Vasseur's Ferrari exit.",
-   "image": "https://www.crash.net/sites/default/files/2026-09/xpb_1428728_hires.jpg?width=1200"
-  },
-  {
    "title": "Harper admits edging out longtime teammate Hesse for GTP seat felt \"a bit strange\"",
    "url": "https://www.motorsport.com/imsa/news/harper-admits-edging-out-longtime-teammate-hesse-for-gtp-seat-felt-a-bit-strange/10883025/",
    "source": "Motorsport.com",
@@ -233,36 +373,6 @@
    "result": false,
    "summary": "For years, Dan Harper and Max Hesse shared cockpits on the racetrack and apartments away from it. Ahead of the 2027 season, however, their long-standing partnership turned into a direct rivalry for one of the most…",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVP4qP0/s6/24-bmw-m-team-wrt-bmw-m-hybrid.jpg"
-  },
-  {
-   "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
-   "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/",
-   "source": "Autosport",
-   "date": "2026-12-15T16:42:19.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg"
-  },
-  {
-   "title": "McLaren reveals Gianpiero Lambiase’s start date",
-   "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/",
-   "source": "Motorsport.com",
-   "date": "2026-12-15T16:38:48.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg"
-  },
-  {
-   "title": "Red Bull finally reveals Lambiase exit plans",
-   "url": "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/",
-   "source": "The Race",
-   "date": "2026-12-15T16:32:48.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1423439_HiRes.jpg"
   },
   {
    "title": "Pirelli explains simplified approach to 2027 MotoGP tyre range",
@@ -285,16 +395,6 @@
    "image": null
   },
   {
-   "title": "Why the leaked F1 Barbie doll is so contentious",
-   "url": "https://www.the-race.com/extra/why-the-leaked-f1-barbie-doll-is-so-contentious/",
-   "source": "The Race",
-   "date": "2026-12-15T16:02:13.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1’s rumoured 2027 Barbie doll swaps racing overalls for a leather jacket, sparking debate over how the sport represents female fans",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SnapInsta.to_952349852_18085687646738427_6530124455896292597_n-1.jpg"
-  },
-  {
    "title": "Roush Fenway Racing name returns with new look",
    "url": "https://www.motorsport.com/nascar-cup/news/roush-fenway-racing-name-returns-with-new-look/10882859/",
    "source": "Motorsport.com",
@@ -303,56 +403,6 @@
    "result": false,
    "summary": "RFK Racing is once again Roush Fenway Racing. The organization revealed on Tuesday morning that it has rebranded to the name used from 2007 to 2021 when Fenway Sports Group first invested into the longstanding Ford…",
    "image": "https://cdn-1.motorsport.com/images/amp/YpbA4BW0/s6/roush.jpg"
-  },
-  {
-   "title": "Two more key Cadillac F1 leaders depart",
-   "url": "https://www.the-race.com/formula-1/two-more-key-cadillac-f1-leaders-depart-hynes-symonds/",
-   "source": "The Race",
-   "date": "2026-12-15T15:55:09.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling F1 season",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459862_HiRes.jpg"
-  },
-  {
-   "title": "Social Media: Williams to hold “season launch” before F1’s official event",
-   "url": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
-   "source": "RaceFans",
-   "date": "2026-12-15T15:41:54.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Williams to hold its 2027 launch before F1's official event",
-   "image": null
-  },
-  {
-   "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
-   "url": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/",
-   "source": "Autosport",
-   "date": "2026-12-15T15:36:15.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg"
-  },
-  {
-   "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
-   "url": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/",
-   "source": "Motorsport.com",
-   "date": "2026-12-15T15:03:33.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lando Norris has revealed he no longer experiences the same levels of self-doubt following his 2025 Formula 1 world title: \"My lows are not as low.\" Norris won last year's world championship at the final round in Abu…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mxV6/s6/lando-norris-mclaren-2.jpg"
-  },
-  {
-   "title": "Toto Wolff gifts surprise trophy to FIA president Mohammed Ben Sulayem at awards gala",
-   "url": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
-   "source": "Crash.net",
-   "date": "2026-12-15T14:45:20.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "FIA president Mohammed Ben Sulayem received his own trophy from Mercedes boss Toto Wolff.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/4c007e84-60ce-0e8a-e8be-c7f49bf25b48.jpg?width=1200"
   },
   {
    "title": "Social media: Hamilton pays tribute to Vasseur after his Ferrari exit",
@@ -405,13 +455,13 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0R7wJEE2/s6/nikolay-gryazin-konstantin-ale.jpg"
   },
   {
-   "title": "Dick Johnson makes shock move for David Reynolds for 2027 Supercars season",
-   "url": "https://www.motorsport.com/v8supercars/news/dick-johnson-makes-shock-move-for-david-reynolds-for-2027-supercars-season/10882928/",
-   "source": "Motorsport.com",
-   "date": "2026-12-15T11:35:36.000Z",
+   "title": "Reynolds makes shock switch to Dick Johnson Racing for Supercars 2027",
+   "url": "https://www.autosport.com/supercars/news/reynolds-makes-shock-switch-to-dick-johnson-for-supercars-2027/10882933/",
+   "source": "Autosport",
+   "date": "2026-12-15T11:34:07.000Z",
    "series": "Supercars",
    "result": false,
-   "summary": "Dick Johnson Racing has stunned the Supercars pitlane by announcing on Tuesday that it has signed David Reynolds for the 2027 season. Less than two weeks after an emotional Reynolds apparently bid farewell to the sport…",
+   "summary": "Dick Johnson Racing has stunned the Supercars pitlane by announcing on Tuesday that it has signed David Reynolds for the 2027 season. Less than two weeks after an emotional Reynolds apparently bid farewell to the series…",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7QzVp6/s6/david-reynolds-dick-johnson-ra.jpg"
   },
   {
@@ -585,11 +635,11 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6x7L7RmY/s6/diogo-moreira-team-lcr-honda.jpg"
   },
   {
-   "title": "The key details of the Aston Martin Valkyrie evo update for 2027",
-   "url": "https://www.autosport.com/wec/news/the-key-details-of-the-aston-martin-valkyrie-evo-update-for-2027/10882563/",
-   "source": "Autosport",
+   "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
+   "url": "https://www.motorsport.com/wec/news/whats-new-in-the-aston-martin-valkyrie-evo-update-for-2027/10882270/",
+   "source": "Motorsport.com",
    "date": "2026-12-13T12:30:03.000Z",
-   "series": "IMSA",
+   "series": "WEC",
    "result": false,
    "summary": "Aston Martin is set to introduce the first major upgrade to its Valkyrie Le Mans Hypercar in 2027, incorporating a host of developments ahead of its third season in both the World Endurance Championship and the IMSA…",
    "image": "https://cdn-1.motorsport.com/images/amp/6b8Zpq32/s6/aston-martin-valkyrie-silverst.jpg"
@@ -1135,16 +1185,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QdLxe0/s6/66-gradient-racing-ford-mustan.jpg"
   },
   {
-   "title": "Wright Motorsports completes lineups for two-car Rolex 24 and Endurance Cup effort",
-   "url": "https://www.motorsport.com/imsa/news/wright-motorsports-completes-lineups-for-two-car-rolex-24-and-endurance-cup-effort/10881347/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T16:45:53.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Wright Motorsports has confirmed the remainder of its lineups for its two-car IMSA WeatherTech SportsCar Championship GTD class program, naming Dorian Boccolacci, Bastian Buus, Klaus Bachler and Flynt Schuring. As…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEo1bDY/s6/120-wright-motorsports-porsche.jpg"
-  },
-  {
    "title": "BMW and Porsche issue clear commitment to motorsport after Stellantis exit",
    "url": "https://www.motorsport.com/wec/news/bmw-and-porsche-issue-clear-commitment-to-motorsport-after-stellantis-exit/10881185/",
    "source": "Motorsport.com",
@@ -1223,16 +1263,6 @@
    "result": false,
    "summary": "Tony Stewart has never been one to mince words, and he gave an unfiltered opinion Friday night at Five Flags Speedway in Pensacola, Florida. Dodge was set to unveil their all-new NASCAR Cup Series Charger SRT for 2027…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgr4JY/s6/gettyimages-2308326786.jpg"
-  },
-  {
-   "title": "Matt Kaulig, Chris Rice silence skeptics, right now, with Dodge roll out",
-   "url": "https://www.motorsport.com/nascar-cup/news/matt-kaulig-chris-rice-silence-the-skeptic-right-now-with-dodge-roll-out/10880570/",
-   "source": "Motorsport.com",
-   "date": "2026-12-05T06:21:58.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "They keep telling Kaulig Racing that it can’t be done. Matt Kaulig was a sponsor first, putting his LeafFilter Gutter Protection brand on GoFas Racing and TriStar Motorsports cars in 2014 and 2015, ultimately deciding…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJGpY/s6/l-r-matt-kaulig-owner-of-kauli.jpg"
   },
   {
    "title": "BMW finalizes 2027 prototype lineups with Dan Harper joining IMSA GTP squad",
@@ -1563,26 +1593,6 @@
    "result": true,
    "summary": "In 2024, the DTM junior programme \"Road to DTM\" was launched - and in 2026, with Finn Wiebelhaus, a winner of the programme made it into the DTM for the first time. The young driver from Hesse impressed in the HRT Ford…",
    "image": "https://cdn-1.motorsport.com/images/amp/725jaW9Y/s6/marco-wittmann-schuetzling-triumphiert-wer-sind-die-road-to-dtm-sieger-2026-26110801.jpg"
-  },
-  {
-   "title": "IndyCar adds Kansas Speedway to 2027 schedule in joint NASCAR weekend",
-   "url": "https://www.motorsport.com/indycar/news/indycar-adds-kansas-speedway-to-2027-schedule-in-joint-nascar-weekend-/10877534/",
-   "source": "Motorsport.com",
-   "date": "2026-11-24T19:00:05.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "After a 17-year hiatus, open-wheel racing is heading back to the heartland. On Tuesday, IndyCar announced its return to Kansas Speedway on Saturday, May 8, 2027, teaming up with NASCAR and broadcast partner FOX Sports…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNE850/s6/gettyimages-2297460646.jpg"
-  },
-  {
-   "title": "Kalle Rovanpera: New 2027 WRC cars will see \"everybody start from zero\"",
-   "url": "https://www.motorsport.com/wrc/news/kalle-rovanpera-new-2027-wrc-cars-will-see-everybody-start-from-zero/10877523/",
-   "source": "Motorsport.com",
-   "date": "2026-11-24T17:12:36.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "Kalle Rovanpera expects the 2027 World Rally Championship to be a reset for the drivers with ‘everybody starting from zero’ as they adapt to all-new Rally1 cars. After a year on the sidelines, the two-time world…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEDEWP0/s6/kalle-rovanpera-toyota-gazoo-r.jpg"
   }
  ]
 }
