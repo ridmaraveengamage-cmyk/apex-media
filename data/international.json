@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:03:05.973Z",
+ "updated": "2026-12-17T14:09:14.976Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -147,23 +147,364 @@
   }
  ],
  "bySeries": {
-  "NASCAR": 15,
-  "Motorsport": 7,
-  "Karting": 13,
   "F1": 15,
-  "IndyCar": 15,
   "MotoGP": 15,
-  "WRC": 13,
-  "WEC": 14,
-  "IMSA": 11,
-  "DTM": 7,
-  "Supercars": 4,
-  "Super Formula": 5,
+  "WRC": 15,
+  "NASCAR": 15,
+  "DTM": 9,
+  "Super Formula": 6,
+  "Motorsport": 6,
+  "IMSA": 13,
+  "WEC": 15,
+  "Supercars": 6,
+  "F2 / F3": 2,
+  "BTCC": 3,
+  "Karting": 13,
+  "IndyCar": 15,
   "Formula E": 4,
-  "Dakar": 2,
-  "BTCC": 3
+  "Dakar": 2
  },
  "items": [
+  {
+   "title": "Vigna outlines Ferrari’s plan for greater harmony",
+   "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
+   "source": "Formula1.com",
+   "date": "2026-12-17T14:09:14.976Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
+   "image": null
+  },
+  {
+   "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
+   "url": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+   "source": "Formula1.com",
+   "date": "2026-12-17T14:09:14.976Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
+   "image": null
+  },
+  {
+   "title": "The biggest F1 betting upsets in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
+   "source": "Formula1.com",
+   "date": "2026-12-17T14:09:14.976Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
+   "image": null
+  },
+  {
+   "title": "Renault seeks to buy back then sell Otro Capital’s Alpine F1 stake",
+   "url": "https://www.the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake/",
+   "source": "The Race",
+   "date": "2026-12-17T14:07:30.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg"
+  },
+  {
+   "title": "Ferrari CEO opens up on circumstances surrounding Fred Vasseur’s departure",
+   "url": "https://www.crash.net/f1/news/1112428/1/ferrari-ceo-opens-circumstances-surrounding-fred-vasseurs-departure",
+   "source": "Crash.net",
+   "date": "2026-12-17T14:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari CEO Benedetto Vigna has explained why he did not question Fred Vasseur's decision to step down as the Italian team's F1 team principal",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1341411_hires.jpg?width=1200"
+  },
+  {
+   "title": "Rossi's father appeals after renewed Marquez feud: 'Great champions get over it'",
+   "url": "https://www.autosport.com/motogp/news/rossis-father-appeals-after-renewed-marquez-feud-great-champions-get-over-it/10883490/",
+   "source": "Autosport",
+   "date": "2026-12-17T13:55:31.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Valentino Rossi's father Graziano hopes the nine-time world champion can resolve his differences with Marc Marquez and eventually sit down for dinner with his former MotoGP rival. Valentino's comments aimed at Marquez…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Q2yzlvyY/s6/vater-von-rossi-appelliert-grosse-champions-kommen-darueber-hinweg-26121503.jpg"
+  },
+  {
+   "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
+   "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T13:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "On paper, Christian Horner looks like the obvious answer to Ferrari’s sudden leadership crisis. Out of Formula 1 since Red Bull dismissed him in July 2025, the 53-year-old brings 20 years of pitwall command, six…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg"
+  },
+  {
+   "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+   "url": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T12:58:12.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer. The Italian publication has suggested an official announcement could wait until a new…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s6/charles-leclerc-ferrari-lewis-a10883475-b704-2.jpg"
+  },
+  {
+   "title": "'Rider translator' - The latest piece of Honda's 2027 MotoGP puzzle",
+   "url": "https://www.the-race.com/motogp/rider-translator-the-latest-piece-of-hondas-2027-motogp-puzzle/",
+   "source": "The Race",
+   "date": "2026-12-17T12:56:23.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The upcoming MotoGP 2027 season is some degree of reset for every team - but for the factory Honda squad it is a bigger reset than most",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1369577_HiRes.jpg"
+  },
+  {
+   "title": "WRC champion Evans scoops BBC award",
+   "url": "https://www.autosport.com/wrc/news/wrc-champion-evans-scoops-bbc-award/10883474/",
+   "source": "Autosport",
+   "date": "2026-12-17T12:46:15.000Z",
+   "series": "WRC",
+   "result": false,
+   "summary": "Newly crowned World Rally champion Elfyn Evans has picked up the BBC Cymru Wales Sports Personality of the Year award for 2026. After finishing runner-up in five of the last six WRC seasons, Evans and co-driver Scott…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZX54A6/s6/elfyn-evans-toyota-gazoo-racin.jpg"
+  },
+  {
+   "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
+   "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T12:33:22.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider. Verstappen's title rival Lewis Hamilton controlled the race…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883470-b707-2.jpg"
+  },
+  {
+   "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
+   "url": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
+   "source": "Crash.net",
+   "date": "2026-12-17T12:30:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fred Vasseur has issued a farewell message to Ferrari's staff, fans and partners following the end of his four-year spell as the team's F1 team principal",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459787_hires.jpg?width=1200"
+  },
+  {
+   "title": "Colapinto makes amends for point-less 2025 with strong first full season for Alpine | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
+   "source": "RaceFans",
+   "date": "2026-12-17T11:58:47.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Franco Colapinto finally got his first full season in a Formula 1 car this year and delivered on the opportunity, making a useful contribution to Alpine's points tally.",
+   "image": null
+  },
+  {
+   "title": "Will Audi’s 2027 F1 season actually be a write-off?",
+   "url": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T11:47:44.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford and Audi. It hasn’t been easy for the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg"
+  },
+  {
+   "title": "'Days of Thunder' name may not be used for Tom Cruise's NASCAR movie sequel",
+   "url": "https://www.motorsport.com/nascar-cup/news/days-of-thunder-name-may-not-be-used-for-tom-cruises-nascar-movie-sequel/10883358/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T11:40:03.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "ScreenRant published an interview with Jonathan Levine, the director of the upcoming Days of Thunder sequel, starring Tom Cruise and Anne Hathaway. However, the NASCAR movie may not carry the same name as its 1990…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0k7aBkj0/s6/days-of-thunder-filming.jpg"
+  },
+  {
+   "title": "Haas announces Kokoro Sato as F1 Academy’s first Japanese driver",
+   "url": "https://www.motorsport.com/f1-academy/news/haas-announces-kokoro-sato-as-f1-academys-first-japanese-driver/10883459/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T11:40:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The Haas Formula 1 team has announced that it will back Toyota-supported Kokoro Sato as its F1 Academy driver for 2027, making the 18-year-old the first driver from Japan to race in the all-female racing series. Sato…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6Al7EgoY/s6/maya-weug-mp-motorsport-a10883459-b708-2.jpg"
+  },
+  {
+   "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+   "url": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T11:05:28.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him over the team's achievements and failings in the 2026…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg"
+  },
+  {
+   "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
+   "url": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T11:02:26.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fred Vasseur’s Ferrari exit did not unfold quietly over email. Hours before Maranello confirmed his immediate resignation on Monday, 14 December, the 58-year-old stood beside executive chairman John Elkann inside the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10883052-b704-2.jpg"
+  },
+  {
+   "title": "Cadillac F1 owners no longer targets of US criminal investigation",
+   "url": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
+   "source": "Crash.net",
+   "date": "2026-12-17T11:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Companies associated with Cadillac F1 shareholder Mark Walter are no longer the focus of a federal criminal fraud investigation",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1444982_hires.jpg?width=1200"
+  },
+  {
+   "title": "AMG unveils 2027 driver line-up as two DTM drivers extend deals",
+   "url": "https://www.motorsport.com/dtm/news/amg-unveils-2027-driver-line-up-as-two-dtm-drivers-extend-deals/10883412/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T09:49:02.000Z",
+   "series": "DTM",
+   "result": false,
+   "summary": "Mercedes-AMG has presented its driver line-up for the 2027 season: the roster comprises the same 13 drivers from nine different nations that Mercedes-AMG already made available to the teams the previous year. But that…",
+   "image": "https://cdn-1.motorsport.com/images/amp/vYMkzvg0/s6/amg-praesentiert-fahrerkader-2027-vertraege-mit-zwei-dtm-fahrern-verlaengert-26121701.jpg"
+  },
+  {
+   "title": "The story behind a Red Bull junior's eye-catching test in Japan",
+   "url": "https://www.motorsport.com/super-formula/news/the-story-behind-a-red-bull-juniors-eye-catching-test-in-japan/10883366/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T09:16:29.000Z",
+   "series": "Super Formula",
+   "result": false,
+   "summary": "Tom Coronel has already made a name for himself in Japanese motorsport, but this week his son briefly followed in his footsteps. Coronel Sr moved to the land of the rising sun in 1996 to compete in Japanese Formula 3, a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vKKW6/s6/rocco-coronel-super-formula-li.jpg"
+  },
+  {
+   "title": "How we decide Autosport’s Top 50 drivers of the year",
+   "url": "https://www.autosport.com/general/news/how-we-decide-autosports-top-50-drivers-of-the-year/10558698/",
+   "source": "Autosport",
+   "date": "2026-12-17T09:05:31.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "At the end of each campaign, Autosport sticks its neck out and attempts to rank the top 50 drivers of the year. It’s a challenging task that creates controversy and debate, sometimes sparking far more fury than a fun…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKB44n6/s6/top-50-2026-dotcom-pack-3.jpg"
+  },
+  {
+   "title": "\"Never take this for granted,\" says Heinrich after standout season",
+   "url": "https://www.motorsport.com/imsa/news/never-take-this-for-granted-says-heinrich-after-standout-season/10883356/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T08:40:03.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Whether he was the absolute number one standout sports car driver of the 2026 season might be a matter of lengthy debates, but there is no denying that Laurin Heinrich belongs right at the top of any discussion about…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDrXJ0/s6/6-porsche-penske-motorsport-po.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #50 Thomas Preining",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-50-thomas-preining/10882828/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:30:49.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "The Austrian reinforced his status as one of the world’s top GT3 drivers with success in both short and long formats. He proved he knows how to win titles with a second DTM crown driving for Manthey that owed much to…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoVyK0/s6/top-50-2026-dotcom50-test.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #48 Maro Engel",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-48-maro-engel/10882837/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:30:12.000Z",
+   "series": "DTM",
+   "result": false,
+   "summary": "This is only Engel’s second Top 50 appearance, strange for one of the standout GT3 performers for the past dozen years. The results of what was one of his best seasons suggest the German is getting better with age. The…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEo4jDY/s6/top-50-2026-dotcom48.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #47 Sebastien Ogier",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-47-sebastien-ogier/10882838/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:29:51.000Z",
+   "series": "WRC",
+   "result": false,
+   "summary": "The nine-time world champion had one eye on a historic 10th title but the WRC part-timer was unable to replicate his stunning 2025 campaign and repeat his crown. The Toyota star was still able to show his very best on…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlK4rqY/s6/top-50-2026-dotcom47.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #46 Jonny Edgar",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-46-jonny-edgar/10882839/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:29:34.000Z",
+   "series": "WEC",
+   "result": false,
+   "summary": "It would be an overstatement to say that Edgar came of age as a sportscar driver in 2026, but what he did do was make himself a shoo-in for a place on Chevrolet’s factory roster. In his second WEC season with the TF…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgK4ppY/s6/top-50-2026-dotcom46.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #45 Laurin Heinrich",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-45-laurin-heinrich/10883157/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:29:12.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Had he won the IMSA title, would he have been higher up this list? Almost certainly. Putting himself in contention driving the JDC-Miller privateer Porsche in most of the sprints was one of the sportscar stories of the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoV8o0/s6/top-50-2026-dotcom45.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #44 Brodie Kostecki",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-44-brodie-kostecki/10883159/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:28:54.000Z",
+   "series": "Supercars",
+   "result": false,
+   "summary": "Two years after Dick Johnson Racing transformed itself to recruit Kostecki from Erebus Motorsport, the 29-year-old completely justified the decision. His driving was at its most relentless when faced with adversity…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyakA6/s6/top-50-2026-dotcom44.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #43 Freddie Slater",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-43-freddie-slater/10883165/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:28:37.000Z",
+   "series": "F2 / F3",
+   "result": false,
+   "summary": "Audi’s new junior successfully graduated to F3 after back-to-back F4 and Formula Regional titles. Despite limited success in reversed-grid sprints, Slater was a Sunday heavyweight. Consistent podiums in feature races…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQ4kVY/s6/top-50-2026-dotcom43.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #42 Adrien Fourmaux",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-42-adrien-fourmaux/10883167/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:28:18.000Z",
+   "series": "WRC",
+   "result": false,
+   "summary": "While a maiden win proved elusive, Fourmaux found himself in the fight for victories in Hyundai machinery that often fell short of benchmark Toyota. Fourmaux’s best opportunities to break his victory duck were hampered…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDrBa0/s6/top-50-2026-dotcom42.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #41 Nikola Tsolov",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-41-nikola-tsolov/10883168/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:27:54.000Z",
+   "series": "F2 / F3",
+   "result": false,
+   "summary": "Came close to an F1 graduation for 2027 before losing out to Liam Lawson – and that may be down to his own qualifying performance. The Campos driver was three tenths down in one-lap pace over the first part of the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVP4kJ0/s6/top-50-2026-dotcom41.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #34 Matt Payne",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-34-matt-payne/10883180/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:24:38.000Z",
+   "series": "Supercars",
+   "result": false,
+   "summary": "For the second straight year the Supercars Finals system cost the series’ best driver the crown on the final day of the season. Payne was on pole a series-high nine times, banked 20 podium finishes and six wins, and…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L4eJY/s6/top-50-2026-dotcom34.jpg"
+  },
+  {
+   "title": "Autosport Top 50 of 2026: #32 Ash Sutton",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-32-ash-sutton/10883189/",
+   "source": "Autosport",
+   "date": "2026-12-17T08:23:41.000Z",
+   "series": "BTCC",
+   "result": false,
+   "summary": "The stats are one thing: such was his dominance that Sutton became the first driver since Alain Menu in 1997 to clinch the British Touring Car title before the final weekend. But they only tell part of the story…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQ4VPY/s6/top-50-2026-dotcom32.jpg"
+  },
   {
    "title": "Landen Lewis lands full-time NASCAR Truck ride with Niece Motorsports",
    "url": "https://www.motorsport.com/nascar-truck/news/landen-lewis-lands-full-time-nascar-truck-ride-with-niece-motorsports/10883354/",
@@ -193,176 +534,6 @@
    "result": false,
    "summary": "eKartingNews.com is the hub of the karting world, providing you with all the latest news, insider information and race reports from events around the globe. ‘This Week In Karting’ helps to tie everything together in one…",
    "image": null
-  },
-  {
-   "title": "Ferrari reveal launch date and name of 2027 challenger",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
-   "image": null
-  },
-  {
-   "title": "Ferrari name key qualities required for new Team Principal",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
-   "image": null
-  },
-  {
-   "title": "Why Antonelli felt his first win unlocked a new level",
-   "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
-   "image": null
-  },
-  {
-   "title": "F1 fashion picks for the Christmas wardrobe wish list",
-   "url": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Fashion editors, celebrity stylists and content creators reveal their favourite F1 merchandise and share their tips on how to wear it.",
-   "image": null
-  },
-  {
-   "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
-   "url": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027.",
-   "image": null
-  },
-  {
-   "title": "The ultimate F1 Christmas gift guide for 2026",
-   "url": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
-   "image": null
-  },
-  {
-   "title": "QUIZ: 10 questions on Kimi Antonelli’s title-winning season",
-   "url": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli became the youngest World Champion in Formula 1 history in 2026, but how much can you recall about his title-winning year?",
-   "image": null
-  },
-  {
-   "title": "2026 F1 Allwyn Global Community Award Champion crowned",
-   "url": "https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Following a two-week global fan vote, Canada’s La Tablée des Chefs has been named the 2026 Global Champion.",
-   "image": null
-  },
-  {
-   "title": "Leclerc pays tribute to Vasseur following resignation",
-   "url": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Responding to the news that Fred Vasseur has left his role as Team Principal of Ferrari, Charles Leclerc has thanked him for their personal and professional relationship.",
-   "image": null
-  },
-  {
-   "title": "A letter from Formula 1 President & CEO Stefano Domenicali",
-   "url": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
-   "source": "Formula1.com",
-   "date": "2026-12-16T18:49:17.415Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Formula 1 President & CEO Stefano Domenicali has written a letter to all F1 fans, celebrating an extraordinary 2026 season and thanking them for the passion that makes the sport so special.",
-   "image": null
-  },
-  {
-   "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
-   "url": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/",
-   "source": "Motorsport.com",
-   "date": "2026-12-16T17:24:23.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday, however, followed by…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg"
-  },
-  {
-   "title": "What we learned from Ferrari's first post-Vasseur event",
-   "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/",
-   "source": "The Race",
-   "date": "2026-12-16T17:07:45.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/abu-dhabi-gp-2026-friday-report03_c53b2891-d610-4273-b875-111d2a373695-1.jpg"
-  },
-  {
-   "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
-   "url": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/",
-   "source": "Motorsport.com",
-   "date": "2026-12-16T17:07:40.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg"
-  },
-  {
-   "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-   "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/",
-   "source": "Motorsport.com",
-   "date": "2026-12-16T16:53:58.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg"
-  },
-  {
-   "title": "McLaren’s 2027 F1 car sells for millions before turning a wheel",
-   "url": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
-   "source": "Crash.net",
-   "date": "2026-12-16T16:30:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren's 2027 F1 challenger has fetched millions at auction, but the successful bidder will have to wait until late 2029 to take delivery of the car",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457197_hires.jpg?width=1200"
-  },
-  {
-   "title": "WRT set for Nordschleife return with BMW GT3",
-   "url": "https://www.motorsport.com/endurance/news/wrt-set-for-nordschleife-return-with-bmw/10883117/",
-   "source": "Motorsport.com",
-   "date": "2026-12-16T16:00:02.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Team WRT is set to return to the Nordschleife for the first time since 2019. The Belgian operation plans to field a BMW M4 GT3 Evo for World Endurance Championship driver Anthony McIntosh on Goodyear tyres - but it is…",
-   "image": "https://cdn-1.motorsport.com/images/amp/D0JkOvA2/s6/wrt-vor-rueckkehr-auf-die-nuerburgring-nordschleife-2027-mit-bmw-26121501.jpg"
-  },
-  {
-   "title": "F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up",
-   "url": "https://www.autosport.com/indycar/news/f2-champion-dunne-joins-dale-coyne-2027-indycar-line-up/10883272/",
-   "source": "Autosport",
-   "date": "2026-12-16T15:25:58.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "Dale Coyne Racing has completed its 2027 driver line-up by signing Formula 2 champion Alex Dunne to drive the #18 Kingspan Honda entry for the full IndyCar season. The move brings Dunne to North American open-wheel…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJ1W0/s6/alex-dunne-rodin-motorsport.jpg"
   },
   {
    "title": "Spotlight: Formula 2 champion Dunne gets full-time IndyCar drive with Coyne",
@@ -405,10 +576,10 @@
    "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/Hoosier-Quad-Cities-2027-300x200.jpg"
   },
   {
-   "title": "M-Sport explains its plan for Virves in WRC",
-   "url": "https://www.autosport.com/wrc/news/m-sport-explains-its-plan-for-virves-in-wrc/10883224/",
-   "source": "Autosport",
-   "date": "2026-12-16T13:37:38.000Z",
+   "title": "M-Sport explains its plan for Robert Virves in WRC 2027",
+   "url": "https://www.motorsport.com/wrc/news/m-sport-explains-its-plan-for-robert-virves-in-wrc-2027/10883222/",
+   "source": "Motorsport.com",
+   "date": "2026-12-16T13:37:03.000Z",
    "series": "WRC",
    "result": false,
    "summary": "M-Sport-Ford has explained the reasons why new signing Robert Virves will contest 10 of the 15 World Rally Championship rounds in 2027. The Ford squad has signed a two-year deal with the highly-rated reigning WRC2…",
@@ -416,13 +587,13 @@
   },
   {
    "title": "M-Sport Ford bolsters driver line-up for WRC 2027",
-   "url": "https://www.autosport.com/wrc/news/m-sport-ford-bolsters-driver-line-up-for-wrc-2027/10883211/",
-   "source": "Autosport",
-   "date": "2026-12-16T13:04:47.000Z",
+   "url": "https://www.motorsport.com/wrc/news/m-sport-ford-bolsters-driver-line-up-for-wrc-2027/10883202/",
+   "source": "Motorsport.com",
+   "date": "2026-12-16T13:03:05.000Z",
    "series": "WRC",
    "result": false,
    "summary": "Reigning WRC2 champion Robert Virves will join M-Sport Ford as part of a five-driver line-up for the 2027 World Rally Championship. The British squad, which will morph into the factory Ford Racing outfit from 2028, will…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjNgnY/s6/josh-mcerlean-m-sport.jpg"
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjNgnY/s6/josh-mcerlean-m-sport-2.jpg"
   },
   {
    "title": "The reasons behind Honda failing to keep pace with MotoGP rivals in 2026",
@@ -443,16 +614,6 @@
    "result": false,
    "summary": "McLaren believes manufacturers should do their utmost to keep the costs of their next-generation GT3 cars in check, amid concerns raised by founder Stephane Ratel over the category’s future. Ratel has been critical…",
    "image": "https://cdn-1.motorsport.com/images/amp/6AlvpJkY/s6/10-garage-59-mclaren-720s-gt3-.jpg"
-  },
-  {
-   "title": "Top five roles on Motorsport Jobs this week",
-   "url": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10883151/10883151/",
-   "source": "Autosport",
-   "date": "2026-12-16T10:09:26.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "1. Williams F1 Team - Content Editor - Grove The Williams F1 Team is recruiting a Content Editor. You will be delivering edits across short-form social content, long-form features, YouTube content and integrated brand…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg"
   },
   {
    "title": "Judge to JGR: 'This can't be a trial by surprise' in Gabehart, Spire case",
@@ -563,16 +724,6 @@
    "result": false,
    "summary": "The FIA World Motor Sport Council met on Thursday 10 December as part of the 2026 FIA General Assemblies held in Shanghai, China and approved the following regulations related to FIA Karting: Technical regulations…",
    "image": null
-  },
-  {
-   "title": "Lancia to end 34-year hiatus from WRC's top class in 2027",
-   "url": "https://www.autosport.com/wrc/news/lancia-steps-up-to-wrc-top-class-in-2027/10882963/",
-   "source": "Autosport",
-   "date": "2026-12-15T13:04:45.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "Lancia will graduate to the World Rally Championship’s top tier next year following confirmation of a plan to field two Rally1 Kit cars in 2027. The famous Italian brand, that has won a record 10 manufacturers' crowns…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6l9JQzk0/s6/miki-biasion-tiziano-siviero-l-2.jpg"
   },
   {
    "title": "Lancia steps up to WRC top class in 2027",
@@ -875,16 +1026,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Qk3o6/s6/ford-lmdh-silverstone-test.jpg"
   },
   {
-   "title": "How rising Honda star Diogo Moreira exceeded his goals for rookie MotoGP season",
-   "url": "https://www.motorsport.com/motogp/news/how-rising-honda-star-diogo-moreira-exceeded-his-goals-for-rookie-motogp-season/10882132/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T15:40:03.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Diogo Moreira feels he exceeded his goals in his rookie MotoGP season after earning a promotion to the factory Honda team. The Brazilian marked himself out as a future star having stepped up to the premier class this…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPkm50/s6/diogo-moreira-team-lcr-honda.jpg"
-  },
-  {
    "title": "Jack Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
    "url": "https://www.motorsport.com/super-formula/news/jack-doohan-rebuilds-confidence-with-super-formula-test/10882224/",
    "source": "Motorsport.com",
@@ -903,16 +1044,6 @@
    "result": false,
    "summary": "New World Rally Championship constructor Project Rally One has added further experience to its squad by hiring former driver Simon Jean-Joseph as its new team manager. The acquisition of the two-time European rally…",
    "image": "https://cdn-1.motorsport.com/images/amp/0arE4xP2/s6/simon-jean-joseph.jpg"
-  },
-  {
-   "title": "MotoGP confirms new race start times for 2027 to avoid F1 clashes",
-   "url": "https://www.autosport.com/motogp/news/motogp-confirms-new-race-start-times-for-2027-to-avoid-f1-clashes/10882164/",
-   "source": "Autosport",
-   "date": "2026-12-11T10:02:12.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "MotoGP confirmed on Friday the new race start times for next season, in a move designed to avoid clashes with Formula 1 and ease the intensity of a grand prix weekend. The change will be implemented alongside the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbA35Z0/s6/race-start-2.jpg"
   },
   {
    "title": "Nirei Fukuzumi tops Suzuka test as several newcomers sample Super Formula cars",
@@ -1285,16 +1416,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXyddk6/s6/scott-mclaughlin-team-penske.jpg"
   },
   {
-   "title": "Familiar faces anchor Gradient Racing’s 2027 IMSA Endurance Cup effort",
-   "url": "https://www.motorsport.com/imsa/news/familiar-faces-anchor-gradient-racings-2027-imsa-endurance-cup-effort/10881350/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T16:53:35.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Gradient Racing has turned to known quantities to anchor the opening chapter of its 2027 season, naming Joey Hand, Till Bechtolsheimer, and Jenson Altzman as the first three drivers for its #66 Ford Mustang GT3 across…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QdLxe0/s6/66-gradient-racing-ford-mustan.jpg"
-  },
-  {
    "title": "BMW and Porsche issue clear commitment to motorsport after Stellantis exit",
    "url": "https://www.motorsport.com/wec/news/bmw-and-porsche-issue-clear-commitment-to-motorsport-after-stellantis-exit/10881185/",
    "source": "Motorsport.com",
@@ -1355,16 +1476,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/63QaRGJ2/s6/kalle-rovnapera.jpg"
   },
   {
-   "title": "Tony Stewart blasts \"pansy ass\" electric cars in unfiltered interview",
-   "url": "https://www.motorsport.com/nascar-cup/news/tony-stewart-takes-shot-at-pansy-ass-electric-cars-in-unfiltered-interview/10880705/",
-   "source": "Motorsport.com",
-   "date": "2026-12-05T14:52:13.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Tony Stewart has never been one to mince words, and he gave an unfiltered opinion Friday night at Five Flags Speedway in Pensacola, Florida. Dodge was set to unveil their all-new NASCAR Cup Series Charger SRT for 2027…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgr4JY/s6/gettyimages-2308326786.jpg"
-  },
-  {
    "title": "BMW finalizes 2027 prototype lineups with Dan Harper joining IMSA GTP squad",
    "url": "https://www.motorsport.com/imsa/news/bmw-finalizes-2027-prototype-lineups-with-dan-harper-joining-imsa-gtp-squad/10880529/",
    "source": "Motorsport.com",
@@ -1393,6 +1504,16 @@
    "result": false,
    "summary": "Hyundai Motorsport has clarified that its new i20 N Rally2 Evo testing this week didn’t feature World Rally Championship Rally1 update kit components. The Korean marque officially unveiled a heavily-revised…",
    "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg"
+  },
+  {
+   "title": "Ferrari reveals name for 2027 WEC Hypercar challenger",
+   "url": "https://www.motorsport.com/wec/news/ferrari-reveals-name-for-2027-wec-hypercar-challenger/10880381/",
+   "source": "Motorsport.com",
+   "date": "2026-12-04T12:31:42.000Z",
+   "series": "WEC",
+   "result": false,
+   "summary": "Ferrari has named the hypercar with which it will contest the 2027 World Endurance Championship as the 499 P2. The prototype, successor to the original 499P which debuted in 2023 and won the Le Mans 24 Hours three times…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15b710/s6/ferrari-499p-evo-test-a-monza-2.jpg"
   },
   {
    "title": "Ford GT41 under time pressure: Three years to chase Le Mans glory",
@@ -1455,16 +1576,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YK138Db0/s6/david-malukas-team-penske-jose.jpg"
   },
   {
-   "title": "Ford GT41's naturally-aspirated V8 earns \"best-sounding\" praise from Logan Sargeant",
-   "url": "https://www.motorsport.com/wec/news/ford-gt41s-naturally-aspirated-v8-earns-best-sounding-praise-from-logan-sargeant/10879842/",
-   "source": "Motorsport.com",
-   "date": "2026-12-02T14:22:02.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Ford has broken away from its 2010s turbo era to return to its V8 roots with the upcoming GT41 LMDh challenger – a move that has already won over both fans and drivers ahead of its 2027 World Endurance Championship…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoRB5Y/s6/ford-hypercar-engine.jpg"
-  },
-  {
    "title": "Ford signs Dakar Rally star Nasser Al-Attiyah in expanded 2027 line-up",
    "url": "https://www.motorsport.com/dakar/news/ford-signs-dakar-rally-star-nasser-al-attiyah-in-expanded-2027-line-up/10879803/",
    "source": "Motorsport.com",
@@ -1493,6 +1604,16 @@
    "result": false,
    "summary": "The Circuit de Barcelona-Catalunya has officially opened ticket sales for the IndyCar Grand Prix of Barcelona, scheduled to take place from July 16 to 18, 2027. The event will mark the return of the NTT IndyCar Series…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLXeb2/s6/circuit-de-barcelona-catalunya-2.jpg"
+  },
+  {
+   "title": "BorgWarner extends multiyear partnership with IndyCar and Indianapolis Motor Speedway",
+   "url": "https://www.motorsport.com/indycar/news/borgwarner-extends-multiyear-partnership-with-indycar-and-indianapolis-motor-speedway/10879695/",
+   "source": "Motorsport.com",
+   "date": "2026-12-01T15:26:10.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "BorgWarner Inc. has renewed its multiyear partnership with Indianapolis Motor Speedway (IMS) and will continue to serve as the official turbocharger supplier for the NTT IndyCar Series, the organizations announced…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxMA2/s6/alex-palou-110th-running-of-th.jpg"
   },
   {
    "title": "WSR makes expansion for 2027 BTCC season",
@@ -1583,16 +1704,6 @@
    "result": false,
    "summary": "WRC2 event winner Leo Rossel is the latest name on Project Rally One’s driver wish list as it weighs up its options ahead of a maiden World Rally Championship season next year. The tuner operation is planning to field…",
    "image": "https://cdn-1.motorsport.com/images/amp/6x7ZlzjY/s6/leo-rossel-guillaume-mercoiret.jpg"
-  },
-  {
-   "title": "Excelr8 goes for customer BTCC engine for 2027",
-   "url": "https://www.autosport.com/btcc/news/excelr8-goes-for-customer-btcc-engine-for-2027/10877832/",
-   "source": "Autosport",
-   "date": "2026-11-26T09:54:56.000Z",
-   "series": "BTCC",
-   "result": false,
-   "summary": "Tom Ingram’s bid for a third British Touring Car Championship title in 2027 will be powered by a customer TOCA engine. Excelr8 Motorsport, the team with which Ingram has raced since 2021 and won both his crowns, has…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7AxQe6/s6/tom-ingram-team-vertu.jpg"
   }
  ]
 }
