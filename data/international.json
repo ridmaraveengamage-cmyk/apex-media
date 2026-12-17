@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:14:23.148Z",
+ "updated": "2026-12-17T22:59:36.264Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,9 +22,8 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,13 +147,13 @@
   }
  ],
  "bySeries": {
-  "F1": 16,
+  "F1": 15,
   "Motorsport": 7,
   "NASCAR": 14,
+  "Karting": 14,
   "WRC": 12,
-  "IndyCar": 16,
+  "IndyCar": 15,
   "MotoGP": 15,
-  "Karting": 13,
   "DTM": 9,
   "Super Formula": 6,
   "IMSA": 13,
@@ -165,6 +164,36 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "Vigna outlines Ferrari’s plan for greater harmony",
+   "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
+   "source": "Formula1.com",
+   "date": "2026-12-17T22:59:36.264Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
+   "image": null
+  },
+  {
+   "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
+   "url": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+   "source": "Formula1.com",
+   "date": "2026-12-17T22:59:36.264Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
+   "image": null
+  },
+  {
+   "title": "The biggest F1 betting upsets in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
+   "source": "Formula1.com",
+   "date": "2026-12-17T22:59:36.264Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
+   "image": null
+  },
   {
    "title": "Inside the Ferrari media summit days after Vasseur’s departure",
    "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
@@ -286,6 +315,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg"
   },
   {
+   "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships",
+   "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
+   "source": "RaceFans",
+   "date": "2026-12-17T17:11:14.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "Smedley's karting league FAT expands into single-seaters with own team",
+   "image": null
+  },
+  {
    "title": "Lia Block opens up on Singapore F1 Academy win and why it confirmed her return to rallying",
    "url": "https://www.motorsport.com/f1-academy/news/lia-block-opens-up-on-singapore-f1-academy-win-and-why-it-confirmed-her-return-to-rallying/10883538/",
    "source": "Motorsport.com",
@@ -306,26 +345,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
   },
   {
-   "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
-   "url": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
-   "source": "Crash.net",
-   "date": "2026-12-17T16:55:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Aprilia Racing CEO Massimo Rivola is reportedly set to meet with Ferrari chairman John Elkann on Sunday as the Italian marque continues its search for a new F1 team principal",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_726615_hires.jpg?width=1200"
-  },
-  {
-   "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
-   "url": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/",
-   "source": "Motorsport.com",
-   "date": "2026-12-17T16:54:24.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen wiped away tears as he watched a compilation of his best moments with his now-former race engineer Gianpiero Lambiase, who he won four consecutive Formula 1 titles with. Their time together began with…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg"
-  },
-  {
    "title": "Project Rally One unveils line-up for Monte Carlo",
    "url": "https://www.autosport.com/wrc/news/project-rally-one-monte-carlo-drivers/10883528/",
    "source": "Autosport",
@@ -334,16 +353,6 @@
    "result": false,
    "summary": "New constructor Project Rally One has confirmed that Stephane Lefebvre and Leo Rossel will pilot its two cars for its World Rally Championship debut in Monte Carlo. The Belgian squad is one of two new tuner operations…",
    "image": "https://cdn-1.motorsport.com/images/amp/0JXR5gRY/s6/project-rally-one-2.jpg"
-  },
-  {
-   "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
-   "url": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/",
-   "source": "Motorsport.com",
-   "date": "2026-12-17T16:17:38.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025. Prosecutors have charged him with aggravated fraud and embezzlement, both…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s6/adrian-sutil-force-india-f1-vj-a10883524-b708-2.jpg"
   },
   {
    "title": "IndyCar, FOX Sports announce 2027 Indy NXT broadcast schedule",
@@ -444,16 +453,6 @@
    "result": false,
    "summary": "Newly crowned World Rally champion Elfyn Evans has picked up the BBC Cymru Wales Sports Personality of the Year award for 2026. After finishing runner-up in five of the last six WRC seasons, Evans and co-driver Scott…",
    "image": "https://cdn-1.motorsport.com/images/amp/0kZX54A6/s6/elfyn-evans-toyota-gazoo-racin.jpg"
-  },
-  {
-   "title": "Colapinto makes amends for point-less 2025 with strong first full season for Alpine | 2026 F1 team mates head-to-head",
-   "url": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
-   "source": "RaceFans",
-   "date": "2026-12-17T11:58:47.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Franco Colapinto finally got his first full season in a Formula 1 car this year and delivered on the opportunity, making a useful contribution to Alpine's points tally.",
-   "image": null
   },
   {
    "title": "'Days of Thunder' name may not be used for Tom Cruise's NASCAR movie sequel",
@@ -1594,16 +1593,6 @@
    "result": false,
    "summary": "The Circuit de Barcelona-Catalunya has officially opened ticket sales for the IndyCar Grand Prix of Barcelona, scheduled to take place from July 16 to 18, 2027. The event will mark the return of the NTT IndyCar Series…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLXeb2/s6/circuit-de-barcelona-catalunya-2.jpg"
-  },
-  {
-   "title": "BorgWarner extends multiyear partnership with IndyCar and Indianapolis Motor Speedway",
-   "url": "https://www.motorsport.com/indycar/news/borgwarner-extends-multiyear-partnership-with-indycar-and-indianapolis-motor-speedway/10879695/",
-   "source": "Motorsport.com",
-   "date": "2026-12-01T15:26:10.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "BorgWarner Inc. has renewed its multiyear partnership with Indianapolis Motor Speedway (IMS) and will continue to serve as the official turbocharger supplier for the NTT IndyCar Series, the organizations announced…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxMA2/s6/alex-palou-110th-running-of-th.jpg"
   },
   {
    "title": "WSR makes expansion for 2027 BTCC season",

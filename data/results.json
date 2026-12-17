@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T19:14:34.300Z",
+ "updated": "2026-12-17T22:59:38.023Z",
  "status": {
   "F1": "ok",
-  "MotoGP": "kept previous: HTTP 401",
+  "MotoGP": "ok",
   "NASCAR": "ok"
  },
  "series": {
