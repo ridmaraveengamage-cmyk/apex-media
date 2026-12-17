@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:49:17.415Z",
+ "updated": "2026-12-17T00:51:25.131Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -147,14 +147,14 @@
   }
  ],
  "bySeries": {
+  "NASCAR": 15,
+  "Motorsport": 7,
+  "Karting": 13,
   "F1": 15,
-  "Motorsport": 6,
   "IndyCar": 15,
   "MotoGP": 15,
-  "Karting": 13,
   "WRC": 13,
   "WEC": 14,
-  "NASCAR": 14,
   "IMSA": 11,
   "DTM": 7,
   "Supercars": 4,
@@ -164,6 +164,36 @@
   "BTCC": 3
  },
  "items": [
+  {
+   "title": "Landen Lewis lands full-time NASCAR Truck ride with Niece Motorsports",
+   "url": "https://www.motorsport.com/nascar-truck/news/landen-lewis-lands-full-time-nascar-truck-ride-with-niece-motorsports/10883354/",
+   "source": "Motorsport.com",
+   "date": "2026-12-17T00:42:35.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Landen Lewis, 20, will continue with Niece Motorsports into the 2027 NASCAR FedEx Freight Truck Series, but this time in a full-time role. He will pilot the No. 45 Chevrolet Silverado with sponsorship from J.F…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Z44w2/s6/gettyimages-2303877808.jpg"
+  },
+  {
+   "title": "On This Day: Ben Sulayem wins FIA president election",
+   "url": "https://www.racefans.net/2026/12/17/on-this-day-0/",
+   "source": "RaceFans",
+   "date": "2026-12-17T00:01:00.000Z",
+   "series": "Motorsport",
+   "result": true,
+   "summary": "FIA elects Ben Sulayem - is he now president for life?",
+   "image": null
+  },
+  {
+   "title": "This Week In Karting: EP104 – December 14, 2026",
+   "url": "https://www.ekartingnews.com/2026/12/16/this-week-in-karting-ep104-december-14-2026/",
+   "source": "eKartingNews",
+   "date": "2026-12-16T19:25:03.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "eKartingNews.com is the hub of the karting world, providing you with all the latest news, insider information and race reports from events around the globe. ‘This Week In Karting’ helps to tie everything together in one…",
+   "image": null
+  },
   {
    "title": "Ferrari reveal launch date and name of 2027 challenger",
    "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
@@ -1363,16 +1393,6 @@
    "result": false,
    "summary": "Hyundai Motorsport has clarified that its new i20 N Rally2 Evo testing this week didn’t feature World Rally Championship Rally1 update kit components. The Korean marque officially unveiled a heavily-revised…",
    "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg"
-  },
-  {
-   "title": "Pfaff Kartsport Builds Momentum with ROK Vegas and SKUSA SuperNationals Success",
-   "url": "https://www.ekartingnews.com/2026/12/04/pfaff-kartsport-builds-momentum-with-rok-vegas-and-skusa-supernationals-success/",
-   "source": "eKartingNews",
-   "date": "2026-12-04T14:35:28.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "Pfaff Kartsport demonstrated front-running pace at ROK Vegas and the SKUSA SuperNationals, recording heat-race victories at both events and securing a fourth-place Rotax Senior finish with Antoine Lemieux at…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/Pfaff-Kartsport-ROK-Vegas-2026-Ryker-Magro-300x200.jpg"
   },
   {
    "title": "Ford GT41 under time pressure: Three years to chase Le Mans glory",
