@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:03:11.166Z",
+ "updated": "2026-12-18T08:00:24.353Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,14 +148,14 @@
  ],
  "bySeries": {
   "F1": 15,
-  "Motorsport": 7,
+  "Super Formula": 7,
+  "Motorsport": 6,
   "NASCAR": 14,
   "Karting": 14,
   "WRC": 12,
   "IndyCar": 15,
   "MotoGP": 15,
   "DTM": 9,
-  "Super Formula": 6,
   "IMSA": 13,
   "WEC": 15,
   "Supercars": 6,
@@ -164,6 +164,46 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
+   "source": "RaceFans",
+   "date": "2026-12-18T07:15:37.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Andrea Kimi Antonelli lagged far behind George Russell in his debut season but produced a much better campaign in 2026 to win the title with ease.",
+   "image": null
+  },
+  {
+   "title": "Audi to exploit F1's forgotten tech trick for 2027",
+   "url": "https://www.the-race.com/formula-1/audi-to-exploit-f1-forgotten-tech-trick-for-2027/",
+   "source": "The Race",
+   "date": "2026-12-18T06:31:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Audi plans to exploit a tech trick for its 2027 F1 engine that was controversially put to use by Mercedes and Red Bull this season",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/A2619204_large.jpg"
+  },
+  {
+   "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+   "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/",
+   "source": "Motorsport.com",
+   "date": "2026-12-18T04:25:32.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Former Formula 1 driver Jack Doohan will embark on a full-season programme with Toyota in Japan’s Super GT series. The Australian will drive a Toyota Supra for Team SARD in the flagship GT500 category, sharing the #39…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg"
+  },
+  {
+   "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
+   "url": "https://www.autosport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883578/",
+   "source": "Autosport",
+   "date": "2026-12-18T03:37:26.000Z",
+   "series": "Super Formula",
+   "result": false,
+   "summary": "The Super Formula grid is set to feature a capacity 26 cars next season as Toyota has confirmed an expanded 15-car stable for the upcoming campaign. Following the news of Honda’s 11-car lineup on Tuesday, Toyota…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E5LqY/s6/start-action.jpg"
+  },
   {
    "title": "Vigna outlines Ferrari’s plan for greater harmony",
    "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
@@ -305,16 +345,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgzK7Y/s6/lewis-hamilton-ferrari-a10883097-b704-2.jpg"
   },
   {
-   "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
-   "url": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/",
-   "source": "Motorsport.com",
-   "date": "2026-12-17T17:29:23.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "A FaceTime call between an Austin content creator and her grandfather became one of the warmest fan stories of Formula 1's 2026 United States Grand Prix weekend. Caroline Dobbs posted the clip five days before the race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg"
-  },
-  {
    "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships",
    "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
    "source": "RaceFans",
@@ -323,26 +353,6 @@
    "result": false,
    "summary": "Smedley's karting league FAT expands into single-seaters with own team",
    "image": null
-  },
-  {
-   "title": "Lia Block opens up on Singapore F1 Academy win and why it confirmed her return to rallying",
-   "url": "https://www.motorsport.com/f1-academy/news/lia-block-opens-up-on-singapore-f1-academy-win-and-why-it-confirmed-her-return-to-rallying/10883538/",
-   "source": "Motorsport.com",
-   "date": "2026-12-17T17:10:55.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former F1 Academy driver Lia Block has admitted that her maiden victory in the all-female racing series left her feeling little more than relief, and that it was around then she decided to return to her rallying roots…",
-   "image": "https://cdn-1.motorsport.com/images/amp/27vdJoR0/s6/lia-block-art-grand-prix-a10883538-b708-2.jpg"
-  },
-  {
-   "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-   "url": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/",
-   "source": "Motorsport.com",
-   "date": "2026-12-17T17:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era. The Silver Arrows dominated its way to a ninth constructors’ title and 10th…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
   },
   {
    "title": "Project Rally One unveils line-up for Monte Carlo",
@@ -892,16 +902,6 @@
    "series": "Motorsport",
    "result": false,
    "summary": "Would Hamilton want Horner in charge at Ferrari?",
-   "image": null
-  },
-  {
-   "title": "Spotlight: Brown addresses McLaren’s fans in annual end-of-season open letter",
-   "url": "https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/",
-   "source": "RaceFans",
-   "date": "2026-12-14T16:32:02.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Brown issues his latest open letter to McLaren's fans",
    "image": null
   },
   {
