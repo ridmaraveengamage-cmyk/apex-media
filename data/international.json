@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:38:39.662Z",
+ "updated": "2026-12-18T23:31:26.417Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,22 +148,102 @@
  ],
  "bySeries": {
   "F1": 15,
+  "IndyCar": 15,
+  "Karting": 14,
   "IMSA": 13,
   "MotoGP": 15,
   "NASCAR": 14,
-  "Karting": 14,
   "DTM": 9,
   "Super Formula": 7,
   "WRC": 12,
   "Motorsport": 4,
   "Supercars": 5,
   "BTCC": 2,
-  "IndyCar": 15,
   "WEC": 14,
   "Formula E": 4,
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
+   "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
+   "source": "Formula1.com",
+   "date": "2026-12-18T23:31:26.417Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
+   "image": null
+  },
+  {
+   "title": "Vasseur issues first reaction after Ferrari resignation",
+   "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+   "source": "Formula1.com",
+   "date": "2026-12-18T23:31:26.417Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
+   "image": null
+  },
+  {
+   "title": "Ferrari announce another senior departure after Vasseur exit",
+   "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+   "source": "Formula1.com",
+   "date": "2026-12-18T23:31:26.417Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
+   "image": null
+  },
+  {
+   "title": "Ricardo Juncos exits as JHR rebrands to Hollinger Motorsport under Brad Hollinger",
+   "url": "https://www.motorsport.com/indycar/news/ricardo-juncos-exits-as-jhr-rebrands-to-hollinger-motorsport-under-brad-hollinger/10883829/",
+   "source": "Motorsport.com",
+   "date": "2026-12-18T22:04:49.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "Juncos Hollinger Racing is rebranding as Hollinger Motorsport for 2027 after founder Ricardo Juncos stepped away and transferred his ownership stake to longtime partner Brad Hollinger. The move, announced Friday…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Yv8qBKG0/s6/ricardo-juncos-juncos-hollinge.jpg"
+  },
+  {
+   "title": "Why Jenson Button said Nigel Mansell's title-winning Williams FW14B felt like a modern F1 car",
+   "url": "https://www.motorsport.com/culture/news/button-mansells-active-williams-fw14b-felt-like-a-modern-f1-car/10883787/",
+   "source": "Motorsport.com",
+   "date": "2026-12-18T21:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Three decades of aerodynamic evolution separate modern Formula 1 machinery from the early 1990s, yet Nigel Mansell’s 1992 Williams FW14B still caught Jenson Button completely off guard. Speaking to hosts Matt Farah and…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y99DZNqY/s6/world-champion-jenson-button-a10883787-b708-2.jpg"
+  },
+  {
+   "title": "Hot Seat: EP15 – Oliver Hodgson – 12.16.2026",
+   "url": "https://www.ekartingnews.com/2026/12/18/hot-seat-ep15-oliver-hodgson-12-16-2026/",
+   "source": "eKartingNews",
+   "date": "2026-12-18T20:24:05.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "Episode 15 of the EKN Hot Seat welcomes the new EKN TaG Driver of the Year for 2026 in Oliver Hodgson. The Factory Karts driver found success in his first season with the American-made brand, including a SKUSA Winter…",
+   "image": null
+  },
+  {
+   "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
+   "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/",
+   "source": "Motorsport.com",
+   "date": "2026-12-18T20:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg"
+  },
+  {
+   "title": "Cadillac opens factory for F1 2030 V8 engines",
+   "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/",
+   "source": "Motorsport.com",
+   "date": "2026-12-18T19:58:50.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
+  },
   {
    "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
    "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
@@ -235,16 +315,6 @@
    "image": null
   },
   {
-   "title": "Cadillac F1 2030 engine factory opens in US",
-   "url": "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
-   "source": "The Race",
-   "date": "2026-12-18T19:00:09.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The new headquarters that will build General Motors’ works Formula 1 engine for the Cadillac team for 2030 has been officially opened",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/3_GMPPU_Defender-Way_Main-Lobby.jpg"
-  },
-  {
    "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
    "url": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/",
    "source": "Motorsport.com",
@@ -275,26 +345,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdwLJrY/s6/christian-rasmussen-ed-carpent.jpg"
   },
   {
-   "title": "Red Bull adds another Dutch talent to its F1 junior programme",
-   "url": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/",
-   "source": "Motorsport.com",
-   "date": "2026-12-18T17:07:59.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1. Schormans is the second Dutch member of the Red…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg"
-  },
-  {
-   "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
-   "url": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
-   "source": "Crash.net",
-   "date": "2026-12-18T16:50:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari is reportedly open to evaluating Christian Horner as a potential replacement for Fred Vasseur, but his relationship with Lewis Hamilton could prove problematic",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1228162_hires.jpg?width=1200"
-  },
-  {
    "title": "The moment Marc Marquez changed his approach to MotoGP in 2026",
    "url": "https://www.motorsport.com/motogp/news/the-moment-marc-marquez-changed-his-approach-to-motogp-in-2026/10883623/",
    "source": "Motorsport.com",
@@ -315,16 +365,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdwNzrY/s6/greg-biffle-tribute-decal-2.jpg"
   },
   {
-   "title": "Max Verstappen’s private ‘telling off’ marked turning point in Gianpiero Lambiase relationship",
-   "url": "https://www.crash.net/f1/news/1112440/1/max-verstappens-private-telling-marked-turning-point-gianpiero-lambiase",
-   "source": "Crash.net",
-   "date": "2026-12-18T15:25:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Gianpiero Lambiase has revealed how a private conversation at Suzuka over Max Verstappen's team radio behaviour helped strengthen their relationship during the early years of their Red Bull partnership",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_876042_hires.jpg?width=1200"
-  },
-  {
    "title": "2027 ROK Cup Superfinal Wildcard Eligibility Requirements Established",
    "url": "https://www.ekartingnews.com/2026/12/18/2027-rok-cup-superfinal-wildcard-eligibility-requirements-established/",
    "source": "eKartingNews",
@@ -333,26 +373,6 @@
    "result": false,
    "summary": "The 2027 ROK Cup Superfinal is scheduled for October 12-16 at the South Garda Karting facility in Lonato, Italy. Throughout the 2027 season, tickets to compete at the ROK Cup Superfinal event will be awarded to drivers…",
    "image": null
-  },
-  {
-   "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
-   "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/",
-   "source": "Motorsport.com",
-   "date": "2026-12-18T15:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself. Asked by Jake Humphrey on an emergency episode of High Performance…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgbp7Y/s6/charles-leclerc-ferrari-lewis-a10883104-b704-2.jpg"
-  },
-  {
-   "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-   "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/",
-   "source": "Motorsport.com",
-   "date": "2026-12-18T14:54:34.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team principal Fred Vasseur. There were four updates on the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg"
   },
   {
    "title": "Karting Meets Motorsport’s Elite: Rotax Racing Joins the Race of Champions 2027",
@@ -1185,16 +1205,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0JXwJEpY/s6/romain-grosjean-dale-coyne-rac.jpg"
   },
   {
-   "title": "eKartingNews.com Driver of the Month: November 2026 – Lucas Palacio",
-   "url": "https://www.ekartingnews.com/2026/12/09/ekartingnews-com-driver-of-the-month-november-2026-lucas-palacio/",
-   "source": "eKartingNews",
-   "date": "2026-12-09T18:36:07.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "In a continued effort to highlight the many outstanding performances by drivers around the country, eKartingNews.com is proud to introduce the ‘Driver of the Month’ program. Each month, the staff at EKN will determine…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/EKN-DOM-2026-Nov-Lucas-Palacio-kart-KAJ-300x200.jpg"
-  },
-  {
    "title": "Championship-winning crew chief Jim Pohlman joins Viking Motorsports for 2027",
    "url": "https://www.motorsport.com/nascar-os/news/championship-winning-crew-chief-jim-pohlman-joins-viking-motorsports-for-2027/10881841/",
    "source": "Motorsport.com",
@@ -1563,16 +1573,6 @@
    "result": false,
    "summary": "The Circuit de Barcelona-Catalunya has officially opened ticket sales for the IndyCar Grand Prix of Barcelona, scheduled to take place from July 16 to 18, 2027. The event will mark the return of the NTT IndyCar Series…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLXeb2/s6/circuit-de-barcelona-catalunya-2.jpg"
-  },
-  {
-   "title": "BorgWarner extends multiyear partnership with IndyCar and Indianapolis Motor Speedway",
-   "url": "https://www.motorsport.com/indycar/news/borgwarner-extends-multiyear-partnership-with-indycar-and-indianapolis-motor-speedway/10879695/",
-   "source": "Motorsport.com",
-   "date": "2026-12-01T15:26:10.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "BorgWarner Inc. has renewed its multiyear partnership with Indianapolis Motor Speedway (IMS) and will continue to serve as the official turbocharger supplier for the NTT IndyCar Series, the organizations announced…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxMA2/s6/alex-palou-110th-running-of-th.jpg"
   },
   {
    "title": "WSR makes expansion for 2027 BTCC season",
