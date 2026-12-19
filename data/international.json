@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:31:32.929Z",
+ "updated": "2026-12-19T08:26:24.053Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -155,7 +155,7 @@
   "NASCAR": 14,
   "DTM": 9,
   "Super Formula": 7,
-  "WRC": 12,
+  "WRC": 11,
   "Motorsport": 4,
   "Supercars": 5,
   "BTCC": 2,
@@ -164,6 +164,26 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "Cadillac opens factory for F1 2030 V8 engines",
+   "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/",
+   "source": "Autosport",
+   "date": "2026-12-19T08:18:07.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
+  },
+  {
+   "title": "Only one F1 team would have dithered over re-signing Lawson after a season like that | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/",
+   "source": "RaceFans",
+   "date": "2026-12-19T08:15:22.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Liam Lawson almost single-handedly ensured Racing Bulls scored their best championship finish but they made him wait for his new contract.",
+   "image": null
+  },
   {
    "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
    "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
@@ -233,16 +253,6 @@
    "result": false,
    "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42…",
    "image": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg"
-  },
-  {
-   "title": "Cadillac opens factory for F1 2030 V8 engines",
-   "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/",
-   "source": "Motorsport.com",
-   "date": "2026-12-18T19:58:50.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
   },
   {
    "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
@@ -323,16 +333,6 @@
    "result": false,
    "summary": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1. On Saturday 12 December, the four-time Formula 1 world champion missed the 2026 FIA Awards in Shanghai…",
    "image": "https://cdn-1.motorsport.com/images/amp/2dEolPnY/s6/max-verstappen-red-bull-racing-a10882783-b707-2.jpg"
-  },
-  {
-   "title": "Featured Comment: Domenicali’s vision for F1 is causing fans to switch off",
-   "url": "https://www.racefans.net/2026/12/18/featured-comment-domenicalis-vision-for-f1-is-causing-fans-to-switch-off/",
-   "source": "RaceFans",
-   "date": "2026-12-18T17:19:22.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Domenicali isn't \"protecting\" F1, he's driving fans away",
-   "image": null
   },
   {
    "title": "Era Motorsport adds Rasmussen and Milesi to Rolex 24 at Daytona driver lineup",
@@ -603,16 +603,6 @@
    "result": false,
    "summary": "This is only Engel’s second Top 50 appearance, strange for one of the standout GT3 performers for the past dozen years. The results of what was one of his best seasons suggest the German is getting better with age. The…",
    "image": "https://cdn-1.motorsport.com/images/amp/2dEo4jDY/s6/top-50-2026-dotcom48.jpg"
-  },
-  {
-   "title": "Autosport Top 50 of 2026: #47 Sebastien Ogier",
-   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-47-sebastien-ogier/10882838/",
-   "source": "Autosport",
-   "date": "2026-12-17T08:29:51.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "The nine-time world champion had one eye on a historic 10th title but the WRC part-timer was unable to replicate his stunning 2025 campaign and repeat his crown. The Toyota star was still able to show his very best on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK4rqY/s6/top-50-2026-dotcom47.jpg"
   },
   {
    "title": "Autosport Top 50 of 2026: #44 Brodie Kostecki",
