@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:42:48.199Z",
+ "updated": "2026-12-19T21:58:31.614Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,6 +148,7 @@
  ],
  "bySeries": {
   "F1": 15,
+  "NASCAR": 14,
   "WEC": 15,
   "MotoGP": 15,
   "DTM": 9,
@@ -155,7 +156,6 @@
   "IndyCar": 15,
   "Karting": 14,
   "IMSA": 13,
-  "NASCAR": 14,
   "Super Formula": 7,
   "WRC": 11,
   "Supercars": 4,
@@ -164,6 +164,26 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
+   "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
+   "source": "Formula1.com",
+   "date": "2026-12-19T21:58:31.614Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
+   "image": null
+  },
+  {
+   "title": "Cleetus McFarland buys an entire fleet of Legends cars",
+   "url": "https://www.motorsport.com/general/news/cleetus-mcfarland-buys-an-entire-fleet-of-legends-cars/10883973/",
+   "source": "Motorsport.com",
+   "date": "2026-12-19T19:07:20.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Cleetus McFarland (aka Garrett Mitchell) has added some more race cars to his collection, purchasing ten Legends cars. They then held a 16-lap race in honor of Greg Biffle at the Freedom Factory short oval. \"I bought…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbkZG2/s6/cleetus.jpg"
+  },
   {
    "title": "Which drivers made the most profit for bettors in 2026?",
    "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
@@ -343,16 +363,6 @@
    "result": false,
    "summary": "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value. Speaking to host Jake Humphrey on an emergency episode of High Performance Racing hours…",
    "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883099-b704-2.jpg"
-  },
-  {
-   "title": "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"",
-   "url": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T12:35:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver Eddie Irvine believes four-time champion Max Verstappen stands alone in the current field, despite the Red Bull driver ending a second successive season as runner-up. Verstappen lost the 2025…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883901-b707-2.jpg"
   },
   {
    "title": "Why Jenson Button initially thought Garage 56 at Le Mans was \"the biggest mistake of my life\"",
@@ -1373,16 +1383,6 @@
    "result": false,
    "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Motorsport.com revealed earlier this year that Tsuboi, who won the 2024 Super Formula title…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jXPrJE6/s6/sho-tsuboi-vantelin-team-tom-s.jpg"
-  },
-  {
-   "title": "From Crown Vics to Cup dreams: Cleetus McFarland's NASCAR push",
-   "url": "https://www.motorsport.com/nascar-cup/news/from-crown-vics-to-cup-dreams-cleetus-mcfarlands-nascar-push/10881386/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T23:38:41.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "NASCAR and Cleetus McFarland appear to be going all in on each other. The popular YouTuber, whose government name is Garrett Mitchell, is all over the stock-car-adjacent internet these days. The past month alone has…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyK9qNY/s6/carson-hocevar-and-cleetus-mcf.jpg"
   },
   {
    "title": "RLL Team McLaren sets three-driver lineup for Daytona IMSA test",
