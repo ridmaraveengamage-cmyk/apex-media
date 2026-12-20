@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:02:44.363Z",
+ "updated": "2026-12-20T11:56:37.568Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -147,13 +147,13 @@
   }
  ],
  "bySeries": {
-  "Supercars": 5,
   "F1": 15,
+  "MotoGP": 15,
+  "Supercars": 4,
   "NASCAR": 14,
   "WEC": 15,
-  "MotoGP": 15,
   "DTM": 9,
-  "Motorsport": 4,
+  "Motorsport": 3,
   "IndyCar": 15,
   "Karting": 14,
   "IMSA": 13,
@@ -164,6 +164,116 @@
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
+   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+   "source": "Formula1.com",
+   "date": "2026-12-20T11:56:37.568Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
+   "image": null
+  },
+  {
+   "title": "Why each F1 driver chose their racing number",
+   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+   "source": "Formula1.com",
+   "date": "2026-12-20T11:56:37.568Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
+   "image": null
+  },
+  {
+   "title": "Sainz asserts himself in second year alongside Albon – as Williams take a huge step backwards | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "source": "RaceFans",
+   "date": "2026-12-20T11:45:52.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
+   "image": null
+  },
+  {
+   "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/",
+   "source": "Motorsport.com",
+   "date": "2026-12-20T11:27:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United States Grand Prix. The seven-time Formula 1 world…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg"
+  },
+  {
+   "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
+   "url": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+   "source": "Crash.net",
+   "date": "2026-12-20T11:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "David Coulthard weighs in on Ferrari's sparring drivers.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/21-bra-gp-2026-sat_84e7ef89-263a-4fac-ba66-d7283b2289b5.jpg?width=1200"
+  },
+  {
+   "title": "The number that Gigi Dall'Igna will never forget from Ducati's historic 2026 season",
+   "url": "https://www.motorsport.com/motogp/news/the-number-that-gigi-dalligna-will-never-forget-from-ducatis-2026-season/10883722/",
+   "source": "Motorsport.com",
+   "date": "2026-12-20T10:00:03.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The 2026 MotoGP season was a special one for Ducati. Not only did it mark the centenary of the Borgo Panigale manufacturer, but it also saw the company secure its fifth consecutive MotoGP riders' title, with Marc…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw87G2/s6/gigi-dall-igna-2.jpg"
+  },
+  {
+   "title": "Why Colton Herta failed to crack F1",
+   "url": "https://www.the-race.com/formula-1/why-colton-herta-failed-to-crack-f1/",
+   "source": "The Race",
+   "date": "2026-12-20T09:33:50.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Colton Herta has been through a lot in his failed pursuit of F1, but could never make it stick",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1416235_HiRes.jpg"
+  },
+  {
+   "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
+   "url": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/",
+   "source": "Motorsport.com",
+   "date": "2026-12-20T09:26:36.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need to follow from 2027 onwards. Vigna's message was…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg"
+  },
+  {
+   "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
+   "url": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
+   "source": "Crash.net",
+   "date": "2026-12-20T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton highlights key area of Ferrari improvement for F1 2027.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200"
+  },
+  {
+   "title": "Which team produced the best (and worst) special livery design of 2026?",
+   "url": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
+   "source": "RaceFans",
+   "date": "2026-12-20T08:15:31.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Dozens of different liveries appeared on almost every Formula 1 car during the 2026 season. Which did you enjoy the most - and least? Join in this week's poll.",
+   "image": null
+  },
+  {
+   "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+   "source": "RaceFans",
+   "date": "2026-12-20T07:16:33.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Esteban Ocon got a rough deal when he lost his F1 seat eight years ago, but made a comeback. This time around looks rather different.",
+   "image": null
+  },
   {
    "title": "HRT and Christopher Mies return to Bathurst one year after kangaroo crash",
    "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/hrt-and-christopher-mies-return-to-bathurst-one-year-after-kangaroo-crash/10883952/",
@@ -235,46 +345,6 @@
    "image": null
   },
   {
-   "title": "Vasseur issues first reaction after Ferrari resignation",
-   "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
-   "source": "Formula1.com",
-   "date": "2026-12-19T18:42:48.199Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
-   "image": null
-  },
-  {
-   "title": "Ferrari announce another senior departure after Vasseur exit",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
-   "source": "Formula1.com",
-   "date": "2026-12-19T18:42:48.199Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
-   "image": null
-  },
-  {
-   "title": "Inside the Ferrari media summit days after Vasseur’s departure",
-   "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
-   "source": "Formula1.com",
-   "date": "2026-12-19T18:42:48.199Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
-   "image": null
-  },
-  {
-   "title": "Vigna outlines Ferrari’s plan for greater harmony",
-   "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
-   "source": "Formula1.com",
-   "date": "2026-12-19T18:42:48.199Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
-   "image": null
-  },
-  {
    "title": "Why Aston Martin believes BoP will remain essential in WEC's 2030 Hypercar rules",
    "url": "https://www.motorsport.com/wec/news/why-aston-martin-believes-bop-will-remain-essential-in-wecs-2030-hypercar-rules/10883707/",
    "source": "Motorsport.com",
@@ -283,16 +353,6 @@
    "result": false,
    "summary": "Aston Martin says the World Endurance Championship's Balance of Performance system will remain crucial to prevent costs from spiralling out of control when the next set of Hypercar rules comes into force in 2030. On the…",
    "image": "https://cdn-1.motorsport.com/images/amp/YMXb34l2/s6/007-aston-martin-thor-team-ast.jpg"
-  },
-  {
-   "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
-   "url": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T16:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working microphone. Reflecting on a decade together during…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10883591-b707-2.jpg"
   },
   {
    "title": "Rossi names his favourites for the 2027 MotoGP title",
@@ -305,16 +365,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6zoJGdl0/s6/valentino-rossi-2.jpg"
   },
   {
-   "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
-   "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T14:46:39.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport. Andrea Kimi Antonelli set Autodromo Enzo e Dino Ferrari ablaze with passion on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg"
-  },
-  {
    "title": "Much older than expected: The story behind Verstappen's DTM Mercedes",
    "url": "https://www.motorsport.com/dtm/news/much-older-than-expected-the-story-behind-verstappens-dtm-mercedes/10883941/",
    "source": "Motorsport.com",
@@ -325,26 +375,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
   },
   {
-   "title": "Whatever happened to these one-time Grand Prix racers?",
-   "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
-   "source": "Formula1.com",
-   "date": "2026-12-19T14:31:11.448Z",
-   "series": "F1",
-   "result": false,
-   "summary": "It would be difficult to find a racer who’d say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
-   "image": null
-  },
-  {
-   "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
-   "url": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T14:30:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming series of the Netflix show. Collins was promoting the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg"
-  },
-  {
    "title": "Sim racing Christmas deals: What’s on offer from iRacing, Fanatec, MOZA and more",
    "url": "https://www.motorsport.com/culture/news/sim-racing-christmas-deals-whats-on-offer-from-iracing-fanatec-moza-and-more/10883915/",
    "source": "Motorsport.com",
@@ -353,36 +383,6 @@
    "result": false,
    "summary": "If someone in your house has been eyeing a sim racing set-up, this Christmas might be the best time, with plenty of offers around, but some close before the big day. Everything below was live on the makers’ and stores’…",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVP45m0/s6/motorsport-com-graphics-2026-1-a10883915-b708-2.jpg"
-  },
-  {
-   "title": "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him",
-   "url": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T13:30:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle has admitted that his famous F1 grid walk still leaves him nervous almost three decades after he first tried it. Speaking on The Chris Evans Breakfast Show on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10883907-b708-2.jpg"
-  },
-  {
-   "title": "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit",
-   "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T13:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value. Speaking to host Jake Humphrey on an emergency episode of High Performance Racing hours…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883099-b704-2.jpg"
-  },
-  {
-   "title": "Why Jenson Button initially thought Garage 56 at Le Mans was \"the biggest mistake of my life\"",
-   "url": "https://www.motorsport.com/culture/news/button-thought-garage-56-at-le-mans-was-the-biggest-mistake-of-my-life/10883859/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T12:00:03.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "A Formula 1 world champion calling a modified NASCAR stock car the nicest race car he has ever driven sounds like a punchline - especially considering how close Jenson Button came to doubting the entire project on day…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK13GJk0/s6/jenson-button-a10883859-b708-2.jpg"
   },
   {
    "title": "Every 2026 MotoGP rider ranked from worst to best",
@@ -875,16 +875,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8e4d6/s6/pirelli-detail.jpg"
   },
   {
-   "title": "Spotlight: Lambiase to join McLaren in July, reporting to Stella",
-   "url": "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/",
-   "source": "RaceFans",
-   "date": "2026-12-15T16:21:26.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Hart to be Verstappen's engineer, Lambiase to join McLaren in July",
-   "image": null
-  },
-  {
    "title": "Roush Fenway Racing name returns with new look",
    "url": "https://www.motorsport.com/nascar-cup/news/roush-fenway-racing-name-returns-with-new-look/10882859/",
    "source": "Motorsport.com",
@@ -943,16 +933,6 @@
    "result": false,
    "summary": "When Mike Rockenfeller suddenly found himself without a factory deal following the end of his Audi DTM contract after 2021, the 2010 Le Mans overall winner's chapter at the pinnacle of manufacturer-backed motorsport…",
    "image": "https://cdn-1.motorsport.com/images/amp/rYEkOKP0/s6/mike-rockenfeller-im-ford-gt41-vom-dtm-aus-zurueck-ins-werks-hypercar-26113001.jpg"
-  },
-  {
-   "title": "Lorenzo: Rossi 'damaging his reputation' by fixating over MotoGP 2015 title battle",
-   "url": "https://www.autosport.com/motogp/news/lorenzo-rossi-damaging-his-reputation-by-fixating-over-2015-motogp-title-battle/10882899/",
-   "source": "Autosport",
-   "date": "2026-12-15T09:26:48.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Jorge Lorenzo says it is clear beyond doubt that he won the 2015 MotoGP title on merit, criticising Valentino Rossi for 'belittling' his achievements. Last week, an interview with Rossi on a popular Italian podcast went…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/jarvis-erinnert-sich-an-rossi--3.jpg"
   },
   {
    "title": "Honda reveals expanded Super Formula roster for 2027",
@@ -1515,6 +1495,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YK15b710/s6/ferrari-499p-evo-test-a-monza-2.jpg"
   },
   {
+   "title": "Ford GT41 under time pressure: Three years to chase Le Mans glory",
+   "url": "https://www.motorsport.com/wec/news/ford-gt41-under-time-pressure-three-years-to-chase-le-mans-glory/10880072/",
+   "source": "Motorsport.com",
+   "date": "2026-12-03T16:58:30.000Z",
+   "series": "WEC",
+   "result": false,
+   "summary": "When the Ford GT41 makes its World Endurance Championship debut in 2027, the Blue Oval will be stepping into a shark tank with a massive experience deficit. Toyota has been competing in the Hypercar class since 2021…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyKx3NY/s6/ford-gt41-hypercar.jpg"
+  },
+  {
    "title": "Grasser announces Lamborghini split: Why did the partnership end after 13 years?",
    "url": "https://www.motorsport.com/dtm/news/grasser-announces-lamborghini-split-after-13-years-why-did-the-partnership-end/10880165/",
    "source": "Motorsport.com",
@@ -1603,16 +1593,6 @@
    "result": false,
    "summary": "Hyundai Motorsport has unveiled the updated i20 N Evo Rally2 car that will form the basis of its continuation in the World Rally Championship, albeit from a customer-racing standpoint. The Korean marque has spent…",
    "image": "https://cdn-1.motorsport.com/images/amp/6lmAek80/s6/hyundai-rally2.jpg"
-  },
-  {
-   "title": "Supercars Adelaide: Feeney seals title with victory in finale",
-   "url": "https://www.autosport.com/supercars/news/supercars-adelaide-broc-feeney-seals-title-with-victory-in-finale/10878898/",
-   "source": "Autosport",
-   "date": "2026-11-29T07:39:22.000Z",
-   "series": "Supercars",
-   "result": true,
-   "summary": "Broc Feeney has sealed the 2026 Supercars title with an emphatic victory on the streets of Adelaide in the season finale. On the final race on the current configuration before circuit changes are made for MotoGP next…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdK9qKY/s6/broc-feeney-triple-eight-race--2.jpg"
   }
  ]
 }
