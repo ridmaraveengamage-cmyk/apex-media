@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:08:34.494Z",
+ "updated": "2026-12-20T20:40:02.119Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,6 +148,7 @@
  ],
  "bySeries": {
   "F1": 15,
+  "WRC": 13,
   "MotoGP": 15,
   "Supercars": 4,
   "NASCAR": 14,
@@ -157,13 +158,82 @@
   "Karting": 14,
   "IMSA": 12,
   "Super Formula": 7,
-  "WRC": 11,
-  "Motorsport": 3,
   "BTCC": 2,
+  "Motorsport": 2,
   "Formula E": 4,
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "Which drivers made the most profit for bettors in 2026?",
+   "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
+   "source": "Formula1.com",
+   "date": "2026-12-20T20:40:02.119Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
+   "image": null
+  },
+  {
+   "title": "Check out the best photos from Antonelli’s Imola homecoming",
+   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
+   "source": "Formula1.com",
+   "date": "2026-12-20T20:40:02.119Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
+   "image": null
+  },
+  {
+   "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+   "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
+   "source": "Formula1.com",
+   "date": "2026-12-20T20:40:02.119Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship…",
+   "image": null
+  },
+  {
+   "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
+   "source": "Formula1.com",
+   "date": "2026-12-20T20:40:02.119Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Your favourite race from the 2026 F1 season has been revealed.",
+   "image": null
+  },
+  {
+   "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
+   "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
+   "source": "Formula1.com",
+   "date": "2026-12-20T20:40:02.119Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
+   "image": null
+  },
+  {
+   "title": "New WRC team reveals 2027 challenger",
+   "url": "https://www.autosport.com/wrc/news/new-wrc-team-unveils-2027-car/10884099/",
+   "source": "Autosport",
+   "date": "2026-12-20T18:00:08.000Z",
+   "series": "WRC",
+   "result": false,
+   "summary": "New World Rally Championship team RMC Motorsport has offered a first look at its challenger that is expected to make its debut during the 2027 season. Earlier this year the experienced Spanish team, working in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7b4nA0/s6/wrt-rally1-spain.jpg"
+  },
+  {
+   "title": "RMC Motorsport unveils WRC 2027 car",
+   "url": "https://www.motorsport.com/wrc/news/rmc-motorsport-unveils-wrc-2027-car/10884095/",
+   "source": "Motorsport.com",
+   "date": "2026-12-20T18:00:02.000Z",
+   "series": "WRC",
+   "result": false,
+   "summary": "New World Rally Championship team RMC Motorsport has offered a first look at its challenger that is expected to make its debut during the 2027 season. Earlier this year the experienced Spanish team, working in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7b4nA0/s6/wrt-rally1-spain.jpg"
+  },
   {
    "title": "Whatever happened to these one-time Grand Prix racers?",
    "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
@@ -265,16 +335,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg"
   },
   {
-   "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
-   "url": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/",
-   "source": "Motorsport.com",
-   "date": "2026-12-20T12:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the spotlight also belongs inside the cockpit. Speaking to…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg"
-  },
-  {
    "title": "Inside the engineering rooms where Ducati's MotoGP decisions are made",
    "url": "https://www.motorsport.com/motogp/news/inside-the-engineering-rooms-where-ducatis-motogp-decisions-are-made/10883777/",
    "source": "Motorsport.com",
@@ -293,46 +353,6 @@
    "result": false,
    "summary": "Motor racing has come a long way since teams relied on stopwatches to measure lap times. MotoGP has become increasingly sophisticated over the years, with advances in technology fundamentally changing how manufacturers…",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Qz9n6/s6/ducati-lenovo-workshop-3.jpg"
-  },
-  {
-   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
-   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
-   "source": "Formula1.com",
-   "date": "2026-12-20T11:56:37.568Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
-   "image": null
-  },
-  {
-   "title": "Why each F1 driver chose their racing number",
-   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
-   "source": "Formula1.com",
-   "date": "2026-12-20T11:56:37.568Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
-   "image": null
-  },
-  {
-   "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/",
-   "source": "Motorsport.com",
-   "date": "2026-12-20T11:27:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United States Grand Prix. The seven-time Formula 1 world…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg"
-  },
-  {
-   "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
-   "url": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
-   "source": "Crash.net",
-   "date": "2026-12-20T11:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "David Coulthard weighs in on Ferrari's sparring drivers.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/21-bra-gp-2026-sat_84e7ef89-263a-4fac-ba66-d7283b2289b5.jpg?width=1200"
   },
   {
    "title": "The number that Gigi Dall'Igna will never forget from Ducati's historic 2026 season",
@@ -663,16 +683,6 @@
    "result": false,
    "summary": "Tom Coronel has already made a name for himself in Japanese motorsport, but this week his son briefly followed in his footsteps. Coronel Sr moved to the land of the rising sun in 1996 to compete in Japanese Formula 3, a…",
    "image": "https://cdn-1.motorsport.com/images/amp/YN7vKKW6/s6/rocco-coronel-super-formula-li.jpg"
-  },
-  {
-   "title": "How we decide Autosport’s Top 50 drivers of the year",
-   "url": "https://www.autosport.com/general/news/how-we-decide-autosports-top-50-drivers-of-the-year/10558698/",
-   "source": "Autosport",
-   "date": "2026-12-17T09:05:31.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "At the end of each campaign, Autosport sticks its neck out and attempts to rank the top 50 drivers of the year. It’s a challenging task that creates controversy and debate, sometimes sparking far more fury than a fun…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKB44n6/s6/top-50-2026-dotcom-pack-3.jpg"
   },
   {
    "title": "\"Never take this for granted,\" says Heinrich after standout season",
