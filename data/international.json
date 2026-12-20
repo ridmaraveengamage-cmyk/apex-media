@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:41:44.724Z",
+ "updated": "2026-12-20T06:02:44.363Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 0
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -153,9 +153,9 @@
   "WEC": 15,
   "MotoGP": 15,
   "DTM": 9,
-  "Motorsport": 2,
+  "Motorsport": 4,
   "IndyCar": 15,
-  "Karting": 13,
+  "Karting": 14,
   "IMSA": 13,
   "Super Formula": 7,
   "WRC": 11,
@@ -515,6 +515,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6O7zvKJ6/s6/bowman2-2.jpg"
   },
   {
+   "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships",
+   "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
+   "source": "RaceFans",
+   "date": "2026-12-17T17:11:14.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "Smedley's karting league FAT expands into single-seaters",
+   "image": null
+  },
+  {
    "title": "Project Rally One unveils line-up for Monte Carlo",
    "url": "https://www.autosport.com/wrc/news/project-rally-one-monte-carlo-drivers/10883528/",
    "source": "Autosport",
@@ -705,6 +715,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6grQ4VPY/s6/top-50-2026-dotcom32.jpg"
   },
   {
+   "title": "On This Day: Ben Sulayem wins FIA president election",
+   "url": "https://www.racefans.net/2026/12/17/on-this-day-0/",
+   "source": "RaceFans",
+   "date": "2026-12-17T00:01:00.000Z",
+   "series": "Motorsport",
+   "result": true,
+   "summary": "FIA elects Ben Sulayem - is he now president for life?",
+   "image": null
+  },
+  {
    "title": "This Week In Karting: EP104 – December 14, 2026",
    "url": "https://www.ekartingnews.com/2026/12/16/this-week-in-karting-ep104-december-14-2026/",
    "source": "eKartingNews",
@@ -712,6 +732,16 @@
    "series": "Karting",
    "result": false,
    "summary": "eKartingNews.com is the hub of the karting world, providing you with all the latest news, insider information and race reports from events around the globe. ‘This Week In Karting’ helps to tie everything together in one…",
+   "image": null
+  },
+  {
+   "title": "Spotlight: Formula 2 champion Dunne gets full-time IndyCar drive with Coyne",
+   "url": "https://www.racefans.net/2026/12/16/spotlight-formula-2-champion-dunne-gets-full-time-indycar-drive-with-coyne/",
+   "source": "RaceFans",
+   "date": "2026-12-16T15:22:03.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "Formula 2 champion Dunne moves to IndyCar for 2027",
    "image": null
   },
   {
@@ -843,6 +873,16 @@
    "result": false,
    "summary": "Pirelli has explained why it has opted for just three dry-weather tyre compounds for its arrival in MotoGP, insisting that a wider range is not necessary to cover all circuits and conditions. On the eve of last week’s…",
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8e4d6/s6/pirelli-detail.jpg"
+  },
+  {
+   "title": "Spotlight: Lambiase to join McLaren in July, reporting to Stella",
+   "url": "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/",
+   "source": "RaceFans",
+   "date": "2026-12-15T16:21:26.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Hart to be Verstappen's engineer, Lambiase to join McLaren in July",
+   "image": null
   },
   {
    "title": "Roush Fenway Racing name returns with new look",
@@ -1543,16 +1583,6 @@
    "result": false,
    "summary": "The Circuit de Barcelona-Catalunya has officially opened ticket sales for the IndyCar Grand Prix of Barcelona, scheduled to take place from July 16 to 18, 2027. The event will mark the return of the NTT IndyCar Series…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLXeb2/s6/circuit-de-barcelona-catalunya-2.jpg"
-  },
-  {
-   "title": "BorgWarner extends multiyear partnership with IndyCar and Indianapolis Motor Speedway",
-   "url": "https://www.motorsport.com/indycar/news/borgwarner-extends-multiyear-partnership-with-indycar-and-indianapolis-motor-speedway/10879695/",
-   "source": "Motorsport.com",
-   "date": "2026-12-01T15:26:10.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "BorgWarner Inc. has renewed its multiyear partnership with Indianapolis Motor Speedway (IMS) and will continue to serve as the official turbocharger supplier for the NTT IndyCar Series, the organizations announced…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxMA2/s6/alex-palou-110th-running-of-th.jpg"
   },
   {
    "title": "WSR makes expansion for 2027 BTCC season",
