@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:40:02.119Z",
+ "updated": "2026-12-21T00:19:50.429Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -149,21 +149,50 @@
  "bySeries": {
   "F1": 15,
   "WRC": 13,
+  "NASCAR": 15,
   "MotoGP": 15,
-  "Supercars": 4,
-  "NASCAR": 14,
   "WEC": 15,
   "DTM": 9,
   "IndyCar": 15,
-  "Karting": 14,
+  "Karting": 13,
   "IMSA": 12,
   "Super Formula": 7,
+  "Supercars": 3,
   "BTCC": 2,
-  "Motorsport": 2,
   "Formula E": 4,
   "Dakar": 2
  },
  "items": [
+  {
+   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
+   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+   "source": "Formula1.com",
+   "date": "2026-12-21T00:19:50.429Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
+   "image": null
+  },
+  {
+   "title": "Why each F1 driver chose their racing number",
+   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+   "source": "Formula1.com",
+   "date": "2026-12-21T00:19:50.429Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
+   "image": null
+  },
+  {
+   "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+   "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/",
+   "source": "Motorsport.com",
+   "date": "2026-12-20T23:55:12.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly matched in their second…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg"
+  },
   {
    "title": "Which drivers made the most profit for bettors in 2026?",
    "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
@@ -182,16 +211,6 @@
    "series": "F1",
    "result": false,
    "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
-   "image": null
-  },
-  {
-   "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
-   "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
-   "source": "Formula1.com",
-   "date": "2026-12-20T20:40:02.119Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship…",
    "image": null
   },
   {
@@ -295,6 +314,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg"
   },
   {
+   "title": "Jenson Button recalls steep NASCAR learning curve after 13 laps of practice",
+   "url": "https://www.motorsport.com/culture/news/button-on-learning-nascar-the-hard-way/10883856/",
+   "source": "Motorsport.com",
+   "date": "2026-12-20T14:00:03.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Two decades in Formula 1 wired Jenson Button for precision, clear track limits, and stewards handing out penalties for wheel-to-wheel shoves. Crossing over to the NASCAR Cup Series in 2023 shattered those habits in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKQGZj6/s6/jenson-button-a10883856-b708-2.jpg"
+  },
+  {
    "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
    "url": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/",
    "source": "Motorsport.com",
@@ -313,26 +342,6 @@
    "result": false,
    "summary": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started. Sitting beside Max Verstappen one last time on Red Bull Racing’s Talking Bull podcast following their final race together in…",
    "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg"
-  },
-  {
-   "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
-   "url": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/",
-   "source": "Motorsport.com",
-   "date": "2026-12-20T13:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg"
-  },
-  {
-   "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
-   "url": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/",
-   "source": "Motorsport.com",
-   "date": "2026-12-20T12:04:48.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Eddie Irvine has dismissed the long-held view that Michael Schumacher’s work ethic was what set him apart, insisting his former Ferrari team-mate’s success came down to \"talent\". Schumacher’s reputation for relentless…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg"
   },
   {
    "title": "Inside the engineering rooms where Ducati's MotoGP decisions are made",
@@ -363,16 +372,6 @@
    "result": false,
    "summary": "The 2026 MotoGP season was a special one for Ducati. Not only did it mark the centenary of the Borgo Panigale manufacturer, but it also saw the company secure its fifth consecutive MotoGP riders' title, with Marc…",
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw87G2/s6/gigi-dall-igna-2.jpg"
-  },
-  {
-   "title": "HRT and Christopher Mies return to Bathurst one year after kangaroo crash",
-   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/hrt-and-christopher-mies-return-to-bathurst-one-year-after-kangaroo-crash/10883952/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T23:00:02.000Z",
-   "series": "Supercars",
-   "result": false,
-   "summary": "One year after his extremely brief, yet memorable appearance at the Bathurst 12 Hour, Christopher Mies gets a second chance at his favorite track with Ford. Haupt Racing Team will once again enter a factory-supported…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Q2yzlwXY/s6/nach-kaenguru-ekel-2026-hrt-und-mies-kehren-2027-nach-bathurst-zurueck-26121901.jpg"
   },
   {
    "title": "Cleetus McFarland buys an entire fleet of Legends cars",
@@ -545,16 +544,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6O7zvKJ6/s6/bowman2-2.jpg"
   },
   {
-   "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships",
-   "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-   "source": "RaceFans",
-   "date": "2026-12-17T17:11:14.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "Smedley's karting league FAT expands into single-seaters",
-   "image": null
-  },
-  {
    "title": "Project Rally One unveils line-up for Monte Carlo",
    "url": "https://www.autosport.com/wrc/news/project-rally-one-monte-carlo-drivers/10883528/",
    "source": "Autosport",
@@ -725,16 +714,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6grQ4VPY/s6/top-50-2026-dotcom32.jpg"
   },
   {
-   "title": "On This Day: Ben Sulayem wins FIA president election",
-   "url": "https://www.racefans.net/2026/12/17/on-this-day-0/",
-   "source": "RaceFans",
-   "date": "2026-12-17T00:01:00.000Z",
-   "series": "Motorsport",
-   "result": true,
-   "summary": "FIA elects Ben Sulayem - is he now president for life?",
-   "image": null
-  },
-  {
    "title": "This Week In Karting: EP104 – December 14, 2026",
    "url": "https://www.ekartingnews.com/2026/12/16/this-week-in-karting-ep104-december-14-2026/",
    "source": "eKartingNews",
@@ -742,16 +721,6 @@
    "series": "Karting",
    "result": false,
    "summary": "eKartingNews.com is the hub of the karting world, providing you with all the latest news, insider information and race reports from events around the globe. ‘This Week In Karting’ helps to tie everything together in one…",
-   "image": null
-  },
-  {
-   "title": "Spotlight: Formula 2 champion Dunne gets full-time IndyCar drive with Coyne",
-   "url": "https://www.racefans.net/2026/12/16/spotlight-formula-2-champion-dunne-gets-full-time-indycar-drive-with-coyne/",
-   "source": "RaceFans",
-   "date": "2026-12-16T15:22:03.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "Formula 2 champion Dunne moves to IndyCar for 2027",
    "image": null
   },
   {
@@ -863,16 +832,6 @@
    "result": false,
    "summary": "For years, Dan Harper and Max Hesse shared cockpits on the racetrack and apartments away from it. Ahead of the 2027 season, however, their long-standing partnership turned into a direct rivalry for one of the most…",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVP4qP0/s6/24-bmw-m-team-wrt-bmw-m-hybrid.jpg"
-  },
-  {
-   "title": "Spotlight: Lambiase to join McLaren in July, reporting to Stella",
-   "url": "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/",
-   "source": "RaceFans",
-   "date": "2026-12-15T16:21:26.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Hart to be Verstappen's engineer, Lambiase to join McLaren in July",
-   "image": null
   },
   {
    "title": "Roush Fenway Racing name returns with new look",
@@ -1573,6 +1532,16 @@
    "result": false,
    "summary": "The Circuit de Barcelona-Catalunya has officially opened ticket sales for the IndyCar Grand Prix of Barcelona, scheduled to take place from July 16 to 18, 2027. The event will mark the return of the NTT IndyCar Series…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLXeb2/s6/circuit-de-barcelona-catalunya-2.jpg"
+  },
+  {
+   "title": "BorgWarner extends multiyear partnership with IndyCar and Indianapolis Motor Speedway",
+   "url": "https://www.motorsport.com/indycar/news/borgwarner-extends-multiyear-partnership-with-indycar-and-indianapolis-motor-speedway/10879695/",
+   "source": "Motorsport.com",
+   "date": "2026-12-01T15:26:10.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "BorgWarner Inc. has renewed its multiyear partnership with Indianapolis Motor Speedway (IMS) and will continue to serve as the official turbocharger supplier for the NTT IndyCar Series, the organizations announced…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxMA2/s6/alex-palou-110th-running-of-th.jpg"
   },
   {
    "title": "WSR makes expansion for 2027 BTCC season",
