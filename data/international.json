@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:11:15.478Z",
+ "updated": "2026-12-22T23:29:17.720Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,12 +148,12 @@
  ],
  "bySeries": {
   "F1": 15,
+  "Karting": 15,
   "NASCAR": 15,
   "MotoGP": 15,
   "IMSA": 12,
   "Motorsport": 3,
   "IndyCar": 15,
-  "Karting": 15,
   "WEC": 15,
   "Dakar": 3,
   "WRC": 13,
@@ -165,6 +165,86 @@
  },
  "items": [
   {
+   "title": "Cadillac’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+   "source": "Formula1.com",
+   "date": "2026-12-22T23:29:17.720Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
+   "image": null
+  },
+  {
+   "title": "The best special liveries of the 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+   "source": "Formula1.com",
+   "date": "2026-12-22T23:29:17.720Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
+   "image": null
+  },
+  {
+   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
+   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+   "source": "Formula1.com",
+   "date": "2026-12-22T23:29:17.720Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
+   "image": null
+  },
+  {
+   "title": "Why each F1 driver chose their racing number",
+   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+   "source": "Formula1.com",
+   "date": "2026-12-22T23:29:17.720Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
+   "image": null
+  },
+  {
+   "title": "Which drivers made the most profit for bettors in 2026?",
+   "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
+   "source": "Formula1.com",
+   "date": "2026-12-22T23:29:17.720Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
+   "image": null
+  },
+  {
+   "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+   "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/",
+   "source": "Motorsport.com",
+   "date": "2026-12-22T20:00:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg"
+  },
+  {
+   "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+   "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/",
+   "source": "Motorsport.com",
+   "date": "2026-12-22T19:00:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen revealed one Imola…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg"
+  },
+  {
+   "title": "Ignite Classes Return to the Quincy Grand Prix in 2027",
+   "url": "https://www.ekartingnews.com/2026/12/22/ignite-classes-return-to-the-quincy-grand-prix-in-2027/",
+   "source": "eKartingNews",
+   "date": "2026-12-22T18:14:39.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "Margay Racing and the Quincy Grand Prix today announce that the spec Ignite classes will officially return to the historic Quincy Grand Prix on June 26-27, 2027, as part of the Ignite Majors, bringing high-energy spec…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/Ignite-Shootout-Quincy-logo-300x200.jpg"
+  },
+  {
    "title": "Our writers on the best drivers and stories from 2026",
    "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
    "source": "Formula1.com",
@@ -172,16 +252,6 @@
    "series": "F1",
    "result": false,
    "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
-   "image": null
-  },
-  {
-   "title": "Aston Martin’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
-   "source": "Formula1.com",
-   "date": "2026-12-22T18:11:15.478Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
    "image": null
   },
   {
@@ -323,66 +393,6 @@
    "result": false,
    "summary": "1. Pirelli Motorsport - Graduate Trainee Motorsport Trackside Engineer - Didcot Pirelli Motorsport has an opportunity for a Graduate Trainee Motorsport Trackside Engineer. You will get the chance to analyse and…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg"
-  },
-  {
-   "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
-   "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/",
-   "source": "Autosport",
-   "date": "2026-12-22T11:48:45.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg"
-  },
-  {
-   "title": "How the pecking order changed throughout 2026",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-   "source": "Formula1.com",
-   "date": "2026-12-22T11:18:26.219Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
-   "image": null
-  },
-  {
-   "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
-   "url": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
-   "source": "Crash.net",
-   "date": "2026-12-22T11:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Dale Earnhardt Jr. believes Max Verstappen's Daytona 24 Hours entry could be the biggest for the event since his legendary father's appearance in 2001",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200"
-  },
-  {
-   "title": "Which F1 team had the worst reliability in 2026?",
-   "url": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
-   "source": "Crash.net",
-   "date": "2026-12-22T10:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Which F1 team completed the fewest - and most - racing laps in 2026?",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200"
-  },
-  {
-   "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
-   "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
-   "source": "Autosport",
-   "date": "2026-12-22T09:25:53.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg"
-  },
-  {
-   "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
-   "url": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
-   "source": "Crash.net",
-   "date": "2026-12-22T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "New F1 world champion Kimi Antonelli admits he is ready for a break.",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200"
   },
   {
    "title": "NASCAR’s 50 most memorable moments of 2026",
@@ -585,16 +595,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
   },
   {
-   "title": "Every 2026 MotoGP rider ranked from worst to best",
-   "url": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
-   "source": "The Race",
-   "date": "2026-12-19T11:32:33.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Twenty two riders were supposed to contest the 2026 MotoGP season. In the end, 33 ended up racing at least once. Here's our definitive ranking of them all",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Ranked-001.jpg"
-  },
-  {
    "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
    "url": "https://www.motorsport.com/motogp/news/alex-rins-opens-up-on-mental-toll-of-difficult-yamaha-years-in-motogp/10883689/",
    "source": "Motorsport.com",
@@ -763,6 +763,16 @@
    "result": false,
    "summary": "Raul Fernandez will leave the Trackhouse MotoGP team with Ducati expected to imminently name him as Pedro Acosta's team-mate for 2027 and 2028. The 26-year-old is set to replace Marc Marquez at the factory team after…",
    "image": "https://cdn-1.motorsport.com/images/amp/0mXRBOa6/s6/raul-fernandez-trackhouse-raci-2.jpg"
+  },
+  {
+   "title": "Fernandez departs Trackhouse as factory Ducati MotoGP move beckons",
+   "url": "https://www.autosport.com/motogp/news/fernandez-departs-trackhouse-as-factory-ducati-motogp-move-beckons/10883438/",
+   "source": "Autosport",
+   "date": "2026-12-17T15:01:50.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Raul Fernandez will leave the Trackhouse MotoGP team with Ducati expected to imminently name him as Pedro Acosta's team-mate for 2027 and 2028. The 26-year-old is set to replace Marc Marquez at the factory team after…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74Nl42/s6/raul-fernandez-trackhouse-raci-2.jpg"
   },
   {
    "title": "2026 EKN TaG Driver Rankings Presented by Stilo USA Final Standings Updated",
@@ -1213,16 +1223,6 @@
    "result": false,
    "summary": "After Colton Herta signed a deal with Team Penske for the 2027 Indianapolis 500, his father Bryan Herta has announced his exit from the Andretti Global IndyCar team, where he was a strategist for Kyle Kirkwood…",
    "image": "https://cdn-1.motorsport.com/images/amp/0JBNRXA0/s6/bryan-herta-andretti-global-ho.jpg"
-  },
-  {
-   "title": "Face2Face: EP94 – T4 Series USA",
-   "url": "https://www.ekartingnews.com/2026/12/10/face2face-ep94-t4-series-usa/",
-   "source": "eKartingNews",
-   "date": "2026-12-10T20:53:38.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "eKartingNews has launched a new program for social media and the EKN Radio Network – Face2Face. The show is broadcasted live over Facebook and YouTube, with the audio version making its way to the only 24 hour / 7 days…",
-   "image": null
   },
   {
    "title": "FIA locks in 2030 WEC Hypercar framework, but major questions remain",
