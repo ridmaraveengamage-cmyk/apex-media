@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:33:42.396Z",
+ "updated": "2026-12-23T10:46:13.584Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,11 +148,11 @@
  ],
  "bySeries": {
   "F1": 15,
+  "MotoGP": 15,
   "Karting": 15,
   "NASCAR": 15,
-  "MotoGP": 15,
   "IMSA": 12,
-  "Motorsport": 3,
+  "Motorsport": 2,
   "IndyCar": 15,
   "WEC": 15,
   "Dakar": 3,
@@ -165,13 +165,93 @@
  },
  "items": [
   {
-   "title": "Aston Martin’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
+   "title": "Alpine announce 2027 season launch date",
+   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
    "source": "Formula1.com",
-   "date": "2026-12-23T03:33:42.396Z",
+   "date": "2026-12-23T10:46:13.584Z",
    "series": "F1",
    "result": false,
-   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
+   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
+   "image": null
+  },
+  {
+   "title": "Cadillac’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+   "source": "Formula1.com",
+   "date": "2026-12-23T10:46:13.584Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
+   "image": null
+  },
+  {
+   "title": "MotoGP 2027 grid: All confirmed riders for start of 850cc era",
+   "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T10:13:52.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The dawn of a new era in MotoGP next year, with the introduction of the championship's new technical regulations for manufacturers committing to remain in the series through the end of 2031, will trigger the biggest…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8jDVe2/s6/salida-del-gp-de-paises-bajos--3.jpg"
+  },
+  {
+   "title": "Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes",
+   "url": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T10:12:21.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Nearly half a century after delivering Enzo Ferrari’s final drivers’ championship, Jody Scheckter still believes Scuderia harmony requires an iron hand. Asked on the Road To Success podcast how the company’s founder…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmA3v10/s6/lewis-hamilton-ferrari-a10884487-b704-2.jpg"
+  },
+  {
+   "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
+   "url": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
+   "source": "Crash.net",
+   "date": "2026-12-23T10:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Guenther Steiner believes George Russell would be better off leaving Mercedes.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200"
+  },
+  {
+   "title": "What went wrong for Oscar Piastri - and what he's doing about it",
+   "url": "https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it/",
+   "source": "The Race",
+   "date": "2026-12-23T09:52:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-LVGP-20-11-26-5246.jpg"
+  },
+  {
+   "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+   "url": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T09:28:49.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg"
+  },
+  {
+   "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
+   "url": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
+   "source": "Crash.net",
+   "date": "2026-12-23T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Fernando Alonso ranks his top four F1 drivers on the current grid.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200"
+  },
+  {
+   "title": "The Formula 1 cars of 2026 ranked from slowest to fastest",
+   "url": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
+   "source": "RaceFans",
+   "date": "2026-12-23T07:15:27.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Last year the whole field was covered by just 1.36% of lap time: this year only the top four was that close. Here's how all the teams compared.",
    "image": null
   },
   {
@@ -215,16 +295,6 @@
    "image": null
   },
   {
-   "title": "Which drivers made the most profit for bettors in 2026?",
-   "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
-   "source": "Formula1.com",
-   "date": "2026-12-22T23:29:17.720Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
-   "image": null
-  },
-  {
    "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
    "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/",
    "source": "Motorsport.com",
@@ -265,36 +335,6 @@
    "image": null
   },
   {
-   "title": "Andy Cowell departs as Aston Martin confirm new addition",
-   "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
-   "source": "Formula1.com",
-   "date": "2026-12-22T18:11:15.478Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
-   "image": null
-  },
-  {
-   "title": "The story behind 12 striking images from the 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
-   "source": "Formula1.com",
-   "date": "2026-12-22T18:11:15.478Z",
-   "series": "F1",
-   "result": false,
-   "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
-   "image": null
-  },
-  {
-   "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
-   "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T17:37:37.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect of F1's newest team was compromised in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg"
-  },
-  {
    "title": "What Jenson Button recognised about Shane van Gisbergen after his remarkable NASCAR debut",
    "url": "https://www.motorsport.com/culture/news/button-shane-van-gisbergen-is-unbelievably-quick/10883802/",
    "source": "Motorsport.com",
@@ -325,26 +365,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAg9P0/s6/loekhartogannouncement.jpg"
   },
   {
-   "title": "Guenther Steiner reveals how top F1 teams “pull the wool over Pirelli’s eyes”",
-   "url": "https://www.motorsport.com/culture/news/guenther-steiner-reveals-how-top-f1-teams-pull-the-wool-over-pirellis-eyes-with-50-skewed-aero-data/10884317/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T16:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "How did Formula 1 walk into 2026 blindsided by engine and aero flaws that team simulators flagged years earlier? In Guenther Steiner’s telling on The Red Flags Podcast, self-interest froze the paddock in place…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJQp2/s6/lando-norris-mclaren-max-verst-a10884317-b708-2.jpg"
-  },
-  {
-   "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
-   "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
-   "source": "Autosport",
-   "date": "2026-12-22T15:18:48.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg"
-  },
-  {
    "title": "Social Media: Alpine reveals new colours and 2027 launch plans",
    "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
    "source": "RaceFans",
@@ -353,16 +373,6 @@
    "result": false,
    "summary": "Alpine to hold launch event before F1's official season opener",
    "image": null
-  },
-  {
-   "title": "Alex Albon trades his Williams F1 car for a 2,000-hp Komatsu loader in new challenge",
-   "url": "https://www.motorsport.com/culture/news/alex-albon-trades-his-williams-f1-car-for-a-2000-hp-komatsu-loader-and-loses-a-10-minute-dirt-duel-/10884322/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T15:02:55.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Climbing a towering metal staircase in Longview, Texas, Alex Albon made a confession few Formula 1 fans expect from a man who routinely flashes past barriers at 200 mph. \"Hope you're not scared of heights,\" Komatsu…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKeJnY/s6/alex-albon-williams-a10884322-b708-2.jpg"
   },
   {
    "title": "Nolan Siegel joins Hollinger Motorsport for 2027 IndyCar season",
@@ -593,16 +603,6 @@
    "result": false,
    "summary": "Max Verstappen is now, like Fernando Alonso, the owner of a Class 1 car: the Motopark team has acquired a Mercedes C63 DTM from the 2018 DTM season for the Dutchman, prepared it, wrapped it in Verstappen Racing livery -…",
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
-  },
-  {
-   "title": "Every 2026 MotoGP rider ranked from worst to best",
-   "url": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
-   "source": "The Race",
-   "date": "2026-12-19T11:32:33.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Twenty two riders were supposed to contest the 2026 MotoGP season. In the end, 33 ended up racing at least once. Here's our definitive ranking of them all",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Ranked-001.jpg"
   },
   {
    "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
@@ -863,16 +863,6 @@
    "result": false,
    "summary": "The stats are one thing: such was his dominance that Sutton became the first driver since Alain Menu in 1997 to clinch the British Touring Car title before the final weekend. But they only tell part of the story…",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQ4VPY/s6/top-50-2026-dotcom32.jpg"
-  },
-  {
-   "title": "On This Day: Ben Sulayem wins FIA president election",
-   "url": "https://www.racefans.net/2026/12/17/on-this-day-0/",
-   "source": "RaceFans",
-   "date": "2026-12-17T00:01:00.000Z",
-   "series": "Motorsport",
-   "result": true,
-   "summary": "FIA elects Ben Sulayem - is he now president for life?",
-   "image": null
   },
   {
    "title": "This Week In Karting: EP104 – December 14, 2026",
