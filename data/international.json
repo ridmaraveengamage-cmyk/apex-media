@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:46:13.584Z",
+ "updated": "2026-12-23T17:49:29.942Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,8 +22,9 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Formula1.com",
@@ -147,15 +148,15 @@
   }
  ],
  "bySeries": {
-  "F1": 15,
-  "MotoGP": 15,
-  "Karting": 15,
-  "NASCAR": 15,
-  "IMSA": 12,
-  "Motorsport": 2,
-  "IndyCar": 15,
+  "F1": 16,
   "WEC": 15,
-  "Dakar": 3,
+  "MotoGP": 15,
+  "Karting": 16,
+  "IMSA": 11,
+  "Motorsport": 2,
+  "IndyCar": 14,
+  "NASCAR": 14,
+  "Dakar": 2,
   "WRC": 13,
   "DTM": 9,
   "Super Formula": 7,
@@ -164,6 +165,196 @@
   "Formula E": 4
  },
  "items": [
+  {
+   "title": "Williams’ best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "source": "Formula1.com",
+   "date": "2026-12-23T17:49:29.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+   "image": null
+  },
+  {
+   "title": "Did pole position prove profitable for bettors in 2026?",
+   "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
+   "source": "Formula1.com",
+   "date": "2026-12-23T17:49:29.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
+   "image": null
+  },
+  {
+   "title": "5 of the most dramatic intra-team battle moments of 2026",
+   "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+   "source": "Formula1.com",
+   "date": "2026-12-23T17:49:29.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
+   "image": null
+  },
+  {
+   "title": "Andy Cowell departs as Aston Martin confirm new addition",
+   "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+   "source": "Formula1.com",
+   "date": "2026-12-23T17:49:29.942Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
+   "image": null
+  },
+  {
+   "title": "F1 power units 2027: All engine suppliers and contract durations",
+   "url": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T17:10:18.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda returned in an official works capacity, and Red Bull…",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg"
+  },
+  {
+   "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
+   "url": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T17:04:41.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break. The 25-year-old shared a set of photos and a video from a snowy trip on Instagram on Tuesday…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5PDx1Y/s6/oscar-piastri-mclaren-a10884662-b708-2.jpg"
+  },
+  {
+   "title": "Toyota says move to single Hypercar platform won’t solve all WEC’s problems",
+   "url": "https://www.motorsport.com/wec/news/toyota-says-move-to-single-hypercar-platform-wont-solve-all-wecs-problems/10884538/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T16:30:23.000Z",
+   "series": "WEC",
+   "result": true,
+   "summary": "Toyota says the move to a unified Hypercar platform in 2030 will not be a magic bullet for the World Endurance Championship, insisting that there are other issues that the rulemakers should also address. The WEC will…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyK93vY/s6/7-toyota-gazoo-racing-toyota-t.jpg"
+  },
+  {
+   "title": "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase",
+   "url": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T16:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Over a decade and 75 grand prix victories together, Max Verstappen and Gianpiero Lambiase made instant pitwall shorthand look routine. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast -…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YXypxl76/s6/max-verstappen-red-bull-racing-a10883606-b707-2.jpg"
+  },
+  {
+   "title": "Trackhouse signs Moto2 champion Gonzalez to complete 2027 MotoGP grid",
+   "url": "https://www.autosport.com/motogp/news/trackhouse-signs-moto2-champion-manu-gonzalez-to-complete-2027-motogp-grid/10884644/",
+   "source": "Autosport",
+   "date": "2026-12-23T15:30:25.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Trackhouse has signed Manuel Gonzales to replace the Ducati-bound Raul Fernandez in its 2027 MotoGP line-up. Gonzalez had looked set to miss out on a promotion to MotoGP for a second year running, despite beating Pramac…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVP4mP0/s6/86880f90a4772a9754cfc76f93e73f.jpg"
+  },
+  {
+   "title": "Moto2 champion secures long-awaited MotoGP move",
+   "url": "https://www.the-race.com/motogp/moto2-champion-secures-long-awaited-motogp-move/",
+   "source": "The Race",
+   "date": "2026-12-23T15:25:06.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Manu Gonzalez will make a long-awaited graduation to MotoGP after all, taking over the vacated Trackhouse Aprilia ride for 2027",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1368687_HiRes.jpg"
+  },
+  {
+   "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner",
+   "url": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T15:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri. On The Red Flags Podcast, Steiner did not hesitate to endorse the Australian leaving McLaren…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884293-b706-2.jpg"
+  },
+  {
+   "title": "Fast Five: Bret Spaude – Cup Karts North America Winter Nationals",
+   "url": "https://www.ekartingnews.com/2026/12/23/fast-five-bret-spaude-cup-karts-north-america-winter-nationals/",
+   "source": "eKartingNews",
+   "date": "2026-12-23T14:35:57.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "The calendar for 2027 season happens to put January 1 on a Friday, providing the perfect opportunity to for karters to enjoy the New Year at the kart track. Hundreds of Briggs & Stratton racers are trekking down to…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/CKNA-Winter-Nationals-2027-logo-300x200.jpg"
+  },
+  {
+   "title": "The least-understood motorsport? Maths in MotoGP",
+   "url": "https://www.the-race.com/motogp/the-least-understood-motorsport-maths-in-motogp/",
+   "source": "The Race",
+   "date": "2026-12-23T13:54:56.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Don't overlook the importance of maths in MotoGP...",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1360876_HiRes.jpg"
+  },
+  {
+   "title": "What MotoGP riders will miss about the “rocket” 1000cc bikes",
+   "url": "https://www.motorsport.com/motogp/news/what-motogp-riders-will-miss-about-the-rocket-1000cc-bikes/10884531/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T13:12:41.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "MotoGP riders have identified top speed and the thrill of riding on the limit as two of the aspects they will miss most about the outgoing 1000cc bikes. Last month’s Valencia season finale brought the curtain down on…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7walV2/s6/track-action.jpg"
+  },
+  {
+   "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
+   "url": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T13:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Jody Scheckter has zero patience for trackside intimidation. On the Road To Success podcast, the 1979 Formula 1 world champion applauded George Russell and Lewis Hamilton for refusing to fold against Max Verstappen…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VWGZ82/s6/max-verstappen-red-bull-racing-a10884489-b707-2.jpg"
+  },
+  {
+   "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T12:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s switch to Maranello a mistake - even after…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg"
+  },
+  {
+   "title": "Official 2027 F1 entry list: What's new?",
+   "url": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T11:42:12.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season. Although there are no driver changes compared to the 2026 season finale in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg"
+  },
+  {
+   "title": "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title",
+   "url": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T11:00:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his farewell appearance on Red Bull Racing’s Talking Bull…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqA1vb6/s6/max-verstappen-red-bull-racing-a10883596-b707-2.jpg"
+  },
+  {
+   "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
+   "url": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+   "source": "Crash.net",
+   "date": "2026-12-23T11:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Alex Albon has highlighted the need for improvements beyond car performance as Williams look to address shortcomings ahead of the 2027 F1 season",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200"
+  },
   {
    "title": "Alpine announce 2027 season launch date",
    "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
@@ -175,17 +366,7 @@
    "image": null
   },
   {
-   "title": "Cadillac’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
-   "source": "Formula1.com",
-   "date": "2026-12-23T10:46:13.584Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
-   "image": null
-  },
-  {
-   "title": "MotoGP 2027 grid: All confirmed riders for start of 850cc era",
+   "title": "MotoGP 2027 grid: Full entry list for start of 850cc era",
    "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/",
    "source": "Motorsport.com",
    "date": "2026-12-23T10:13:52.000Z",
@@ -205,46 +386,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6lmA3v10/s6/lewis-hamilton-ferrari-a10884487-b704-2.jpg"
   },
   {
-   "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
-   "url": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
-   "source": "Crash.net",
-   "date": "2026-12-23T10:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Guenther Steiner believes George Russell would be better off leaving Mercedes.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200"
-  },
-  {
-   "title": "What went wrong for Oscar Piastri - and what he's doing about it",
-   "url": "https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it/",
-   "source": "The Race",
-   "date": "2026-12-23T09:52:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-LVGP-20-11-26-5246.jpg"
-  },
-  {
-   "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-   "url": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T09:28:49.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg"
-  },
-  {
-   "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
-   "url": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
-   "source": "Crash.net",
-   "date": "2026-12-23T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Fernando Alonso ranks his top four F1 drivers on the current grid.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200"
-  },
-  {
    "title": "The Formula 1 cars of 2026 ranked from slowest to fastest",
    "url": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
    "source": "RaceFans",
@@ -255,66 +396,6 @@
    "image": null
   },
   {
-   "title": "How the pecking order changed throughout 2026",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-   "source": "Formula1.com",
-   "date": "2026-12-23T03:33:42.396Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
-   "image": null
-  },
-  {
-   "title": "The best special liveries of the 2026 F1 season",
-   "url": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
-   "source": "Formula1.com",
-   "date": "2026-12-22T23:29:17.720Z",
-   "series": "F1",
-   "result": false,
-   "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
-   "image": null
-  },
-  {
-   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
-   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
-   "source": "Formula1.com",
-   "date": "2026-12-22T23:29:17.720Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
-   "image": null
-  },
-  {
-   "title": "Why each F1 driver chose their racing number",
-   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
-   "source": "Formula1.com",
-   "date": "2026-12-22T23:29:17.720Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
-   "image": null
-  },
-  {
-   "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
-   "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T20:00:05.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg"
-  },
-  {
-   "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
-   "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T19:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen revealed one Imola…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg"
-  },
-  {
    "title": "Ignite Classes Return to the Quincy Grand Prix in 2027",
    "url": "https://www.ekartingnews.com/2026/12/22/ignite-classes-return-to-the-quincy-grand-prix-in-2027/",
    "source": "eKartingNews",
@@ -323,26 +404,6 @@
    "result": false,
    "summary": "Margay Racing and the Quincy Grand Prix today announce that the spec Ignite classes will officially return to the historic Quincy Grand Prix on June 26-27, 2027, as part of the Ignite Majors, bringing high-energy spec…",
    "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/Ignite-Shootout-Quincy-logo-300x200.jpg"
-  },
-  {
-   "title": "Our writers on the best drivers and stories from 2026",
-   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-   "source": "Formula1.com",
-   "date": "2026-12-22T18:11:15.478Z",
-   "series": "F1",
-   "result": false,
-   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
-   "image": null
-  },
-  {
-   "title": "What Jenson Button recognised about Shane van Gisbergen after his remarkable NASCAR debut",
-   "url": "https://www.motorsport.com/culture/news/button-shane-van-gisbergen-is-unbelievably-quick/10883802/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T17:00:02.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Less than two weeks after watching Shane van Gisbergen turn the NASCAR paddock upside down on the rain-slicked streets of downtown Chicago, Jenson Button did not need much convincing about what the New Zealander could…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QdLNo0/s6/shane-van-gisbergen-no-9-jr-mo-a10883802-b708-2.jpg"
   },
   {
    "title": "Raul Fernandez on MotoGP’s demanding schedule: ‘The season is too long; we have too much stress’",
@@ -695,16 +756,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/b6n4joe2/s6/max-verstappen-im-legendaeren-dtm-mercedes-ex-foerderer-steckt-hinter-test-26121801.jpg"
   },
   {
-   "title": "How erratic Acosta became one of the most reliable riders in MotoGP",
-   "url": "https://www.autosport.com/motogp/news/how-erratic-acosta-became-one-of-the-most-reliable-riders-in-motogp/10883680/",
-   "source": "Autosport",
-   "date": "2026-12-18T11:07:09.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "When Pedro Acosta burst onto the MotoGP scene as a fresh-faced teenager, he was seen as a raw talent with plenty of potential. No one was surprised by how quickly the Spaniard adapted to 1000cc machinery or how he…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNw7Z0/s6/pedro-acosta-red-bull-ktm-fact-2.jpg"
-  },
-  {
    "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
    "url": "https://www.motorsport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883576/",
    "source": "Motorsport.com",
@@ -743,36 +794,6 @@
    "result": false,
    "summary": "New constructor Project Rally One has confirmed that Stephane Lefebvre and Leo Rossel will pilot its two cars for its World Rally Championship debut in Monte Carlo. The Belgian squad is one of two new tuner operations…",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEA8M2/s6/project-rally-one.jpg"
-  },
-  {
-   "title": "Fernandez replaces Marquez in Ducati MotoGP line-up",
-   "url": "https://www.the-race.com/motogp/fernandez-replaces-marquez-in-ducati-motogp-line-up/",
-   "source": "The Race",
-   "date": "2026-12-17T15:24:02.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Ducati has named Raul Fernandez as its replacement for the retiring eight-time MotoGP champion Marc Marquez",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1368367_HiRes.jpg"
-  },
-  {
-   "title": "Fernandez joins Ducati as Marquez's replacement in MotoGP",
-   "url": "https://www.autosport.com/motogp/news/ducati-names-raul-fernandez-as-marc-marquezs-replacement-in-motogp/10883439/",
-   "source": "Autosport",
-   "date": "2026-12-17T15:20:23.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Raul Fernandez has officially been named as a factory Ducati rider to form an all-new line-up alongside Pedro Acosta for the 2027 and 2028 MotoGP seasons. The confirmation of Fernandez's move came shortly after…",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGNQgY/s6/raul-fernandez-trackhouse-raci-2.jpg"
-  },
-  {
-   "title": "Trackhouse confirms Raul Fernandez's exit for MotoGP 2027",
-   "url": "https://www.motorsport.com/motogp/news/trackhouse-releases-raul-fernandez-for-motogp-2027/10883420/",
-   "source": "Motorsport.com",
-   "date": "2026-12-17T15:03:51.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Raul Fernandez will leave the Trackhouse MotoGP team with Ducati expected to imminently name him as Pedro Acosta's team-mate for 2027 and 2028. The 26-year-old is set to replace Marc Marquez at the factory team after…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXRBOa6/s6/raul-fernandez-trackhouse-raci-2.jpg"
   },
   {
    "title": "2026 EKN TaG Driver Rankings Presented by Stilo USA Final Standings Updated",
@@ -1255,16 +1276,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9wadMY/s6/presentazione-genesis-gt3-conc.jpg"
   },
   {
-   "title": "Full 2027 Rolex 24 at Daytona entry list",
-   "url": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/",
-   "source": "Motorsport.com",
-   "date": "2026-12-10T07:53:35.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Car number Team Car Drivers GTP - 9 cars 5 JDC-Miller MotorSports Porsche 963 Sebastien Bourdais Pietro Fittipaldi Enzo Trulli Bryce Aron 6 Porsche Penske Motorsport Porsche 963 Kevin Estre Laurin ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7AP9g6/s6/race-start.jpg"
-  },
-  {
    "title": "65th Rolex 24 At Daytona draws 61 entries across four classes for 2027 IMSA opener",
    "url": "https://www.motorsport.com/imsa/news/65th-rolex-24-at-daytona-draws-61-entries-across-four-classes-for-2027-imsa-opener/10881887/",
    "source": "Motorsport.com",
@@ -1535,16 +1546,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg"
   },
   {
-   "title": "Ferrari reveals name for 2027 WEC Hypercar challenger",
-   "url": "https://www.motorsport.com/wec/news/ferrari-reveals-name-for-2027-wec-hypercar-challenger/10880381/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T12:31:42.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Ferrari has named the hypercar with which it will contest the 2027 World Endurance Championship as the 499 P2. The prototype, successor to the original 499P which debuted in 2023 and won the Le Mans 24 Hours three times…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK15b710/s6/ferrari-499p-evo-test-a-monza-2.jpg"
-  },
-  {
    "title": "Grasser announces Lamborghini split: Why did the partnership end after 13 years?",
    "url": "https://www.motorsport.com/dtm/news/grasser-announces-lamborghini-split-after-13-years-why-did-the-partnership-end/10880165/",
    "source": "Motorsport.com",
@@ -1583,26 +1584,6 @@
    "result": false,
    "summary": "World Rally Championship star Adrien Fourmaux will work alongside a different co-driver in 2027 after confirming plans to end his partnership with Alexandre Coria. In a statement released on social media, Fourmaux…",
    "image": "https://cdn-1.motorsport.com/images/amp/2dEoVRLY/s6/adrien-fourmaux-alexandre-cori.jpg"
-  },
-  {
-   "title": "Würth named title sponsor for 2027 IndyCar race at Phoenix Raceway; February Open Test set",
-   "url": "https://www.motorsport.com/indycar/news/wurth-named-title-sponsor-for-2027-indycar-race-at-phoenix-raceway-february-open-test-set/10879950/",
-   "source": "Motorsport.com",
-   "date": "2026-12-02T17:00:46.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "The Würth Group has signed on as the title sponsor for the 2027 NTT IndyCar Series race at Phoenix Raceway, officials from the company, IndyCar, and the track announced Wednesday. The event, officially named the Würth…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK138Db0/s6/david-malukas-team-penske-jose.jpg"
-  },
-  {
-   "title": "Ford signs Dakar Rally star Nasser Al-Attiyah in expanded 2027 line-up",
-   "url": "https://www.motorsport.com/dakar/news/ford-signs-dakar-rally-star-nasser-al-attiyah-in-expanded-2027-line-up/10879803/",
-   "source": "Motorsport.com",
-   "date": "2026-12-02T12:02:26.000Z",
-   "series": "Dakar",
-   "result": false,
-   "summary": "Reigning Dakar Rally champion Nasser Al-Attiyah has signed a high-profile deal with Ford for 2027 following Dacia’s exit from the World Rally-Raid Championship. Al-Attiyah had been searching for a new seat ever since…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7La1RY/s6/2027-fordracing-nasseralattiya.jpg"
   }
  ]
 }
