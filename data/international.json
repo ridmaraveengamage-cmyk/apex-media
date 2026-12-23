@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:49:29.942Z",
+ "updated": "2026-12-23T22:47:03.326Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,9 +22,8 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,32 +147,102 @@
   }
  ],
  "bySeries": {
-  "F1": 16,
+  "F1": 15,
+  "Motorsport": 3,
+  "Supercars": 4,
   "WEC": 15,
   "MotoGP": 15,
-  "Karting": 16,
+  "Karting": 15,
   "IMSA": 11,
-  "Motorsport": 2,
   "IndyCar": 14,
   "NASCAR": 14,
   "Dakar": 2,
   "WRC": 13,
   "DTM": 9,
   "Super Formula": 7,
-  "Supercars": 3,
   "BTCC": 1,
   "Formula E": 4
  },
  "items": [
   {
-   "title": "Williams’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "title": "Our writers on the best drivers and stories from 2026",
+   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
    "source": "Formula1.com",
-   "date": "2026-12-23T17:49:29.942Z",
+   "date": "2026-12-23T22:47:03.326Z",
    "series": "F1",
    "result": false,
-   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
    "image": null
+  },
+  {
+   "title": "Aston Martin’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
+   "source": "Formula1.com",
+   "date": "2026-12-23T22:47:03.326Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
+   "image": null
+  },
+  {
+   "title": "How the pecking order changed throughout 2026",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "source": "Formula1.com",
+   "date": "2026-12-23T22:47:03.326Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
+   "image": null
+  },
+  {
+   "title": "The best special liveries of the 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+   "source": "Formula1.com",
+   "date": "2026-12-23T22:47:03.326Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
+   "image": null
+  },
+  {
+   "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+   "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T21:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like. In a video posted by McLaren, the pair were asked to build their…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZxdbbY/s6/oscar-piastri-mclaren-lando-no-a10884676-b708-2.jpg"
+  },
+  {
+   "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
+   "url": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T20:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Former Formula 1 driver Eddie Irvine has named Ferrari’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher’s ability to win in it showed just how far ahead of his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbP8WW0/s6/michael-schumacher-ferrari-a10884669-b708-2.jpg"
+  },
+  {
+   "title": "Former NFL star Delanie Walker is looking for funding to pursue racing career",
+   "url": "https://www.motorsport.com/arca/news/former-nfl-star-delanie-walker-is-looking-for-funding-to-pursue-racing-career/10884687/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T19:42:02.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Delanie Walker, a former NFL player and three-time Pro Bowl tight end, wants to go racing. The 42-year-old was a tight end for 14 seasons in the NFL, but recently took part in the Dodge's celebrity exhibition race at…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNDLr0/s6/gettyimages-2308329026.jpg"
+  },
+  {
+   "title": "Arvid Lindblad and family volunteer at London homelessness charity",
+   "url": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T19:00:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Racing Bulls Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen last week, helping out at London homelessness charity The Passage with his mother and brother. The visit was revealed on Monday in a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAQvR6/s6/arvid-lindblad-racing-bulls-a10884666-b708-2.jpg"
   },
   {
    "title": "Did pole position prove profitable for bettors in 2026?",
@@ -204,6 +273,16 @@
    "result": false,
    "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
    "image": null
+  },
+  {
+   "title": "Full 2027 Bathurst 12 Hour entry list",
+   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list/10884546/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T17:48:24.000Z",
+   "series": "Supercars",
+   "result": false,
+   "summary": "The 2027 Bathurst 12 Hour is shaping up to be a record-breaking edition, with 40 GT3 cars set to take the start of the Intercontinental GT Challenge season at Mount Panorama on 12-14 February. As expected, organisers…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O79NEJ6/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
   },
   {
    "title": "F1 power units 2027: All engine suppliers and contract durations",
@@ -314,86 +393,6 @@
    "result": false,
    "summary": "Jody Scheckter has zero patience for trackside intimidation. On the Road To Success podcast, the 1979 Formula 1 world champion applauded George Russell and Lewis Hamilton for refusing to fold against Max Verstappen…",
    "image": "https://cdn-1.motorsport.com/images/amp/68VWGZ82/s6/max-verstappen-red-bull-racing-a10884489-b707-2.jpg"
-  },
-  {
-   "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T12:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s switch to Maranello a mistake - even after…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg"
-  },
-  {
-   "title": "Official 2027 F1 entry list: What's new?",
-   "url": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T11:42:12.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season. Although there are no driver changes compared to the 2026 season finale in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg"
-  },
-  {
-   "title": "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title",
-   "url": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T11:00:05.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his farewell appearance on Red Bull Racing’s Talking Bull…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqA1vb6/s6/max-verstappen-red-bull-racing-a10883596-b707-2.jpg"
-  },
-  {
-   "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
-   "url": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
-   "source": "Crash.net",
-   "date": "2026-12-23T11:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Alex Albon has highlighted the need for improvements beyond car performance as Williams look to address shortcomings ahead of the 2027 F1 season",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200"
-  },
-  {
-   "title": "Alpine announce 2027 season launch date",
-   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
-   "source": "Formula1.com",
-   "date": "2026-12-23T10:46:13.584Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
-   "image": null
-  },
-  {
-   "title": "MotoGP 2027 grid: Full entry list for start of 850cc era",
-   "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T10:13:52.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "The dawn of a new era in MotoGP next year, with the introduction of the championship's new technical regulations for manufacturers committing to remain in the series through the end of 2031, will trigger the biggest…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8jDVe2/s6/salida-del-gp-de-paises-bajos--3.jpg"
-  },
-  {
-   "title": "Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes",
-   "url": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T10:12:21.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Nearly half a century after delivering Enzo Ferrari’s final drivers’ championship, Jody Scheckter still believes Scuderia harmony requires an iron hand. Asked on the Road To Success podcast how the company’s founder…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmA3v10/s6/lewis-hamilton-ferrari-a10884487-b704-2.jpg"
-  },
-  {
-   "title": "The Formula 1 cars of 2026 ranked from slowest to fastest",
-   "url": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
-   "source": "RaceFans",
-   "date": "2026-12-23T07:15:27.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Last year the whole field was covered by just 1.36% of lap time: this year only the top four was that close. Here's how all the teams compared.",
-   "image": null
   },
   {
    "title": "Ignite Classes Return to the Quincy Grand Prix in 2027",
@@ -664,6 +663,16 @@
    "result": false,
    "summary": "Max Verstappen is now, like Fernando Alonso, the owner of a Class 1 car: the Motopark team has acquired a Mercedes C63 DTM from the 2018 DTM season for the Dutchman, prepared it, wrapped it in Verstappen Racing livery -…",
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
+  },
+  {
+   "title": "Every 2026 MotoGP rider ranked from worst to best",
+   "url": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
+   "source": "The Race",
+   "date": "2026-12-19T11:32:33.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Twenty two riders were supposed to contest the 2026 MotoGP season. In the end, 33 ended up racing at least once. Here's our definitive ranking of them all",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Ranked-001.jpg"
   },
   {
    "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
@@ -1114,16 +1123,6 @@
    "result": false,
    "summary": "Two-time Indianapolis 500 winner Takuma Sato will drive the #23 Honda for Dreyer & Reinbold Racing in the 111th running of the race on May 30, 2027, the team announced Monday. The 49-year-old Japanese driver has…",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoJRl70/s6/takuma-sato-rahal-letterman-la.jpg"
-  },
-  {
-   "title": "FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart",
-   "url": "https://www.ekartingnews.com/2026/12/14/fia-to-slash-karting-costs-by-over-50-with-launch-of-new-affordable-kart/",
-   "source": "eKartingNews",
-   "date": "2026-12-14T12:55:12.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, today launches Global Kart, a new racing kart designed to lower the…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/FIA-Global-Kart-2cycle-4cycle-300x200.jpg"
   },
   {
    "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
