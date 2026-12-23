@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:29:17.720Z",
+ "updated": "2026-12-23T03:33:42.396Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -165,13 +165,23 @@
  },
  "items": [
   {
-   "title": "Cadillac’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+   "title": "Aston Martin’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
    "source": "Formula1.com",
-   "date": "2026-12-22T23:29:17.720Z",
+   "date": "2026-12-23T03:33:42.396Z",
    "series": "F1",
    "result": false,
-   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
+   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
+   "image": null
+  },
+  {
+   "title": "How the pecking order changed throughout 2026",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "source": "Formula1.com",
+   "date": "2026-12-23T03:33:42.396Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
    "image": null
   },
   {
@@ -363,16 +373,6 @@
    "result": false,
    "summary": "Hollinger Motorsport has signed American driver Nolan Siegel to join the team for the 2027 IndyCar Series season. Siegel will pair with returning driver Rinus VeeKay to complete the team's two-car lineup. The move marks…",
    "image": "https://cdn-1.motorsport.com/images/amp/68VwXlx2/s6/nolan-siegel-snap-on-makers-an.jpg"
-  },
-  {
-   "title": "Martin Brundle wants to find out which F1 team is fastest on two legs",
-   "url": "https://www.the-race.com/extra/martin-brundle-wants-to-find-out-which-f1-team-is-fastest-on-two-legs/",
-   "source": "The Race",
-   "date": "2026-12-22T14:06:42.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Martin Brundle is bringing all 11 F1 teams together for the 2027 London Marathon, with a little friendly rivalry and two important charities at the heart of the challenge",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447828_HiRes.jpg"
   },
   {
    "title": "MotoGP reports slight decline in trackside attendance in 2026",
@@ -595,6 +595,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
   },
   {
+   "title": "Every 2026 MotoGP rider ranked from worst to best",
+   "url": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
+   "source": "The Race",
+   "date": "2026-12-19T11:32:33.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Twenty two riders were supposed to contest the 2026 MotoGP season. In the end, 33 ended up racing at least once. Here's our definitive ranking of them all",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Ranked-001.jpg"
+  },
+  {
    "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
    "url": "https://www.motorsport.com/motogp/news/alex-rins-opens-up-on-mental-toll-of-difficult-yamaha-years-in-motogp/10883689/",
    "source": "Motorsport.com",
@@ -763,16 +773,6 @@
    "result": false,
    "summary": "Raul Fernandez will leave the Trackhouse MotoGP team with Ducati expected to imminently name him as Pedro Acosta's team-mate for 2027 and 2028. The 26-year-old is set to replace Marc Marquez at the factory team after…",
    "image": "https://cdn-1.motorsport.com/images/amp/0mXRBOa6/s6/raul-fernandez-trackhouse-raci-2.jpg"
-  },
-  {
-   "title": "Fernandez departs Trackhouse as factory Ducati MotoGP move beckons",
-   "url": "https://www.autosport.com/motogp/news/fernandez-departs-trackhouse-as-factory-ducati-motogp-move-beckons/10883438/",
-   "source": "Autosport",
-   "date": "2026-12-17T15:01:50.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Raul Fernandez will leave the Trackhouse MotoGP team with Ducati expected to imminently name him as Pedro Acosta's team-mate for 2027 and 2028. The 26-year-old is set to replace Marc Marquez at the factory team after…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74Nl42/s6/raul-fernandez-trackhouse-raci-2.jpg"
   },
   {
    "title": "2026 EKN TaG Driver Rankings Presented by Stilo USA Final Standings Updated",
