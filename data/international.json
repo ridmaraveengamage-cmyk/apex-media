@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:24:42.016Z",
+ "updated": "2026-12-24T22:09:11.419Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,8 +22,9 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Formula1.com",
@@ -147,12 +148,12 @@
   }
  ],
  "bySeries": {
-  "F1": 15,
+  "F1": 16,
   "MotoGP": 15,
   "WRC": 12,
   "Supercars": 4,
   "WEC": 15,
-  "Karting": 15,
+  "Karting": 16,
   "IMSA": 11,
   "Motorsport": 2,
   "IndyCar": 14,
@@ -165,14 +166,74 @@
  },
  "items": [
   {
-   "title": "Audi’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
+   "title": "Williams’ best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
    "source": "Formula1.com",
-   "date": "2026-12-24T17:24:42.016Z",
+   "date": "2026-12-24T22:09:11.419Z",
    "series": "F1",
    "result": false,
-   "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
+   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
    "image": null
+  },
+  {
+   "title": "Did pole position prove profitable for bettors in 2026?",
+   "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
+   "source": "Formula1.com",
+   "date": "2026-12-24T22:09:11.419Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
+   "image": null
+  },
+  {
+   "title": "5 of the most dramatic intra-team battle moments of 2026",
+   "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+   "source": "Formula1.com",
+   "date": "2026-12-24T22:09:11.419Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
+   "image": null
+  },
+  {
+   "title": "Our writers on the best drivers and stories from 2026",
+   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
+   "source": "Formula1.com",
+   "date": "2026-12-24T22:09:11.419Z",
+   "series": "F1",
+   "result": false,
+   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
+   "image": null
+  },
+  {
+   "title": "How the pecking order changed throughout 2026",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "source": "Formula1.com",
+   "date": "2026-12-24T22:09:11.419Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
+   "image": null
+  },
+  {
+   "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T18:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph. Footage of the moment was posted on Instagram in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg"
+  },
+  {
+   "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
+   "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T17:30:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Some of Red Bull’s rivals “did well politically” to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist Bernie Collins. Red Bull Powertrains, which builds…",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg"
   },
   {
    "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
@@ -245,16 +306,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4NK6/s6/isack-hadjar-red-bull-racing-a10884764-b707-2.jpg"
   },
   {
-   "title": "The $60,000 “F1 car” on Facebook Marketplace looks a lot like a Dutch show car",
-   "url": "https://www.motorsport.com/culture/news/the-60000-f1-car-on-facebook-marketplace-looks-a-lot-like-a-dutch-show-car/10884590/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T13:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Scroll past enough rusted pickup trucks on Facebook Marketplace, and you might stumble onto the bargain of the century - or a textbook automotive mirage. That is the only honest way to read a viral listing shared on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7wVvV6/s6/starting-grid-a10884590-b708-2.jpg"
-  },
-  {
    "title": "Why Haas's seventh place tells only half the story of its 2026 season",
    "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/",
    "source": "Motorsport.com",
@@ -263,6 +314,16 @@
    "result": false,
    "summary": "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end. Oliver Bearman’s 10th-place finish in Abu Dhabi secured seventh in the constructors’ championship for the American team, keeping…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgrlDY/s6/oliver-bearman-haas-f1-team.jpg"
+  },
+  {
+   "title": "The $60,000 “F1 car” on Facebook Marketplace looks a lot like a Dutch show car",
+   "url": "https://www.motorsport.com/culture/news/the-60000-f1-car-on-facebook-marketplace-looks-a-lot-like-a-dutch-show-car/10884590/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T13:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Scroll past enough rusted pickup trucks on Facebook Marketplace, and you might stumble onto the bargain of the century - or a textbook automotive mirage. That is the only honest way to read a viral listing shared on…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7wVvV6/s6/starting-grid-a10884590-b708-2.jpg"
   },
   {
    "title": "What finally ended second Red Bull team's historic underachievement",
@@ -275,16 +336,6 @@
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg"
   },
   {
-   "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
-   "url": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T11:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Setting up camp beside Maranello’s factory gates will not automatically close Ferrari’s gap to the front, according to former Haas Formula 1 team principal Guenther Steiner. On The Red Flags Podcast, Steiner pushed back…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZoLn2/s6/charles-leclerc-ferrari-a10884288-b704-2.jpg"
-  },
-  {
    "title": "Marc Marquez wants to train like a MotoGP rider at start of 2027 despite retirement",
    "url": "https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/",
    "source": "Motorsport.com",
@@ -293,36 +344,6 @@
    "result": false,
    "summary": "Marc Marquez is already entering a completely new and unfamiliar chapter of his life. The 10-time world champion took everyone by surprise, including those closest to him, when he announced his premature retirement from…",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVPaPO0/s6/marc-marquez-ducati-team.jpg"
-  },
-  {
-   "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
-   "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T10:00:01.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi. Speaking alongside Max Verstappen on Red Bull Racing’s farewell Talking Bull…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dE79deY/s6/max-verstappen-red-bull-racing-a10883603-b707-2.jpg"
-  },
-  {
-   "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
-   "url": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
-   "source": "Crash.net",
-   "date": "2026-12-24T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lando Norris sheds light on his plans to build a future outside of F1.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200"
-  },
-  {
-   "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
-   "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T08:39:51.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit manufacturers developing their engines. Over Christmas and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y3eJlo6/s6/racing-bulls-faenza-factory.jpg"
   },
   {
    "title": "Full 2027 Bathurst 12 Hour entry list",
@@ -342,16 +363,6 @@
    "series": "F1",
    "result": true,
    "summary": "Andrea Kimi Antonelli had a record-smashing run to the title. Here are all the most notable statistics from the 2026 Formula 1 season.",
-   "image": null
-  },
-  {
-   "title": "Alpine announce 2027 season launch date",
-   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
-   "source": "Formula1.com",
-   "date": "2026-12-24T03:07:04.629Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
    "image": null
   },
   {
@@ -1123,6 +1134,16 @@
    "result": false,
    "summary": "Two-time Indianapolis 500 winner Takuma Sato will drive the #23 Honda for Dreyer & Reinbold Racing in the 111th running of the race on May 30, 2027, the team announced Monday. The 49-year-old Japanese driver has…",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoJRl70/s6/takuma-sato-rahal-letterman-la.jpg"
+  },
+  {
+   "title": "FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart",
+   "url": "https://www.ekartingnews.com/2026/12/14/fia-to-slash-karting-costs-by-over-50-with-launch-of-new-affordable-kart/",
+   "source": "eKartingNews",
+   "date": "2026-12-14T12:55:12.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, today launches Global Kart, a new racing kart designed to lower the…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/FIA-Global-Kart-2cycle-4cycle-300x200.jpg"
   },
   {
    "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
