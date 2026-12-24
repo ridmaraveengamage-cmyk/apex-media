@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:07:04.629Z",
+ "updated": "2026-12-24T10:08:48.293Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,8 +148,8 @@
  ],
  "bySeries": {
   "F1": 15,
-  "Motorsport": 3,
   "Supercars": 4,
+  "Motorsport": 3,
   "WEC": 15,
   "MotoGP": 15,
   "Karting": 15,
@@ -157,7 +157,7 @@
   "IndyCar": 14,
   "NASCAR": 14,
   "Dakar": 2,
-  "WRC": 13,
+  "WRC": 12,
   "DTM": 9,
   "Super Formula": 7,
   "BTCC": 1,
@@ -165,13 +165,63 @@
  },
  "items": [
   {
-   "title": "Williams’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "title": "Aston Martin’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
    "source": "Formula1.com",
-   "date": "2026-12-24T03:07:04.629Z",
+   "date": "2026-12-24T10:08:48.293Z",
    "series": "F1",
    "result": false,
-   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
+   "image": null
+  },
+  {
+   "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
+   "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T10:00:01.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi. Speaking alongside Max Verstappen on Red Bull Racing’s farewell Talking Bull…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dE79deY/s6/max-verstappen-red-bull-racing-a10883603-b707-2.jpg"
+  },
+  {
+   "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
+   "url": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+   "source": "Crash.net",
+   "date": "2026-12-24T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lando Norris sheds light on his plans to build a future outside of F1.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200"
+  },
+  {
+   "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+   "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T08:39:51.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit manufacturers developing their engines. Over Christmas and…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y3eJlo6/s6/racing-bulls-faenza-factory.jpg"
+  },
+  {
+   "title": "Full 2027 Bathurst 12 Hour entry list",
+   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list-10884708/10884708/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T07:55:25.000Z",
+   "series": "Supercars",
+   "result": false,
+   "summary": "The 2027 Bathurst 12 Hour is shaping up to be a record-breaking edition, with 40 GT3 cars set to take the start of the Intercontinental GT Challenge season at Mount Panorama on 12-14 February. As expected, organisers…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O79NEJ6/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
+  },
+  {
+   "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more",
+   "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
+   "source": "RaceFans",
+   "date": "2026-12-24T07:15:21.000Z",
+   "series": "F1",
+   "result": true,
+   "summary": "Andrea Kimi Antonelli had a record-smashing run to the title. Here are all the most notable statistics from the 2026 Formula 1 season.",
    "image": null
   },
   {
@@ -285,46 +335,6 @@
    "image": null
   },
   {
-   "title": "Andy Cowell departs as Aston Martin confirm new addition",
-   "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
-   "source": "Formula1.com",
-   "date": "2026-12-23T17:49:29.942Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
-   "image": null
-  },
-  {
-   "title": "Full 2027 Bathurst 12 Hour entry list",
-   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list/10884546/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T17:48:24.000Z",
-   "series": "Supercars",
-   "result": false,
-   "summary": "The 2027 Bathurst 12 Hour is shaping up to be a record-breaking edition, with 40 GT3 cars set to take the start of the Intercontinental GT Challenge season at Mount Panorama on 12-14 February. As expected, organisers…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O79NEJ6/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
-  },
-  {
-   "title": "F1 power units 2027: All engine suppliers and contract durations",
-   "url": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T17:10:18.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda returned in an official works capacity, and Red Bull…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg"
-  },
-  {
-   "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
-   "url": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T17:04:41.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break. The 25-year-old shared a set of photos and a video from a snowy trip on Instagram on Tuesday…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5PDx1Y/s6/oscar-piastri-mclaren-a10884662-b708-2.jpg"
-  },
-  {
    "title": "Toyota says move to single Hypercar platform won’t solve all WEC’s problems",
    "url": "https://www.motorsport.com/wec/news/toyota-says-move-to-single-hypercar-platform-wont-solve-all-wecs-problems/10884538/",
    "source": "Motorsport.com",
@@ -333,16 +343,6 @@
    "result": true,
    "summary": "Toyota says the move to a unified Hypercar platform in 2030 will not be a magic bullet for the World Endurance Championship, insisting that there are other issues that the rulemakers should also address. The WEC will…",
    "image": "https://cdn-1.motorsport.com/images/amp/6VyK93vY/s6/7-toyota-gazoo-racing-toyota-t.jpg"
-  },
-  {
-   "title": "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase",
-   "url": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T16:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Over a decade and 75 grand prix victories together, Max Verstappen and Gianpiero Lambiase made instant pitwall shorthand look routine. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast -…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXypxl76/s6/max-verstappen-red-bull-racing-a10883606-b707-2.jpg"
   },
   {
    "title": "Trackhouse signs Moto2 champion Gonzalez to complete 2027 MotoGP grid",
@@ -665,6 +665,16 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
   },
   {
+   "title": "Every 2026 MotoGP rider ranked from worst to best",
+   "url": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
+   "source": "The Race",
+   "date": "2026-12-19T11:32:33.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Twenty two riders were supposed to contest the 2026 MotoGP season. In the end, 33 ended up racing at least once. Here's our definitive ranking of them all",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Ranked-001.jpg"
+  },
+  {
    "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
    "url": "https://www.motorsport.com/motogp/news/alex-rins-opens-up-on-mental-toll-of-difficult-yamaha-years-in-motogp/10883689/",
    "source": "Motorsport.com",
@@ -753,16 +763,6 @@
    "result": false,
    "summary": "Max Verstappen's test in a Mercedes Class 1 car sporting Verstappen Racing colors caused quite a stir. So what is the story behind the legendary DTM prototype's outing on Tuesday and Wednesday in Portimao? According to…",
    "image": "https://cdn-1.motorsport.com/images/amp/b6n4joe2/s6/max-verstappen-im-legendaeren-dtm-mercedes-ex-foerderer-steckt-hinter-test-26121801.jpg"
-  },
-  {
-   "title": "How erratic Acosta became one of the most reliable riders in MotoGP",
-   "url": "https://www.autosport.com/motogp/news/how-erratic-acosta-became-one-of-the-most-reliable-riders-in-motogp/10883680/",
-   "source": "Autosport",
-   "date": "2026-12-18T11:07:09.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "When Pedro Acosta burst onto the MotoGP scene as a fresh-faced teenager, he was seen as a raw talent with plenty of potential. No one was surprised by how quickly the Spaniard adapted to 1000cc machinery or how he…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNw7Z0/s6/pedro-acosta-red-bull-ktm-fact-2.jpg"
   },
   {
    "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
@@ -1573,16 +1573,6 @@
    "result": false,
    "summary": "The decision appears to have been made: According to sister site Motorsport-Total.com's sources, former DTM champion Ayhancan Guven will be allowed to compete in Formula E in the upcoming season, even though he does not…",
    "image": "https://cdn-1.motorsport.com/images/amp/YE9wj91Y/s6/ayhancan-guven-porsche-formula.jpg"
-  },
-  {
-   "title": "Adrien Fourmaux set for WRC co-driver change in 2027",
-   "url": "https://www.motorsport.com/wrc/news/adrien-fourmaux-set-for-wrc-co-driver-change-in-2027/10880000/",
-   "source": "Motorsport.com",
-   "date": "2026-12-03T08:14:21.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "World Rally Championship star Adrien Fourmaux will work alongside a different co-driver in 2027 after confirming plans to end his partnership with Alexandre Coria. In a statement released on social media, Fourmaux…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoVRLY/s6/adrien-fourmaux-alexandre-cori.jpg"
   }
  ]
 }
