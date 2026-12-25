@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:10:39.572Z",
+ "updated": "2026-12-25T17:20:49.601Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,16 +148,16 @@
  ],
  "bySeries": {
   "F1": 15,
+  "IMSA": 12,
   "MotoGP": 15,
-  "WRC": 11,
+  "DTM": 9,
+  "WRC": 10,
   "WEC": 15,
   "Karting": 15,
-  "IMSA": 11,
   "Motorsport": 2,
   "IndyCar": 14,
   "NASCAR": 14,
   "Dakar": 2,
-  "DTM": 8,
   "Super Formula": 7,
   "Supercars": 3,
   "BTCC": 1,
@@ -165,14 +165,94 @@
  },
  "items": [
   {
-   "title": "Haas’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
+   "title": "Audi’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
    "source": "Formula1.com",
-   "date": "2026-12-25T10:10:39.572Z",
+   "date": "2026-12-25T17:20:49.601Z",
    "series": "F1",
    "result": false,
-   "summary": "It was a season of ups and downs for Haas in 2026.",
+   "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
    "image": null
+  },
+  {
+   "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
+   "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T16:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton’s problem at Ferrari is that he arrived without a team of his own. The Briton compared Hamilton's position at the Maranello outfit to…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884780-b704-2.jpg"
+  },
+  {
+   "title": "Oscar Piastri: First time in my career I had to adapt so much",
+   "url": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T15:30:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg"
+  },
+  {
+   "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T14:00:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up. A new Honda partnership and a fresh set of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg"
+  },
+  {
+   "title": "Full 2027 Rolex 24 at Daytona entry list",
+   "url": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T12:46:30.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Car number Team Car Drivers GTP - 9 cars 5 JDC-Miller MotorSports Porsche 963 Sebastien Bourdais Pietro Fittipaldi Enzo Trulli Bryce Aron 6 Porsche Penske Motorsport Porsche 963 Kevin Estre ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7AP9g6/s6/race-start.jpg"
+  },
+  {
+   "title": "The only six riders to have won MotoGP titles with multiple manufacturers",
+   "url": "https://www.motorsport.com/motogp/news/the-only-six-riders-to-have-won-motogp-titles-with-more-than-one-manufacturer/10884782/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T12:30:03.000Z",
+   "series": "MotoGP",
+   "result": true,
+   "summary": "MotoGP's premier class is rich in legends, but only a select group of riders have managed to overcome one of the toughest challenges in motorsport: winning the world championship with more than one manufacturer. With…",
+   "image": "https://cdn-1.motorsport.com/images/amp/24Qeqx5Y/s6/riders-to-have-won-with-more-t.jpg"
+  },
+  {
+   "title": "Verstappen protégé leaves Emil Frey: DTM future with Red Bull partner brand?",
+   "url": "https://www.motorsport.com/dtm/news/verstappen-protege-leaves-emil-frey-dtm-future-with-red-bull-partner-brand/10884921/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T12:29:41.000Z",
+   "series": "DTM",
+   "result": false,
+   "summary": "DTM driver Thierry Vermeulen has officially announced his departure from the Emil Frey Racing team. The 24-year-old son of Max Verstappen's manager, who raced the Ferrari under the Verstappen Racing banner, will leave…",
+   "image": "https://cdn-1.motorsport.com/images/amp/B2GkOll2/s6/verstappen-schuetzling-verlaesst-emil-frey-dtm-zukunft-bei-red-bull-partnermarke-26122101.jpg"
+  },
+  {
+   "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
+   "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T12:00:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027. Asked during The Red Flags Podcast’s year-end wrap which squad carries the sharpest momentum out of Abu Dhabi…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10884295-b707-2.jpg"
+  },
+  {
+   "title": "The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha",
+   "url": "https://www.motorsport.com/motogp/news/the-story-of-fabio-quartararo-rapid-rise-and-eventual-split-with-yamaha/10884579/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T11:00:03.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "As Fabio Quartararo prepares to join Honda at the start of MotoGP’s 850cc era, he is already being touted as a potential championship threat. Years of proving his worth on an uncompetitive Yamaha have only cemented his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP3vb982/s6/fabio-quartararo-yamaha-factor.jpg"
   },
   {
    "title": "10 of the best F1 Secret Santa gifts",
@@ -205,7 +285,7 @@
    "image": null
   },
   {
-   "title": "FIA on F1 2026 rules: \"Far more complex than we would like it to be\"",
+   "title": "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"",
    "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/",
    "source": "Motorsport.com",
    "date": "2026-12-25T09:00:02.000Z",
@@ -273,46 +353,6 @@
    "result": false,
    "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
    "image": null
-  },
-  {
-   "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T18:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph. Footage of the moment was posted on Instagram in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg"
-  },
-  {
-   "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
-   "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T17:30:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Some of Red Bull’s rivals “did well politically” to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist Bernie Collins. Red Bull Powertrains, which builds…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg"
-  },
-  {
-   "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
-   "source": "Formula1.com",
-   "date": "2026-12-24T17:24:42.016Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
-   "image": null
-  },
-  {
-   "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
-   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T17:11:07.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season. First up is last-placed Cadillac, which moved mountains to reach F1 only to find out the real summit is still looming in the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg"
   },
   {
    "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
@@ -403,16 +443,6 @@
    "result": false,
    "summary": "MotoGP riders have identified top speed and the thrill of riding on the limit as two of the aspects they will miss most about the outgoing 1000cc bikes. Last month’s Valencia season finale brought the curtain down on…",
    "image": "https://cdn-1.motorsport.com/images/amp/0R7walV2/s6/track-action.jpg"
-  },
-  {
-   "title": "MotoGP 2027 grid: Full entry list for start of 850cc era",
-   "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/",
-   "source": "Motorsport.com",
-   "date": "2026-12-23T10:13:52.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "The dawn of a new era in MotoGP next year, with the introduction of the championship's new technical regulations for manufacturers committing to remain in the series through the end of 2031, will trigger the biggest…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8jDVe2/s6/salida-del-gp-de-paises-bajos--3.jpg"
   },
   {
    "title": "Ignite Classes Return to the Quincy Grand Prix in 2027",
@@ -653,16 +683,6 @@
    "result": false,
    "summary": "Aston Martin says the World Endurance Championship's Balance of Performance system will remain crucial to prevent costs from spiralling out of control when the next set of Hypercar rules comes into force in 2030. On the…",
    "image": "https://cdn-1.motorsport.com/images/amp/YMXb34l2/s6/007-aston-martin-thor-team-ast.jpg"
-  },
-  {
-   "title": "Rossi names his favourites for the 2027 MotoGP title",
-   "url": "https://www.autosport.com/motogp/news/rossi-names-his-favourites-for-the-2027-motogp-title/10883955/",
-   "source": "Autosport",
-   "date": "2026-12-19T15:26:07.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Valentino Rossi believes Aprilia duo Marco Bezzecchi and Francesco Bagnaia will be among the favourites for the 2027 MotoGP title under the new 850cc regulations, alongside new Ducati signing Pedro Acosta. In recent…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoJGdl0/s6/valentino-rossi-2.jpg"
   },
   {
    "title": "Much older than expected: The story behind Verstappen's DTM Mercedes",
@@ -1513,16 +1533,6 @@
    "result": false,
    "summary": "Brothers Marcus and Hampus Ericsson will share a cockpit for the 65th Rolex 24 At Daytona in January, headline-anchoring TR3 Racing’s return to the IMSA WeatherTech SportsCar Championship. The Swedish siblings will join…",
    "image": "https://cdn-1.motorsport.com/images/amp/YXyK75K6/s6/hampus-and-marcus-ericsson-ind.jpg"
-  },
-  {
-   "title": "Hyundai clarifies i20 N Rally2 kit testing speculation",
-   "url": "https://www.motorsport.com/wrc/news/hyundai-clarifies-i20-n-rally2-kit-testing-speculation/10880490/",
-   "source": "Motorsport.com",
-   "date": "2026-12-04T16:25:13.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "Hyundai Motorsport has clarified that its new i20 N Rally2 Evo testing this week didn’t feature World Rally Championship Rally1 update kit components. The Korean marque officially unveiled a heavily-revised…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg"
   }
  ]
 }
