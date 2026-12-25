@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:44:03.570Z",
+ "updated": "2026-12-25T10:10:39.572Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -149,8 +149,7 @@
  "bySeries": {
   "F1": 15,
   "MotoGP": 15,
-  "WRC": 12,
-  "Supercars": 4,
+  "WRC": 11,
   "WEC": 15,
   "Karting": 15,
   "IMSA": 11,
@@ -160,19 +159,80 @@
   "Dakar": 2,
   "DTM": 8,
   "Super Formula": 7,
+  "Supercars": 3,
   "BTCC": 1,
   "Formula E": 3
  },
  "items": [
   {
-   "title": "Audi’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
+   "title": "Haas’ best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
    "source": "Formula1.com",
-   "date": "2026-12-25T02:44:03.570Z",
+   "date": "2026-12-25T10:10:39.572Z",
    "series": "F1",
    "result": false,
-   "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
+   "summary": "It was a season of ups and downs for Haas in 2026.",
    "image": null
+  },
+  {
+   "title": "10 of the best F1 Secret Santa gifts",
+   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+   "source": "Formula1.com",
+   "date": "2026-12-25T10:10:39.572Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
+   "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T10:05:01.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1’s modern benchmark, Gianpiero Lambiase took one look at his new teenager in Milton Keynes and felt his age. Sitting…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqXrKY/s6/max-verstappen-red-bull-racing-a10883613-b707-2.jpg"
+  },
+  {
+   "title": "Antonelli voted 2026 Formula 1 Driver of the Year by RaceFans readers",
+   "url": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/",
+   "source": "RaceFans",
+   "date": "2026-12-25T09:00:33.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "New world champion Andrea Kimi Antonelli has ended Max Verstappen's five-year run as RaceFans readers' Driver of the Year.",
+   "image": null
+  },
+  {
+   "title": "FIA on F1 2026 rules: \"Far more complex than we would like it to be\"",
+   "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/",
+   "source": "Motorsport.com",
+   "date": "2026-12-25T09:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start of the year, the all-new technical regulations…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg"
+  },
+  {
+   "title": "The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short",
+   "url": "https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short",
+   "source": "Crash.net",
+   "date": "2026-12-25T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Crash.net ranks the top 10 drivers of the 2026 Formula 1 season.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/si202611020017.jpg?width=1200"
+  },
+  {
+   "title": "Our verdict on the best moment of F1 2026",
+   "url": "https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment/",
+   "source": "The Race",
+   "date": "2026-12-25T07:59:26.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg"
   },
   {
    "title": "Alpine announce 2027 season launch date",
@@ -212,16 +272,6 @@
    "series": "F1",
    "result": false,
    "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
-   "image": null
-  },
-  {
-   "title": "How the pecking order changed throughout 2026",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-   "source": "Formula1.com",
-   "date": "2026-12-24T22:09:11.419Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
    "image": null
   },
   {
@@ -265,16 +315,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg"
   },
   {
-   "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
-   "url": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T16:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "It took Karun Chandhok just three days to tear up his own 2026 driver rankings. Opening Sky Sports F1’s Season Review Podcast, the former F1 racer revealed he had flipped his number one pick after letting the season…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10884586-b707-2.jpg"
-  },
-  {
    "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
    "url": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/",
    "source": "Motorsport.com",
@@ -283,16 +323,6 @@
    "result": false,
    "summary": "The rider market for the 2027 MotoGP season was arguably the earliest to get under way and also the latest to close. Fabio Quartararo, Jorge Martin and Pedro Acosta committed to Honda, Yamaha and Ducati respectively…",
    "image": "https://cdn-1.motorsport.com/images/amp/6AlvlZwY/s6/carlos-ezpeleta-ceo-de-dorna-s-2.jpg"
-  },
-  {
-   "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
-   "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T14:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new team principal. The Maranello outfit is searching…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s6/christian-horner-a10884737-b704-2.jpg"
   },
   {
    "title": "How to go from WRC fan to Rally1 driver in five years",
@@ -305,36 +335,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/25d3DpQ0/s6/romet-jurgenson-siim-oja-m-spo.jpg"
   },
   {
-   "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
-   "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T13:30:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Isack Hadjar was “outstanding” in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun Chandhok. The Frenchman stepped up to the Milton…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4NK6/s6/isack-hadjar-red-bull-racing-a10884764-b707-2.jpg"
-  },
-  {
-   "title": "Why Haas's seventh place tells only half the story of its 2026 season",
-   "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T13:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end. Oliver Bearman’s 10th-place finish in Abu Dhabi secured seventh in the constructors’ championship for the American team, keeping…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrlDY/s6/oliver-bearman-haas-f1-team.jpg"
-  },
-  {
-   "title": "The $60,000 “F1 car” on Facebook Marketplace looks a lot like a Dutch show car",
-   "url": "https://www.motorsport.com/culture/news/the-60000-f1-car-on-facebook-marketplace-looks-a-lot-like-a-dutch-show-car/10884590/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T13:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Scroll past enough rusted pickup trucks on Facebook Marketplace, and you might stumble onto the bargain of the century - or a textbook automotive mirage. That is the only honest way to read a viral listing shared on…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7wVvV6/s6/starting-grid-a10884590-b708-2.jpg"
-  },
-  {
    "title": "Marc Marquez wants to train like a MotoGP rider at start of 2027 despite retirement",
    "url": "https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/",
    "source": "Motorsport.com",
@@ -343,16 +343,6 @@
    "result": false,
    "summary": "Marc Marquez is already entering a completely new and unfamiliar chapter of his life. The 10-time world champion took everyone by surprise, including those closest to him, when he announced his premature retirement from…",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVPaPO0/s6/marc-marquez-ducati-team.jpg"
-  },
-  {
-   "title": "Full 2027 Bathurst 12 Hour entry list",
-   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list-10884708/10884708/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T07:55:25.000Z",
-   "series": "Supercars",
-   "result": false,
-   "summary": "The 2027 Bathurst 12 Hour is shaping up to be a record-breaking edition, with 40 GT3 cars set to take the start of the Intercontinental GT Challenge season at Mount Panorama on 12-14 February. As expected, organisers…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O79NEJ6/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
   },
   {
    "title": "Toyota says move to single Hypercar platform won’t solve all WEC’s problems",
@@ -413,6 +403,16 @@
    "result": false,
    "summary": "MotoGP riders have identified top speed and the thrill of riding on the limit as two of the aspects they will miss most about the outgoing 1000cc bikes. Last month’s Valencia season finale brought the curtain down on…",
    "image": "https://cdn-1.motorsport.com/images/amp/0R7walV2/s6/track-action.jpg"
+  },
+  {
+   "title": "MotoGP 2027 grid: Full entry list for start of 850cc era",
+   "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/",
+   "source": "Motorsport.com",
+   "date": "2026-12-23T10:13:52.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The dawn of a new era in MotoGP next year, with the introduction of the championship's new technical regulations for manufacturers committing to remain in the series through the end of 2031, will trigger the biggest…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8jDVe2/s6/salida-del-gp-de-paises-bajos--3.jpg"
   },
   {
    "title": "Ignite Classes Return to the Quincy Grand Prix in 2027",
@@ -595,16 +595,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0JXRxXAY/s6/raul-fernandez-trackhouse-raci.jpg"
   },
   {
-   "title": "New WRC team reveals 2027 challenger",
-   "url": "https://www.autosport.com/wrc/news/new-wrc-team-unveils-2027-car/10884099/",
-   "source": "Autosport",
-   "date": "2026-12-20T18:00:08.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "New World Rally Championship team RMC Motorsport has offered a first look at its challenger that is expected to make its debut during the 2027 season. Earlier this year the experienced Spanish team, working in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7b4nA0/s6/wrt-rally1-spain.jpg"
-  },
-  {
    "title": "RMC Motorsport unveils WRC 2027 car",
    "url": "https://www.motorsport.com/wrc/news/rmc-motorsport-unveils-wrc-2027-car/10884095/",
    "source": "Motorsport.com",
@@ -683,16 +673,6 @@
    "result": false,
    "summary": "Max Verstappen is now, like Fernando Alonso, the owner of a Class 1 car: the Motopark team has acquired a Mercedes C63 DTM from the 2018 DTM season for the Dutchman, prepared it, wrapped it in Verstappen Racing livery -…",
    "image": "https://cdn-1.motorsport.com/images/amp/Q2jgjoPY/s6/viel-aelter-als-gedacht-welche-geschichte-der-dtm-mercedes-von-verstappen-hat-26121901.jpg"
-  },
-  {
-   "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
-   "url": "https://www.motorsport.com/motogp/news/alex-rins-opens-up-on-mental-toll-of-difficult-yamaha-years-in-motogp/10883689/",
-   "source": "Motorsport.com",
-   "date": "2026-12-19T11:08:35.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Alex Rins says his final three seasons in MotoGP took a significant mental toll as he struggled to find performance on an uncompetitive bike. The Spaniard brought the curtain down on his MotoGP career at last month’s…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK15Njz0/s6/alex-rins-yamaha-factory-racin.jpg"
   },
   {
    "title": "Ricardo Juncos exits as JHR rebrands to Hollinger Motorsport under Brad Hollinger",
