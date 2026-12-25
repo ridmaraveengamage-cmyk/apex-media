@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:09:11.419Z",
+ "updated": "2026-12-25T02:44:03.570Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,9 +22,8 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,12 +147,12 @@
   }
  ],
  "bySeries": {
-  "F1": 16,
+  "F1": 15,
   "MotoGP": 15,
   "WRC": 12,
   "Supercars": 4,
   "WEC": 15,
-  "Karting": 16,
+  "Karting": 15,
   "IMSA": 11,
   "Motorsport": 2,
   "IndyCar": 14,
@@ -166,13 +165,23 @@
  },
  "items": [
   {
-   "title": "Williams’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "title": "Audi’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
    "source": "Formula1.com",
-   "date": "2026-12-24T22:09:11.419Z",
+   "date": "2026-12-25T02:44:03.570Z",
    "series": "F1",
    "result": false,
-   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+   "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
+   "image": null
+  },
+  {
+   "title": "Alpine announce 2027 season launch date",
+   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
+   "source": "Formula1.com",
+   "date": "2026-12-25T02:44:03.570Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
    "image": null
   },
   {
@@ -326,16 +335,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YN7wVvV6/s6/starting-grid-a10884590-b708-2.jpg"
   },
   {
-   "title": "What finally ended second Red Bull team's historic underachievement",
-   "url": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement/",
-   "source": "The Race",
-   "date": "2026-12-24T11:03:13.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg"
-  },
-  {
    "title": "Marc Marquez wants to train like a MotoGP rider at start of 2027 despite retirement",
    "url": "https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/",
    "source": "Motorsport.com",
@@ -354,16 +353,6 @@
    "result": false,
    "summary": "The 2027 Bathurst 12 Hour is shaping up to be a record-breaking edition, with 40 GT3 cars set to take the start of the Intercontinental GT Challenge season at Mount Panorama on 12-14 February. As expected, organisers…",
    "image": "https://cdn-1.motorsport.com/images/amp/6O79NEJ6/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
-  },
-  {
-   "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more",
-   "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
-   "source": "RaceFans",
-   "date": "2026-12-24T07:15:21.000Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Andrea Kimi Antonelli had a record-smashing run to the title. Here are all the most notable statistics from the 2026 Formula 1 season.",
-   "image": null
   },
   {
    "title": "Toyota says move to single Hypercar platform won’t solve all WEC’s problems",
@@ -1134,16 +1123,6 @@
    "result": false,
    "summary": "Two-time Indianapolis 500 winner Takuma Sato will drive the #23 Honda for Dreyer & Reinbold Racing in the 111th running of the race on May 30, 2027, the team announced Monday. The 49-year-old Japanese driver has…",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoJRl70/s6/takuma-sato-rahal-letterman-la.jpg"
-  },
-  {
-   "title": "FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart",
-   "url": "https://www.ekartingnews.com/2026/12/14/fia-to-slash-karting-costs-by-over-50-with-launch-of-new-affordable-kart/",
-   "source": "eKartingNews",
-   "date": "2026-12-14T12:55:12.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, today launches Global Kart, a new racing kart designed to lower the…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/FIA-Global-Kart-2cycle-4cycle-300x200.jpg"
   },
   {
    "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
