@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:37:28.516Z",
+ "updated": "2026-12-26T20:01:11.321Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -165,14 +165,44 @@
  },
  "items": [
   {
-   "title": "Alpine’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
+   "title": "Haas’ best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
    "source": "Formula1.com",
-   "date": "2026-12-26T15:37:28.516Z",
+   "date": "2026-12-26T20:01:11.321Z",
    "series": "F1",
    "result": false,
-   "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
+   "summary": "It was a season of ups and downs for Haas in 2026.",
    "image": null
+  },
+  {
+   "title": "10 of the best F1 Secret Santa gifts",
+   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+   "source": "Formula1.com",
+   "date": "2026-12-26T20:01:11.321Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
+   "source": "Formula1.com",
+   "date": "2026-12-26T20:01:11.321Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
+   "image": null
+  },
+  {
+   "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+   "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T17:48:12.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg"
   },
   {
    "title": "The incredible stats behind the 2026 F1 season",
@@ -315,36 +345,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg"
   },
   {
-   "title": "Adrian Newey hailed despite Aston Martin F1 2026 disaster: “He is ahead of time”",
-   "url": "https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time",
-   "source": "Crash.net",
-   "date": "2026-12-26T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Adrian Newey's impact on Aston Martin has been lauded - despite the team's torrid 2026 F1 season.",
-   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1430028_hires.jpg?width=1200"
-  },
-  {
-   "title": "5 of the most dramatic intra-team battle moments of 2026",
-   "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
-   "source": "Formula1.com",
-   "date": "2026-12-26T08:58:23.505Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
-   "image": null
-  },
-  {
-   "title": "Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed",
-   "url": "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/",
-   "source": "RaceFans",
-   "date": "2026-12-26T08:15:20.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Does Christian Horner's autobiography reveal much about what his priorities would be if he took charge at Ferrari?",
-   "image": null
-  },
-  {
    "title": "Full 2027 Rolex 24 at Daytona entry list",
    "url": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/",
    "source": "Motorsport.com",
@@ -376,8 +376,8 @@
   },
   {
    "title": "The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha",
-   "url": "https://www.motorsport.com/motogp/news/the-story-of-fabio-quartararo-rapid-rise-and-eventual-split-with-yamaha/10884579/",
-   "source": "Motorsport.com",
+   "url": "https://www.autosport.com/motogp/news/the-story-of-fabio-quartararos-rapid-rise-and-eventual-split-with-yamaha/10884896/",
+   "source": "Autosport",
    "date": "2026-12-25T11:00:03.000Z",
    "series": "MotoGP",
    "result": false,
