@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:34:06.470Z",
+ "updated": "2026-12-26T08:58:23.505Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -165,13 +165,33 @@
  },
  "items": [
   {
-   "title": "Audi’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
+   "title": "Haas’ best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
    "source": "Formula1.com",
-   "date": "2026-12-26T02:34:06.470Z",
+   "date": "2026-12-26T08:58:23.505Z",
    "series": "F1",
    "result": false,
-   "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
+   "summary": "It was a season of ups and downs for Haas in 2026.",
+   "image": null
+  },
+  {
+   "title": "5 of the most dramatic intra-team battle moments of 2026",
+   "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+   "source": "Formula1.com",
+   "date": "2026-12-26T08:58:23.505Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
+   "image": null
+  },
+  {
+   "title": "Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed",
+   "url": "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/",
+   "source": "RaceFans",
+   "date": "2026-12-26T08:15:20.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Does Christian Horner's autobiography reveal much about what his priorities would be if he took charge at Ferrari?",
    "image": null
   },
   {
@@ -333,26 +353,6 @@
    "result": false,
    "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg"
-  },
-  {
-   "title": "Alpine announce 2027 season launch date",
-   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
-   "source": "Formula1.com",
-   "date": "2026-12-25T02:44:03.570Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
-   "image": null
-  },
-  {
-   "title": "Did pole position prove profitable for bettors in 2026?",
-   "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
-   "source": "Formula1.com",
-   "date": "2026-12-24T22:09:11.419Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
-   "image": null
   },
   {
    "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
@@ -785,16 +785,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6O7zvKJ6/s6/bowman2-2.jpg"
   },
   {
-   "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships",
-   "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-   "source": "RaceFans",
-   "date": "2026-12-17T17:11:14.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "Smedley's karting league FAT expands into single-seaters",
-   "image": null
-  },
-  {
    "title": "New WRC constructor unveils Monte Carlo driver line-up",
    "url": "https://www.motorsport.com/wrc/news/new-wrc-constructor-unveils-monte-carlo-driver-line-up/10883526/",
    "source": "Motorsport.com",
@@ -1123,6 +1113,16 @@
    "result": false,
    "summary": "Two-time Indianapolis 500 winner Takuma Sato will drive the #23 Honda for Dreyer & Reinbold Racing in the 111th running of the race on May 30, 2027, the team announced Monday. The 49-year-old Japanese driver has…",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoJRl70/s6/takuma-sato-rahal-letterman-la.jpg"
+  },
+  {
+   "title": "FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart",
+   "url": "https://www.ekartingnews.com/2026/12/14/fia-to-slash-karting-costs-by-over-50-with-launch-of-new-affordable-kart/",
+   "source": "eKartingNews",
+   "date": "2026-12-14T12:55:12.000Z",
+   "series": "Karting",
+   "result": false,
+   "summary": "The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, today launches Global Kart, a new racing kart designed to lower the…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/FIA-Global-Kart-2cycle-4cycle-300x200.jpg"
   },
   {
    "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
