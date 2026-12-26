@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:58:23.505Z",
+ "updated": "2026-12-26T15:37:28.516Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,13 +148,13 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IMSA": 12,
   "MotoGP": 15,
+  "Motorsport": 3,
+  "IMSA": 12,
   "DTM": 9,
   "WRC": 10,
   "WEC": 14,
   "Karting": 15,
-  "Motorsport": 2,
   "IndyCar": 13,
   "NASCAR": 14,
   "Dakar": 2,
@@ -165,14 +165,164 @@
  },
  "items": [
   {
-   "title": "Haas’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
+   "title": "Alpine’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
    "source": "Formula1.com",
-   "date": "2026-12-26T08:58:23.505Z",
+   "date": "2026-12-26T15:37:28.516Z",
    "series": "F1",
    "result": false,
-   "summary": "It was a season of ups and downs for Haas in 2026.",
+   "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
    "image": null
+  },
+  {
+   "title": "The incredible stats behind the 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+   "source": "Formula1.com",
+   "date": "2026-12-26T15:37:28.516Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
+   "image": null
+  },
+  {
+   "title": "Did pole position prove profitable for bettors in 2026?",
+   "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
+   "source": "Formula1.com",
+   "date": "2026-12-26T15:37:28.516Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
+   "image": null
+  },
+  {
+   "title": "Alpine announce 2027 season launch date",
+   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
+   "source": "Formula1.com",
+   "date": "2026-12-26T15:37:28.516Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
+   "image": null
+  },
+  {
+   "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+   "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T15:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg"
+  },
+  {
+   "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+   "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/",
+   "source": "Autosport",
+   "date": "2026-12-26T15:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg"
+  },
+  {
+   "title": "How much did MotoGP’s 1000cc bikes improve between 2012 and 2026?",
+   "url": "https://www.motorsport.com/motogp/news/how-much-motogps-1000cc-bikes-improved-between-2012-and-2026/10884792/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T14:00:02.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "MotoGP has changed so much over the last 15 years that it’s easy to forget that the core technical regulations governing the championship have remained largely stable. It was in 2012 that MotoGP introduced the 1000cc…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci.jpg"
+  },
+  {
+   "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
+   "url": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T13:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg"
+  },
+  {
+   "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+   "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/",
+   "source": "Autosport",
+   "date": "2026-12-26T13:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg"
+  },
+  {
+   "title": "F1 2026 recap: Williams fails to deliver",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T12:00:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16 points. It was certainly not what team boss James…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg"
+  },
+  {
+   "title": "Guenther Steiner roasts Toto Wolff’s used-piston gift to the FIA President",
+   "url": "https://www.motorsport.com/culture/news/basically-sucking-up-to-him-guenther-steiner-roasts-toto-wolffs-used-piston-gift-to-the-fia-preside/10884313/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T11:00:03.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "At the FIA Prize Giving in Shanghai, Toto Wolff handed Mohammed Ben Sulayem an uncleaned, used piston from George Russell’s 2025 Singapore Grand Prix-winning Mercedes engine. To Guenther Steiner, the stage routine had…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10884313-b708-2.jpg"
+  },
+  {
+   "title": "Why Alonso's actually F1 2026's third-best driver",
+   "url": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/",
+   "source": "The Race",
+   "date": "2026-12-26T10:39:51.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/2301984353.jpg"
+  },
+  {
+   "title": "Raul Fernandez: The long road from Moto2 prodigy to Ducati factory rider",
+   "url": "https://www.motorsport.com/motogp/news/raul-fernandez-the-long-road-from-moto2-prodigy-to-ducati-factory-rider/10884796/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T10:29:51.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Despite spending eight years as a full-time rider in the world championship, including the last five in MotoGP, Raul Fernandez remains a relatively little-known figure among the wider public. Indeed, one of the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74Zvj2/s6/raul-fernandez-trackhouse-raci.jpg"
+  },
+  {
+   "title": "Honda details the reasons behind its struggles in F1 2026",
+   "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/",
+   "source": "Autosport",
+   "date": "2026-12-26T09:35:49.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg"
+  },
+  {
+   "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+   "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/",
+   "source": "Motorsport.com",
+   "date": "2026-12-26T09:30:31.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg"
+  },
+  {
+   "title": "Adrian Newey hailed despite Aston Martin F1 2026 disaster: “He is ahead of time”",
+   "url": "https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time",
+   "source": "Crash.net",
+   "date": "2026-12-26T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Adrian Newey's impact on Aston Martin has been lauded - despite the team's torrid 2026 F1 season.",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1430028_hires.jpg?width=1200"
   },
   {
    "title": "5 of the most dramatic intra-team battle moments of 2026",
@@ -193,56 +343,6 @@
    "result": false,
    "summary": "Does Christian Horner's autobiography reveal much about what his priorities would be if he took charge at Ferrari?",
    "image": null
-  },
-  {
-   "title": "Our writers on the best drivers and stories from 2026",
-   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-   "source": "Formula1.com",
-   "date": "2026-12-26T02:34:06.470Z",
-   "series": "F1",
-   "result": false,
-   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
-   "image": null
-  },
-  {
-   "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
-   "source": "Formula1.com",
-   "date": "2026-12-25T22:07:51.143Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
-   "image": null
-  },
-  {
-   "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
-   "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/",
-   "source": "Motorsport.com",
-   "date": "2026-12-25T16:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton’s problem at Ferrari is that he arrived without a team of his own. The Briton compared Hamilton's position at the Maranello outfit to…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884780-b704-2.jpg"
-  },
-  {
-   "title": "Oscar Piastri: First time in my career I had to adapt so much",
-   "url": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/",
-   "source": "Motorsport.com",
-   "date": "2026-12-25T15:30:05.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg"
-  },
-  {
-   "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
-   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/",
-   "source": "Motorsport.com",
-   "date": "2026-12-25T14:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up. A new Honda partnership and a fresh set of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg"
   },
   {
    "title": "Full 2027 Rolex 24 at Daytona entry list",
@@ -275,16 +375,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/B2GkOll2/s6/verstappen-schuetzling-verlaesst-emil-frey-dtm-zukunft-bei-red-bull-partnermarke-26122101.jpg"
   },
   {
-   "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
-   "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/",
-   "source": "Motorsport.com",
-   "date": "2026-12-25T12:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027. Asked during The Red Flags Podcast’s year-end wrap which squad carries the sharpest momentum out of Abu Dhabi…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10884295-b707-2.jpg"
-  },
-  {
    "title": "The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha",
    "url": "https://www.motorsport.com/motogp/news/the-story-of-fabio-quartararo-rapid-rise-and-eventual-split-with-yamaha/10884579/",
    "source": "Motorsport.com",
@@ -295,69 +385,9 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YP3vb982/s6/fabio-quartararo-yamaha-factor.jpg"
   },
   {
-   "title": "10 of the best F1 Secret Santa gifts",
-   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
-   "source": "Formula1.com",
-   "date": "2026-12-25T10:10:39.572Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
-   "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/",
-   "source": "Motorsport.com",
-   "date": "2026-12-25T10:05:01.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1’s modern benchmark, Gianpiero Lambiase took one look at his new teenager in Milton Keynes and felt his age. Sitting…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGqXrKY/s6/max-verstappen-red-bull-racing-a10883613-b707-2.jpg"
-  },
-  {
-   "title": "Antonelli voted 2026 Formula 1 Driver of the Year by RaceFans readers",
-   "url": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/",
-   "source": "RaceFans",
-   "date": "2026-12-25T09:00:33.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "New world champion Andrea Kimi Antonelli has ended Max Verstappen's five-year run as RaceFans readers' Driver of the Year.",
-   "image": null
-  },
-  {
-   "title": "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"",
-   "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/",
-   "source": "Motorsport.com",
-   "date": "2026-12-25T09:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start of the year, the all-new technical regulations…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg"
-  },
-  {
-   "title": "The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short",
-   "url": "https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short",
-   "source": "Crash.net",
-   "date": "2026-12-25T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Crash.net ranks the top 10 drivers of the 2026 Formula 1 season.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/si202611020017.jpg?width=1200"
-  },
-  {
-   "title": "Our verdict on the best moment of F1 2026",
-   "url": "https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment/",
-   "source": "The Race",
-   "date": "2026-12-25T07:59:26.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg"
-  },
-  {
    "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
-   "url": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/",
-   "source": "Motorsport.com",
+   "url": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/",
+   "source": "Autosport",
    "date": "2026-12-24T15:00:02.000Z",
    "series": "MotoGP",
    "result": false,
@@ -643,26 +673,6 @@
    "result": false,
    "summary": "Motor racing has come a long way since teams relied on stopwatches to measure lap times. MotoGP has become increasingly sophisticated over the years, with advances in technology fundamentally changing how manufacturers…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgwaKY/s6/ducati-lenovo-workshop-2.jpg"
-  },
-  {
-   "title": "Inside the engineering rooms of MotoGP's world champion",
-   "url": "https://www.autosport.com/motogp/news/inside-the-engineering-rooms-of-motogps-world-champion/10884030/",
-   "source": "Autosport",
-   "date": "2026-12-20T12:00:03.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Motor racing has come a long way since teams relied on stopwatches to measure lap times. MotoGP has become increasingly sophisticated over the years, with advances in technology fundamentally changing how manufacturers…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7Qz9n6/s6/ducati-lenovo-workshop-3.jpg"
-  },
-  {
-   "title": "The number that Gigi Dall'Igna will never forget from Ducati's historic 2026 season",
-   "url": "https://www.motorsport.com/motogp/news/the-number-that-gigi-dalligna-will-never-forget-from-ducatis-2026-season/10883722/",
-   "source": "Motorsport.com",
-   "date": "2026-12-20T10:00:03.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "The 2026 MotoGP season was a special one for Ducati. Not only did it mark the centenary of the Borgo Panigale manufacturer, but it also saw the company secure its fifth consecutive MotoGP riders' title, with Marc…",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw87G2/s6/gigi-dall-igna-2.jpg"
   },
   {
    "title": "Cleetus McFarland buys an entire fleet of Legends cars",
