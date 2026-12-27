@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:01:11.829Z",
+ "updated": "2026-12-27T16:52:57.649Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,12 +148,12 @@
  ],
  "bySeries": {
   "F1": 15,
+  "WEC": 15,
   "MotoGP": 15,
-  "Motorsport": 3,
+  "Motorsport": 2,
   "IMSA": 12,
   "DTM": 9,
-  "WRC": 10,
-  "WEC": 14,
+  "WRC": 9,
   "Karting": 15,
   "IndyCar": 13,
   "NASCAR": 14,
@@ -165,6 +165,106 @@
  },
  "items": [
   {
+   "title": "The F1 drivers who outperformed their odds in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+   "source": "Formula1.com",
+   "date": "2026-12-27T16:52:57.649Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+   "image": null
+  },
+  {
+   "title": "Alpine’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
+   "source": "Formula1.com",
+   "date": "2026-12-27T16:52:57.649Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
+   "image": null
+  },
+  {
+   "title": "Why a budget cap can be a \"costly\" endeavour in WEC",
+   "url": "https://www.motorsport.com/wec/news/why-a-budget-cap-can-be-a-costly-endeavour-in-wec/10884825/",
+   "source": "Motorsport.com",
+   "date": "2026-12-27T16:00:03.000Z",
+   "series": "WEC",
+   "result": false,
+   "summary": "Aston Martin is unsure whether it would be practical to implement a budget cap in the World Endurance Championship, as discussions about the 2030 Hypercar regulations continue. Formula 1 set an example for other…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNMGq0/s6/007-aston-martin-thor-team-ast.jpg"
+  },
+  {
+   "title": "Aston Martin warns against a budget cap in WEC",
+   "url": "https://www.autosport.com/wec/news/aston-martin-warns-against-wec-budget-cap/10885140/",
+   "source": "Autosport",
+   "date": "2026-12-27T16:00:03.000Z",
+   "series": "WEC",
+   "result": false,
+   "summary": "Aston Martin is unsure whether it would be practical to implement a budget cap in the World Endurance Championship, as discussions about the 2030 Hypercar regulations continue. Formula 1 set an example for other…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEo7DLY/s6/007-aston-martin-thor-team-ast-2.jpg"
+  },
+  {
+   "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/",
+   "source": "Motorsport.com",
+   "date": "2026-12-27T15:00:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year. The German marque forced itself into making a statement by being the first…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg"
+  },
+  {
+   "title": "What people get wrong about Ai Ogura’s personality",
+   "url": "https://www.motorsport.com/motogp/news/what-people-get-wrong-about-ai-oguras-personality/10884812/",
+   "source": "Motorsport.com",
+   "date": "2026-12-27T14:00:04.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Ai Ogura’s crew chief Giovanni Mattarollo says it is easy to mistake the Japanese rider for being shy, when he just prefers to conserve his energy and communicate in his own way. Ogura has developed a reputation for…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPqPW0/s6/ai-ogura-trackhouse-racing.jpg"
+  },
+  {
+   "title": "Moreira charged over Christmas Eve drink-driving incident",
+   "url": "https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident/",
+   "source": "The Race",
+   "date": "2026-12-27T11:53:20.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Honda MotoGP racer Diogo Moreira has been charged with causing a multi-car crash while under the influence of alcohol",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1369659_HiRes.jpg"
+  },
+  {
+   "title": "Verstappen seriously considered F1 retirement in 2026",
+   "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/",
+   "source": "Autosport",
+   "date": "2026-12-27T11:34:37.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams. The Dutchman had been linked with McLaren –…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg"
+  },
+  {
+   "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+   "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/",
+   "source": "Motorsport.com",
+   "date": "2026-12-27T11:30:14.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams. The Dutchman had been linked with McLaren –…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing.jpg"
+  },
+  {
+   "title": "Diogo Moreira apologises for drink driving incident on Christmas Eve",
+   "url": "https://www.motorsport.com/motogp/news/diogo-moreira-apologises-for-drink-driving-on-christmas-eve/10885124/",
+   "source": "Motorsport.com",
+   "date": "2026-12-27T11:02:53.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "MotoGP rider Diogo Moreira has apologised for being caught driving under the influence of alcohol on Christmas Eve. The 22-year-old was involved in a serious traffic accident in the Catalan city of Lleida, in which he…",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaOpE2/s6/diogo-moreira-team-lcr-honda-2.jpg"
+  },
+  {
    "title": "Funniest moment and more – F1’s 2026 alternative awards",
    "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
    "source": "Formula1.com",
@@ -172,16 +272,6 @@
    "series": "F1",
    "result": false,
    "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
-   "image": null
-  },
-  {
-   "title": "Racing Bulls’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
-   "source": "Formula1.com",
-   "date": "2026-12-27T10:01:11.829Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5.",
    "image": null
   },
   {
@@ -193,6 +283,16 @@
    "result": false,
    "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
    "image": null
+  },
+  {
+   "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
+   "url": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/",
+   "source": "Motorsport.com",
+   "date": "2026-12-27T10:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner. Appearing on The Red Flags Podcast, the former Haas team principal…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXRDxpY/s6/max-verstappen-red-bull-racing-a10884315-b708-2.jpg"
   },
   {
    "title": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
@@ -273,56 +373,6 @@
    "result": false,
    "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
    "image": null
-  },
-  {
-   "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
-   "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/",
-   "source": "Motorsport.com",
-   "date": "2026-12-26T20:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize. Asked on the F1 Show Season Review…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg"
-  },
-  {
-   "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
-   "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/",
-   "source": "Motorsport.com",
-   "date": "2026-12-26T17:48:12.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg"
-  },
-  {
-   "title": "The incredible stats behind the 2026 F1 season",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
-   "source": "Formula1.com",
-   "date": "2026-12-26T15:37:28.516Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
-   "image": null
-  },
-  {
-   "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
-   "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/",
-   "source": "Motorsport.com",
-   "date": "2026-12-26T15:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg"
-  },
-  {
-   "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
-   "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/",
-   "source": "Autosport",
-   "date": "2026-12-26T15:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg"
   },
   {
    "title": "How much did MotoGP’s 1000cc bikes improve between 2012 and 2026?",
@@ -535,26 +585,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/68VwXlx2/s6/nolan-siegel-snap-on-makers-an.jpg"
   },
   {
-   "title": "MotoGP reports slight decline in trackside attendance in 2026",
-   "url": "https://www.motorsport.com/motogp/news/motogp-reports-drop-trackside-attendance-2026/10884324/",
-   "source": "Motorsport.com",
-   "date": "2026-12-22T13:07:18.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "The 2026 MotoGP season attracted a combined attendance of just over 3.6 million spectators at the circuits. This figure does not represent 3.6 million individual people, as attendance figures are reported for each race…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKEAbY/s6/fans.jpg"
-  },
-  {
-   "title": "Top five roles on Motorsport Jobs this week",
-   "url": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10884388/10884388/",
-   "source": "Autosport",
-   "date": "2026-12-22T12:02:31.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "1. Pirelli Motorsport - Graduate Trainee Motorsport Trackside Engineer - Didcot Pirelli Motorsport has an opportunity for a Graduate Trainee Motorsport Trackside Engineer. You will get the chance to analyse and…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg"
-  },
-  {
    "title": "NASCAR’s 50 most memorable moments of 2026",
    "url": "https://www.motorsport.com/nascar-cup/news/nascars-50-most-memorable-moments-of-2026/10884301/",
    "source": "Motorsport.com",
@@ -573,16 +603,6 @@
    "result": false,
    "summary": "Under the lights of T4 KartPlex, the 2026 T4 Night Shootout brought together emerging young talents, established competitors and international drivers for one of the most distinctive events on the American karting…",
    "image": "https://www.ekartingnews.com/wp-content/uploads/2026/08/T4-KartPlex-Night-Shootout-logo-300x200.png"
-  },
-  {
-   "title": "How KTM's new signing is better prepared than ever for his next MotoGP challenge",
-   "url": "https://www.motorsport.com/motogp/news/how-ktm-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884119/",
-   "source": "Motorsport.com",
-   "date": "2026-12-21T16:02:49.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Fabio Di Giannantonio heads to KTM on the back of his strongest season in MotoGP to date. In a season in which Ducati lacked depth in its line-up, with Gresini duo Alex Marquez and Fermin Aldeguer compromised by injury…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQe8mY/s6/fabio-di-giannantonio-red-bull.jpg"
   },
   {
    "title": "Chip Ganassi Racing veteran engineer Julian Robertson to retire at end of year",
@@ -653,16 +673,6 @@
    "result": false,
    "summary": "Skoda appears set to return to the World Rally Championship’s top tier next year after Toksport WRT named two drivers to compete in the WRC1 category. As previously revealed, the Czech manufacturer has been evaluating…",
    "image": "https://cdn-1.motorsport.com/images/amp/0ZqAvVd6/s6/roberto-dapra-luca-guglielmett.jpg"
-  },
-  {
-   "title": "Why Aprilia may live to regret letting Raul Fernandez go",
-   "url": "https://www.motorsport.com/motogp/news/why-aprilia-may-live-to-regret-letting-raul-fernandez-go/10884147/",
-   "source": "Motorsport.com",
-   "date": "2026-12-21T11:00:21.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marc Marquez’s retirement opened a door Raul Fernandez had been waiting years to walk through. Ducati’s decision to sign the Madrid-born rider for its factory team raises a question that goes beyond his ability to take…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXRxXAY/s6/raul-fernandez-trackhouse-raci.jpg"
   },
   {
    "title": "RMC Motorsport unveils WRC 2027 car",
@@ -1495,16 +1505,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/e2d4qmn2/s6/preining-vertrag-verlaengert-porsche-fahrerkader-fuer-2027-laesst-fragen-offen-26120502.jpg"
   },
   {
-   "title": "Victor Martins lands Aston Martin Hypercar seat after Alpine’s WEC exit",
-   "url": "https://www.motorsport.com/wec/news/victor-martins-lands-aston-martin-hypercar-seat-after-alpines-wec-exit/10881202/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T09:41:42.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Williams Formula 1 test driver Victor Martins will remain in the World Endurance Championship in 2027 after Alpine’s withdrawal from Hypercar, having signed with Aston Martin. Single-seater convert Martins was one of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7wPlb6/s6/victor-martins-alpine-enduranc.jpg"
-  },
-  {
    "title": "Ayumu Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
    "url": "https://www.motorsport.com/super-formula/news/ayumu-iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881156/",
    "source": "Motorsport.com",
@@ -1513,16 +1513,6 @@
    "result": false,
    "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…",
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg"
-  },
-  {
-   "title": "Kalle Rovanpera victorious on rallying return, Sami Pajari crashes after 'fans' throw snow on road",
-   "url": "https://www.motorsport.com/wrc/news/kalle-rovanpera-victorious-on-rallying-return-sami-pajari-crashes-after-fans-throw-snow-on-road/10881063/",
-   "source": "Motorsport.com",
-   "date": "2026-12-06T16:18:44.000Z",
-   "series": "WRC",
-   "result": true,
-   "summary": "Kalle Rovanpera claimed victory on his return to rallying by winning Rallye National Hivernal du Devoluy in preparation for a World Rally Championship comeback in 2027. The two-time world champion was among a host of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaRGJ2/s6/kalle-rovnapera.jpg"
   }
  ]
 }
