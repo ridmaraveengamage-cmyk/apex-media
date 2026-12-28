@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:33:46.769Z",
+ "updated": "2026-12-28T08:46:00.183Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -158,30 +158,50 @@
   "Motorsport": 1,
   "IndyCar": 13,
   "Dakar": 2,
-  "Super Formula": 7,
+  "Super Formula": 6,
   "Supercars": 3,
   "BTCC": 1,
   "Formula E": 3
  },
  "items": [
   {
-   "title": "Alpine’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
    "source": "Formula1.com",
-   "date": "2026-12-28T01:33:46.769Z",
+   "date": "2026-12-28T08:46:00.183Z",
    "series": "F1",
    "result": false,
-   "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
    "image": null
   },
   {
-   "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
+   "title": "The key moments from an unforgettable 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
    "source": "Formula1.com",
-   "date": "2026-12-28T01:33:46.769Z",
+   "date": "2026-12-28T08:46:00.183Z",
    "series": "F1",
    "result": false,
-   "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "image": null
+  },
+  {
+   "title": "10 of the best F1 Secret Santa gifts",
+   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+   "source": "Formula1.com",
+   "date": "2026-12-28T08:46:00.183Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26",
+   "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
+   "source": "RaceFans",
+   "date": "2026-12-28T07:15:25.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Esteban Ocon's Formula 1 career appears to be over after almost 200 races. Here's how he stacked up against his six different team mates.",
    "image": null
   },
   {
@@ -353,26 +373,6 @@
    "result": false,
    "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become…",
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw5eX2/s6/lando-norris-mclaren-2.jpg"
-  },
-  {
-   "title": "Jacques Villeneuve pinpoints why F1 rivals should be scared of Max Verstappen",
-   "url": "https://www.crash.net/f1/news/1112419/1/jacques-villeneuve-pinpoints-why-f1-rivals-should-be-scared-max-verstappen",
-   "source": "Crash.net",
-   "date": "2026-12-27T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Jacques Villeneuve thinks Max Verstappen should have his F1 rivals seriously worried.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459685_hires.jpg?width=1200"
-  },
-  {
-   "title": "What's really behind Haas's multi-million dollar F1 problem",
-   "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/",
-   "source": "The Race",
-   "date": "2026-12-27T08:58:23.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg"
   },
   {
    "title": "Farewell 1000cc: How MotoGP's greatest bikes were spoiled",
@@ -1503,16 +1503,6 @@
    "result": false,
    "summary": "Porsche has officially confirmed at its traditional end-of-season celebration, the \"Night of Champions\", that DTM champion Thomas Preining's works contract has been extended. The 28-year-old Austrian, whose two-year…",
    "image": "https://cdn-1.motorsport.com/images/amp/e2d4qmn2/s6/preining-vertrag-verlaengert-porsche-fahrerkader-fuer-2027-laesst-fragen-offen-26120502.jpg"
-  },
-  {
-   "title": "Ayumu Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
-   "url": "https://www.motorsport.com/super-formula/news/ayumu-iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881156/",
-   "source": "Motorsport.com",
-   "date": "2026-12-07T04:14:26.000Z",
-   "series": "Super Formula",
-   "result": false,
-   "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg"
   }
  ]
 }
