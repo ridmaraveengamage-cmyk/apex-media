@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:52:42.246Z",
+ "updated": "2026-12-29T10:43:24.345Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 0
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,31 +148,121 @@
  ],
  "bySeries": {
   "F1": 15,
+  "Motorsport": 3,
+  "MotoGP": 15,
   "NASCAR": 14,
   "IndyCar": 13,
   "IMSA": 12,
-  "MotoGP": 15,
-  "Motorsport": 1,
   "DTM": 9,
-  "WEC": 14,
+  "WEC": 13,
   "WRC": 9,
   "Karting": 15,
   "Dakar": 2,
-  "Super Formula": 6,
+  "Super Formula": 5,
   "Supercars": 3,
   "BTCC": 1,
   "Formula E": 3
  },
  "items": [
   {
-   "title": "McLaren’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "title": "Racing Bulls’ best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
    "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
+   "date": "2026-12-29T10:43:24.345Z",
    "series": "F1",
    "result": false,
-   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5.",
    "image": null
+  },
+  {
+   "title": "Our verdict on the worst moment of F1 2026",
+   "url": "https://www.the-race.com/formula-1/our-verdict-on-the-worst-moment-of-f1-2026/",
+   "source": "The Race",
+   "date": "2026-12-29T10:19:07.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "What's the worst moment of F1 2026? We asked our team, here's what they said",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg"
+  },
+  {
+   "title": "WRT boss: 'Nobody compares to what Valentino Rossi is doing at 47'",
+   "url": "https://www.motorsport.com/gtwce-endurance/news/wrt-boss-nobody-compares-to-what-valentino-rossi-is-doing-at-47/10884800/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T10:10:33.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Simply mentioning the name Valentino Rossi is enough to make Vincent Vosse's eyes light up, with the WRT team principal's words reflecting the passion for motorsport that the Italian continues to embody and inspire…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Yv87dkx0/s6/vincent-vosse-team-princpal-wr-2.jpg"
+  },
+  {
+   "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
+   "url": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
+   "source": "Crash.net",
+   "date": "2026-12-29T10:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "A former F1 driver has reflected on the changing landscape of Formula 1 under Liberty Media whilst delivering a damning verdict on the sport's current engine regulations",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200"
+  },
+  {
+   "title": "Ferrari ‘approached Horner over team principal role’ – report",
+   "url": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
+   "source": "RaceFans",
+   "date": "2026-12-29T09:55:55.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari is reportedly considering former Red Bull team principal Christian Horner as a replacement for Frederic Vasseur.",
+   "image": null
+  },
+  {
+   "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson",
+   "url": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
+   "source": "RaceFans",
+   "date": "2026-12-29T09:31:12.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Wache and Hodgkinson extend Red Bull contracts",
+   "image": null
+  },
+  {
+   "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T09:04:15.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "\"It's 'ni'. That means no, it means yes, means in the middle.\" Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend. The Enstone-based French outfit finished sixth…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg"
+  },
+  {
+   "title": "The Bagnaia Ducati data that should worry Aprilia",
+   "url": "https://www.the-race.com/motogp/the-bagnaia-ducati-data-that-should-worry-aprilia/",
+   "source": "The Race",
+   "date": "2026-12-29T09:01:05.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Aprilia must go into next year super-aware of new signing Pecco Bagnaia's recent form",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1350970_HiRes.jpg"
+  },
+  {
+   "title": "Max Verstappen outlines bullish F1 2027 target after statement win",
+   "url": "https://www.crash.net/f1/news/1112354/1/max-verstappen-outlines-bullish-f1-2027-target-after-statement-win",
+   "source": "Crash.net",
+   "date": "2026-12-29T09:00:00.000Z",
+   "series": "F1",
+   "result": true,
+   "summary": "Max Verstappen sets out his clear objective for F1 2027.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460693_hires.jpg?width=1200"
+  },
+  {
+   "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+   "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/",
+   "source": "Autosport",
+   "date": "2026-12-29T08:56:45.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
   },
   {
    "title": "The key moments from an unforgettable 2026 season",
@@ -245,16 +335,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0kZX4aV6/s6/omnibus.jpg"
   },
   {
-   "title": "Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies",
-   "url": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
-   "source": "Crash.net",
-   "date": "2026-12-28T21:55:11.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull has tied down the futures of two of its key F1 figures.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459300_hires.jpg?width=1200"
-  },
-  {
    "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
    "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/",
    "source": "Motorsport.com",
@@ -275,16 +355,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s6/laurent-mekies-red-bull-racing-a10885334-b707-2.jpg"
   },
   {
-   "title": "F1 2026 recap: Haas making steps forward despite turmoil",
-   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T17:55:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances. On a positive note, the American-owned outfit made…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg"
-  },
-  {
    "title": "Mick Schumacher: IndyCar switch was “the best decision”",
    "url": "https://www.motorsport.com/indycar/news/mick-schumacher-indycar-switch-was-the-best-decision/10885338/",
    "source": "Motorsport.com",
@@ -293,16 +363,6 @@
    "result": false,
    "summary": "One year after his move to the United States, Mick Schumacher is taking an entirely positive view. The German describes the switch to the IndyCar Series after his departure from Formula 1 and his interlude in the World…",
    "image": "https://cdn-1.motorsport.com/images/amp/K6x4Qb56/s6/mick-schumacher-indycar-war-die-beste-entscheidung-26122801.jpg"
-  },
-  {
-   "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
-   "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T17:00:05.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position. In a video posted by Red Bull, the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg"
   },
   {
    "title": "From Daytona to Petit Le Mans: Ranking the five best IMSA races of 2026",
@@ -323,46 +383,6 @@
    "result": false,
    "summary": "Ducati has been forced into an unexpected rider line-up change for the 2027 MotoGP season following Marc Marquez’s surprise retirement announcement, with the Spaniard having previously been confirmed to remain with the…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAgLN0/s6/raul-fernandez-marc-marquez-pe.jpg"
-  },
-  {
-   "title": "Bruno Senna: “No reason” a woman can’t be F1 champion",
-   "url": "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T16:22:06.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion. No woman has started a grand prix since Lella Lombardi in 1976. F1 Academy managing director Susie Wolff was the last…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0k7JKAj0/s6/1-rebellion-racing-rebellion-r-a10885324-b708-2.jpg"
-  },
-  {
-   "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
-   "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T15:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left plenty of fans asking how Maranello let…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmAx440/s6/andrea-kimi-antonelli-mercedes-a10885246-b704-2.jpg"
-  },
-  {
-   "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-   "url": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T15:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg"
-  },
-  {
-   "title": "Lewis Hamilton reaches Christmas Kardashian milestone with festive seal of approval",
-   "url": "https://www.motorsport.com/culture/news/lewis-hamilton-reaches-a-major-kardashian-milestone-on-kris-jenners-2026-gingerbread-house/10885212/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T14:00:03.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Formula 1’s winter break is in full swing, and Lewis Hamilton has cleared an unexpected off-track milestone far from Maranello. The seven-time world champion earned a spot on Kris Jenner’s annual family gingerbread…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgPxJwY/s6/lewis-hamilton-ferrari-a10885212-b708-2.jpg"
   },
   {
    "title": "Road to DTM funding to rise to €1.5 million Euro from 2027",
@@ -575,16 +595,6 @@
    "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/CKNA-Winter-Nationals-2027-logo-300x200.jpg"
   },
   {
-   "title": "The least-understood motorsport? Maths in MotoGP",
-   "url": "https://www.the-race.com/motogp/the-least-understood-motorsport-maths-in-motogp/",
-   "source": "The Race",
-   "date": "2026-12-23T13:54:56.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Don't overlook the importance of maths in MotoGP...",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1360876_HiRes.jpg"
-  },
-  {
    "title": "Ignite Classes Return to the Quincy Grand Prix in 2027",
    "url": "https://www.ekartingnews.com/2026/12/22/ignite-classes-return-to-the-quincy-grand-prix-in-2027/",
    "source": "eKartingNews",
@@ -603,6 +613,16 @@
    "result": false,
    "summary": "Kellymoss has signed Dutch driver Loek Hartog as the fourth and final driver for its #17 Porsche 911 GT3 R (992) in the 2027 Rolex 24 At Daytona. Hartog will share the car with Michael Clark, Colin Braun, and Kyle…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAg9P0/s6/loekhartogannouncement.jpg"
+  },
+  {
+   "title": "Social Media: Alpine reveals new colours and 2027 launch plans",
+   "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
+   "source": "RaceFans",
+   "date": "2026-12-22T15:15:05.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Alpine to hold launch event before F1's official season opener",
+   "image": null
   },
   {
    "title": "Nolan Siegel joins Hollinger Motorsport for 2027 IndyCar season",
@@ -1463,26 +1483,6 @@
    "result": false,
    "summary": "JDC-Miller MotorSports and its partner, Mustang Sampling Racing, have announced their driver lineup for the 2027 IMSA WeatherTech Championship season, which kicks off with the 65th running of the Rolex 24 at Daytona…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjEn8Y/s6/5-jdc-miller-motorsports-porsc.jpg"
-  },
-  {
-   "title": "WEC announces 35-car entry list as Ford and McLaren join Hypercar",
-   "url": "https://www.motorsport.com/wec/news/wec-announces-35-car-entry-list-as-ford-and-mclaren-join-hypercar/10881464/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T10:25:28.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "The World Endurance Championship field will remain stable at 35 cars following the arrival of Ford and McLaren in the Hypercar ranks in 2027. Both manufacturers, already present in the LMGT3 division through customer…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyjaX6/s6/12-cadillac-hertz-team-jota-ca.jpg"
-  },
-  {
-   "title": "Toyota star Sho Tsuboi secures Formula 2 move with Prema",
-   "url": "https://www.motorsport.com/fia-f2/news/toyota-star-sho-tsuboi-secures-formula-2-move-with-prema/10881426/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T09:04:17.000Z",
-   "series": "Super Formula",
-   "result": false,
-   "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Motorsport.com revealed earlier this year that Tsuboi, who won the 2024 Super Formula title…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jXPrJE6/s6/sho-tsuboi-vantelin-team-tom-s.jpg"
   }
  ]
 }
