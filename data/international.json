@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:43:24.345Z",
+ "updated": "2026-12-29T18:41:36.479Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,13 +148,13 @@
  ],
  "bySeries": {
   "F1": 15,
-  "Motorsport": 3,
+  "IndyCar": 14,
+  "Motorsport": 5,
   "MotoGP": 15,
-  "NASCAR": 14,
-  "IndyCar": 13,
   "IMSA": 12,
+  "NASCAR": 14,
   "DTM": 9,
-  "WEC": 13,
+  "WEC": 12,
   "WRC": 9,
   "Karting": 15,
   "Dakar": 2,
@@ -165,14 +165,194 @@
  },
  "items": [
   {
-   "title": "Racing Bulls’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
+   "title": "The F1 team bosses choose their top 10 drivers of 2026",
+   "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
    "source": "Formula1.com",
-   "date": "2026-12-29T10:43:24.345Z",
+   "date": "2026-12-29T18:41:36.479Z",
    "series": "F1",
    "result": false,
-   "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5.",
+   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
    "image": null
+  },
+  {
+   "title": "Red Bull’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "source": "Formula1.com",
+   "date": "2026-12-29T18:41:36.479Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+   "image": null
+  },
+  {
+   "title": "From St. Petersburg to Laguna Seca: Ranking the five best IndyCar races of 2026",
+   "url": "https://www.motorsport.com/indycar/news/from-st-petersburg-to-laguna-seca-ranking-the-five-best-indycar-races-of-2026/10885505/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T17:53:44.000Z",
+   "series": "IndyCar",
+   "result": false,
+   "summary": "While the overarching arc didn't rewrite the season's hierarchy overnight, the 2026 NTT IndyCar Series season was plenty noteworthy—marked by venue shake-ups and five standout races that delivered the year's biggest…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZgQyPY/s6/felix-rosenqvist-meyer-shank-r.jpg"
+  },
+  {
+   "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+   "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T17:31:43.000Z",
+   "series": "F1",
+   "result": true,
+   "summary": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive. With a regulatory change of such magnitude…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg"
+  },
+  {
+   "title": "Charles Leclerc reveals how he landed a $40 million Ferrari 250 Testa Rossa for his Monaco wedding",
+   "url": "https://www.motorsport.com/culture/news/charles-leclerc-reveals-how-he-landed-a-40-million-ferrari-250-testa-rossa-for-his-monaco-wedding/10885466/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T17:30:02.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "When Charles Leclerc and Alexandra Saint Mleux pulled away from their 28 February 2026 civil wedding in Monaco inside a scarlet 1957 Ferrari 250 Testa Rossa, fans wondered how the Scuderia driver secured one of the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7BRXv2/s6/charles-leclerc-ferrari-a10885466-b708-2.jpg"
+  },
+  {
+   "title": "Fans finally repaid from $3million pool over F1's 2023 Las Vegas practice debacle",
+   "url": "https://www.the-race.com/business/fans-finally-repaid-from-3million-pool-over-f1s-2023-las-vegas-practice-debacle/",
+   "source": "The Race",
+   "date": "2026-12-29T17:21:13.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1253483_HiRes.jpg"
+  },
+  {
+   "title": "How Max Verstappen’s Instagram DM - almost mistaken for spam - sparked his sim racing wheel deal",
+   "url": "https://www.motorsport.com/culture/news/how-max-verstappens-cold-instagram-dm-almost-mistaken-for-spam-sparked-his-sim-racing-wheel-deal/10885439/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T17:00:03.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Four-time Formula 1 world champion Max Verstappen does not wait for launch day when he spots sim-racing gear he wants. In an interview on Kireth’s YouTube channel topping 113,000 views, Ascher Racing founder Martin…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP748pB2/s6/max-verstappen-red-bull-racing-a10885439-b708-2.jpg"
+  },
+  {
+   "title": "A sobering blow for Diogo Moreira, a headache for Honda",
+   "url": "https://www.motorsport.com/motogp/news/a-blow-for-moreira-a-headache-for-honda/10885481/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T16:30:05.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Diogo Moreira was reported by local police in Lleida on Christmas Eve after failing a breathalyser test following an accident shortly before 9pm. The Brazilian hit several vehicles with the car he was driving, according…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grBlzmY/s6/diogo-moreira-team-lcr-honda.jpg"
+  },
+  {
+   "title": "Jenson Button to lead California canyon drive and open up his personal car collection",
+   "url": "https://www.motorsport.com/culture/news/jenson-button-is-leading-a-malibu-to-calabasas-canyon-drive-and-opening-up-his-personal-car-collect/10885432/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T16:00:02.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Jenson Button has traded full-time racing grids for California canyon roads - and he is inviting Goodwood Road Racing Club of America members to tag along. In an Instagram post shared jointly with Goodwood Road Racing…",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y99DZNqY/s6/world-champion-jenson-button-a10885432-b708-2.jpg"
+  },
+  {
+   "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+   "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/",
+   "source": "Autosport",
+   "date": "2026-12-29T15:34:20.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
+  },
+  {
+   "title": "Indie studio recreates APXGP’s Silverstone lap just days before F1 targeted a 2029 movie sequel",
+   "url": "https://www.motorsport.com/culture/news/indie-studio-recreates-apxgps-silverstone-lap-in-unreal-engine-58-just-days-before-f1-targeted-a-20/10885429/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T15:30:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Hollywood needed a $200million to $300million budget, custom Sony cameras, and Mercedes-modified Formula 2 cars on live grand prix weekends to bring APXGP to screen in 2025’s F1: The Movie. 18 months later, an…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0L1NKeW2/s6/f1-movie-scene-a10885429-b708-2.jpg"
+  },
+  {
+   "title": "Liam Lawson trades F1 for dirt bikes with “Mad Mike” Whiddett ahead of their New Zealand showdown",
+   "url": "https://www.motorsport.com/culture/news/liam-lawson-trades-f1-for-dirt-bikes-with-mad-mike-whiddett-ahead-of-their-new-zealand-showdown/10885421/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T14:48:16.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "While most of the Formula 1 grid is bundled up for the European winter or escaping to resorts, Liam Lawson is spending his off-season back home on two wheels. In an Instagram post, New Zealand drift icon Mike “Mad Mike”…",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dL3zn0/s6/liam-lawson-racing-bulls-a10885421-b708-2.jpg"
+  },
+  {
+   "title": "Will Power replaces Mathieu Jaminet at 13 Autosport for 2027 Rolex 24 At Daytona",
+   "url": "https://www.motorsport.com/imsa/news/will-power-replaces-mathieu-jaminet-at-13-autosport-for-2027-rolex-24-at-daytona/10885463/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T14:27:52.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Two-time NTT IndyCar Series champion and Indianapolis 500 winner Will Power will make his second consecutive Rolex 24 at Daytona start in 2027, joining 13 Autosport’s #13 Corvette Z06 GT3.R in Grand Touring Daytona…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQbBmY/s6/will-power-chevrolet-detroit-g.jpg"
+  },
+  {
+   "title": "Jaminet makes surprise return to Porsche Penske for 2027 IMSA endurance rounds",
+   "url": "https://www.motorsport.com/imsa/news/jaminet-makes-surprise-return-to-porsche-penske-for-2027-imsa-endurance-rounds/10885460/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T14:15:16.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Mathieu Jaminet will make a surprise return to Porsche Penske Motorsport for the three long-distance rounds of the 2027 IMSA WeatherTech SportsCar Championship, joining Felipe Nasr and Julien Andlauer in the #7 Porsche…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlK4vqY/s6/7-porsche-penske-motorsport-po.jpg"
+  },
+  {
+   "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+   "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T14:11:46.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again. Speaking at the World Sports Summit in…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg"
+  },
+  {
+   "title": "Marquez ready to help MotoGP take better care of riders: \"If they need my advice, I will try to help\"",
+   "url": "https://www.autosport.com/motogp/news/marc-marquez-ready-to-help-motogp-take-better-care-of-riders-if-they-need-my-advice-i-will-try-to-h/10885445/",
+   "source": "Autosport",
+   "date": "2026-12-29T13:45:22.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Marc Marquez says the increasingly intense schedule was not a major factor in his decision to retire from the sport - but repeated his warning that it would shorten careers for others. A growing injury toll and cases of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZxe1lY/s6/carmelo-ezpeleta-the-ceo-of-mo.jpg"
+  },
+  {
+   "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T13:35:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque. The photos, taken by Ferrari USA and shared by…",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg"
+  },
+  {
+   "title": "Sepang denies talks over hosting F1’s 2027 season opener",
+   "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T12:39:40.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from a number of European recently had…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg"
+  },
+  {
+   "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+   "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/",
+   "source": "Autosport",
+   "date": "2026-12-29T11:55:55.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg"
   },
   {
    "title": "Our verdict on the worst moment of F1 2026",
@@ -183,16 +363,6 @@
    "result": false,
    "summary": "What's the worst moment of F1 2026? We asked our team, here's what they said",
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg"
-  },
-  {
-   "title": "WRT boss: 'Nobody compares to what Valentino Rossi is doing at 47'",
-   "url": "https://www.motorsport.com/gtwce-endurance/news/wrt-boss-nobody-compares-to-what-valentino-rossi-is-doing-at-47/10884800/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T10:10:33.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Simply mentioning the name Valentino Rossi is enough to make Vincent Vosse's eyes light up, with the WRT team principal's words reflecting the passion for motorsport that the Italian continues to embody and inspire…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Yv87dkx0/s6/vincent-vosse-team-princpal-wr-2.jpg"
   },
   {
    "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
@@ -225,16 +395,6 @@
    "image": null
   },
   {
-   "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
-   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T09:04:15.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "\"It's 'ni'. That means no, it means yes, means in the middle.\" Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend. The Enstone-based French outfit finished sixth…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg"
-  },
-  {
    "title": "The Bagnaia Ducati data that should worry Aprilia",
    "url": "https://www.the-race.com/motogp/the-bagnaia-ducati-data-that-should-worry-aprilia/",
    "source": "The Race",
@@ -255,76 +415,6 @@
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460693_hires.jpg?width=1200"
   },
   {
-   "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
-   "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/",
-   "source": "Autosport",
-   "date": "2026-12-29T08:56:45.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
-  },
-  {
-   "title": "The key moments from an unforgettable 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
-   "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
-   "series": "F1",
-   "result": false,
-   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
-   "image": null
-  },
-  {
-   "title": "The F1 drivers who outperformed their odds in 2026",
-   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
-   "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
-   "image": null
-  },
-  {
-   "title": "Funniest moment and more – F1’s 2026 alternative awards",
-   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
-   "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
-   "image": null
-  },
-  {
-   "title": "The F1 drivers' best side quests of 2026",
-   "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
-   "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "The incredible stats behind the 2026 F1 season",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
-   "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
-   "image": null
-  },
-  {
-   "title": "10 of the best F1 Secret Santa gifts",
-   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
-   "source": "Formula1.com",
-   "date": "2026-12-29T02:52:42.246Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
-   "image": null
-  },
-  {
    "title": "Everything you need to know about the JGR v. Spire, Gabehart lawsuit",
    "url": "https://www.motorsport.com/nascar-cup/news/everything-you-need-to-know-about-the-jgr-v-spire-chris-gabehart-lawsuit/10885358/",
    "source": "Motorsport.com",
@@ -335,26 +425,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0kZX4aV6/s6/omnibus.jpg"
   },
   {
-   "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T19:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVx9rJ0/s6/lewis-hamilton-ferrari-a10885343-b708-2.jpg"
-  },
-  {
-   "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-   "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T18:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft. Mekies…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s6/laurent-mekies-red-bull-racing-a10885334-b707-2.jpg"
-  },
-  {
    "title": "Mick Schumacher: IndyCar switch was “the best decision”",
    "url": "https://www.motorsport.com/indycar/news/mick-schumacher-indycar-switch-was-the-best-decision/10885338/",
    "source": "Motorsport.com",
@@ -363,16 +433,6 @@
    "result": false,
    "summary": "One year after his move to the United States, Mick Schumacher is taking an entirely positive view. The German describes the switch to the IndyCar Series after his departure from Formula 1 and his interlude in the World…",
    "image": "https://cdn-1.motorsport.com/images/amp/K6x4Qb56/s6/mick-schumacher-indycar-war-die-beste-entscheidung-26122801.jpg"
-  },
-  {
-   "title": "From Daytona to Petit Le Mans: Ranking the five best IMSA races of 2026",
-   "url": "https://www.motorsport.com/imsa/news/from-daytona-to-petit-le-mans-ranking-the-five-best-imsa-races-of-2026/10885328/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T16:40:52.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "The 2026 IMSA WeatherTech SportsCar Championship delivered one of the most compelling and unpredictable campaigns of the modern sports car era. From razor-thin endurance finishes that defied the traditional attrition…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZA9ay6/s6/6-porsche-penske-motorsport-po.jpg"
   },
   {
    "title": "Pedro Acosta and Raul Fernandez: Ducati’s 16th different MotoGP rider pairing",
@@ -526,8 +586,8 @@
   },
   {
    "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
-   "url": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/",
-   "source": "Autosport",
+   "url": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/",
+   "source": "Motorsport.com",
    "date": "2026-12-24T15:00:02.000Z",
    "series": "MotoGP",
    "result": false,
@@ -536,9 +596,9 @@
   },
   {
    "title": "How to go from WRC fan to Rally1 driver in five years",
-   "url": "https://www.autosport.com/wrc/news/how-to-go-from-wrc-fan-to-rally1-driver-in-five-years/10884811/",
-   "source": "Autosport",
-   "date": "2026-12-24T13:59:39.000Z",
+   "url": "https://www.motorsport.com/wrc/news/how-to-go-from-wrc-fan-to-rally1-driver-in-five-years/10884803/",
+   "source": "Motorsport.com",
+   "date": "2026-12-24T13:59:30.000Z",
    "series": "WRC",
    "result": false,
    "summary": "If you told avid World Rally Championship fan Romet Jurgenson five years ago that he would swap watching on the sidelines and directly compete against his compatriot and rallying hero Ott Tanak, he simply wouldn’t have…",
@@ -563,26 +623,6 @@
    "result": true,
    "summary": "Toyota says the move to a unified Hypercar platform in 2030 will not be a magic bullet for the World Endurance Championship, insisting that there are other issues that the rulemakers should also address. The WEC will…",
    "image": "https://cdn-1.motorsport.com/images/amp/6VyK93vY/s6/7-toyota-gazoo-racing-toyota-t.jpg"
-  },
-  {
-   "title": "Trackhouse signs Moto2 champion Gonzalez to complete 2027 MotoGP grid",
-   "url": "https://www.autosport.com/motogp/news/trackhouse-signs-moto2-champion-manu-gonzalez-to-complete-2027-motogp-grid/10884644/",
-   "source": "Autosport",
-   "date": "2026-12-23T15:30:25.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Trackhouse has signed Manuel Gonzales to replace the Ducati-bound Raul Fernandez in its 2027 MotoGP line-up. Gonzalez had looked set to miss out on a promotion to MotoGP for a second year running, despite beating Pramac…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVP4mP0/s6/86880f90a4772a9754cfc76f93e73f.jpg"
-  },
-  {
-   "title": "Moto2 champion secures long-awaited MotoGP move",
-   "url": "https://www.the-race.com/motogp/moto2-champion-secures-long-awaited-motogp-move/",
-   "source": "The Race",
-   "date": "2026-12-23T15:25:06.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Manu Gonzalez will make a long-awaited graduation to MotoGP after all, taking over the vacated Trackhouse Aprilia ride for 2027",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1368687_HiRes.jpg"
   },
   {
    "title": "Fast Five: Bret Spaude – Cup Karts North America Winter Nationals",
@@ -1463,26 +1503,6 @@
    "result": false,
    "summary": "Colton Herta will drive a fourth Chevrolet-powered Team Penske #22 Menards entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organizations. The move…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgrpJY/s6/screenshot-2026-12-08-at-2-40--2.jpg"
-  },
-  {
-   "title": "Chevrolet reveals Corvette Z06 GT3.R EVO with targeted updates for 2027",
-   "url": "https://www.motorsport.com/imsa/news/chevrolet-reveals-corvette-z06-gt3r-evo-with-targeted-updates-for-2027/10881611/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T16:49:55.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Chevrolet and Corvette Racing have revealed the Corvette Z06 GT3.R EVO, an updated version of the program’s GT3 racecar set to debut at the 2027 Rolex 24 At Daytona. Built on lessons from the car’s first three seasons…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAJ1z0/s6/corvette-z06-gt3r-evo-2.jpg"
-  },
-  {
-   "title": "JDC-Miller MotorSports confirms Sebastien Bourdais, Pietro Fittipaldi for 2027 IMSA GTP campaign",
-   "url": "https://www.motorsport.com/imsa/news/jdc-miller-motorsports-confirms-sebastien-bourdais-pietro-fittipaldi-for-2027-imsa-gtp-campaign/10881602/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T16:30:06.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "JDC-Miller MotorSports and its partner, Mustang Sampling Racing, have announced their driver lineup for the 2027 IMSA WeatherTech Championship season, which kicks off with the 65th running of the Rolex 24 at Daytona…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjEn8Y/s6/5-jdc-miller-motorsports-porsc.jpg"
   }
  ]
 }
