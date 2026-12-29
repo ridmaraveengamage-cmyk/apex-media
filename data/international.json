@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:56:27.367Z",
+ "updated": "2026-12-29T02:52:42.246Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -148,15 +148,15 @@
  ],
  "bySeries": {
   "F1": 15,
+  "NASCAR": 14,
   "IndyCar": 13,
   "IMSA": 12,
   "MotoGP": 15,
-  "Motorsport": 2,
+  "Motorsport": 1,
   "DTM": 9,
   "WEC": 14,
   "WRC": 9,
   "Karting": 15,
-  "NASCAR": 14,
   "Dakar": 2,
   "Super Formula": 6,
   "Supercars": 3,
@@ -165,14 +165,94 @@
  },
  "items": [
   {
-   "title": "Racing Bulls’ best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
    "source": "Formula1.com",
-   "date": "2026-12-28T19:56:27.367Z",
+   "date": "2026-12-29T02:52:42.246Z",
    "series": "F1",
    "result": false,
-   "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5.",
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
    "image": null
+  },
+  {
+   "title": "The key moments from an unforgettable 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "source": "Formula1.com",
+   "date": "2026-12-29T02:52:42.246Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "image": null
+  },
+  {
+   "title": "The F1 drivers who outperformed their odds in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+   "source": "Formula1.com",
+   "date": "2026-12-29T02:52:42.246Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+   "image": null
+  },
+  {
+   "title": "Funniest moment and more – F1’s 2026 alternative awards",
+   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
+   "source": "Formula1.com",
+   "date": "2026-12-29T02:52:42.246Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
+   "image": null
+  },
+  {
+   "title": "The F1 drivers' best side quests of 2026",
+   "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
+   "source": "Formula1.com",
+   "date": "2026-12-29T02:52:42.246Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "The incredible stats behind the 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+   "source": "Formula1.com",
+   "date": "2026-12-29T02:52:42.246Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
+   "image": null
+  },
+  {
+   "title": "10 of the best F1 Secret Santa gifts",
+   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+   "source": "Formula1.com",
+   "date": "2026-12-29T02:52:42.246Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "Everything you need to know about the JGR v. Spire, Gabehart lawsuit",
+   "url": "https://www.motorsport.com/nascar-cup/news/everything-you-need-to-know-about-the-jgr-v-spire-chris-gabehart-lawsuit/10885358/",
+   "source": "Motorsport.com",
+   "date": "2026-12-28T22:36:25.000Z",
+   "series": "NASCAR",
+   "result": false,
+   "summary": "Joe Gibbs Racing is seeking nearly $150 million from former competition director Chris Gabehart and Spire Motorsports, accusing Gabehart of taking trade secrets to Spire when he left to become its chief motorsports…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZX4aV6/s6/omnibus.jpg"
+  },
+  {
+   "title": "Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies",
+   "url": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+   "source": "Crash.net",
+   "date": "2026-12-28T21:55:11.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull has tied down the futures of two of its key F1 figures.",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459300_hires.jpg?width=1200"
   },
   {
    "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
@@ -275,16 +355,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg"
   },
   {
-   "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
-   "url": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T14:05:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie. The Italian has confirmed that a sequel to the Hollywood hit starring Brad Pitt and Damson Idris is…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg"
-  },
-  {
    "title": "Lewis Hamilton reaches Christmas Kardashian milestone with festive seal of approval",
    "url": "https://www.motorsport.com/culture/news/lewis-hamilton-reaches-a-major-kardashian-milestone-on-kris-jenners-2026-gingerbread-house/10885212/",
    "source": "Motorsport.com",
@@ -305,26 +375,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/901Dk8r6/s6/15-millionen-euro-foerderung-fuer-road-to-dtm-ab-2027-wie-gelang-dieser-schritt-26122801.jpg"
   },
   {
-   "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
-   "url": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T13:30:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "In the first part of our exclusive interview with Haas technical director Andrea De Zordo, we looked back on the American team's 2026 season and discussed why seventh place in the constructors' championship meant far…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7wWvB2/s6/oliver-bearman-haas-f1-team-2.jpg"
-  },
-  {
-   "title": "Ferrari Sporting Director: Felipe Massa could have won Kimi Räikkönen’s 2007 title",
-   "url": "https://www.motorsport.com/f1/news/either-one-could-have-won-former-ferrari-sporting-director-says-felipe-massa-had-kimi-raikkonens-sp/10885223/",
-   "source": "Motorsport.com",
-   "date": "2026-12-28T13:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari’s 2007 Formula 1 crown belongs to Kimi Räikkönen, the Scuderia’s most recent drivers’ champion. Yet one former Maranello insider argues the trophy could just as easily have landed on the other side of the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKvaOY/s6/felipe-massa-michael-schumache-a10885223-b704-2.jpg"
-  },
-  {
    "title": "The Aprilia lessons Jorge Martin learned that he can apply at Yamaha",
    "url": "https://www.motorsport.com/motogp/news/the-aprilia-lessons-jorge-martin-learned-that-he-can-apply-at-yamaha/10884831/",
    "source": "Motorsport.com",
@@ -333,46 +383,6 @@
    "result": false,
    "summary": "One of the biggest surprises of the MotoGP rider market ahead of the 2027 season was Jorge Martin's decision to join Yamaha. Admittedly, the agreement was reached very early, at a time when it was difficult to imagine…",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjgGKY/s6/jorge-martin-yamaha-factory-ra-2.jpg"
-  },
-  {
-   "title": "Lewis Hamilton compares Ferrari and Mercedes experiences after two years at Maranello",
-   "url": "https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years",
-   "source": "Crash.net",
-   "date": "2026-12-28T10:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton believes his connection with Ferrari has reached a similar level to the one he enjoyed after two seasons with Mercedes, despite contrasting results on the track",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1435159_hires.jpg?width=1200"
-  },
-  {
-   "title": "Bidding wars and mid-season exits: The true cost of an F2 seat",
-   "url": "https://www.the-race.com/business/bidding-wars-mid-season-exits-true-cost-f2-seat/",
-   "source": "The Race",
-   "date": "2026-12-28T09:55:31.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460288_HiRes-1.jpg"
-  },
-  {
-   "title": "Untangling a bizarre first Red Bull season",
-   "url": "https://www.the-race.com/formula-1/the-hadjar-effect-untangling-a-bizarre-first-red-bull-season/",
-   "source": "The Race",
-   "date": "2026-12-28T09:18:15.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460498_HiRes.jpg"
-  },
-  {
-   "title": "The factors behind Red Bull's slow start to F1 2026",
-   "url": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/",
-   "source": "Autosport",
-   "date": "2026-12-28T09:14:06.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this year. It’s because Red Bull suffered a…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg"
   },
   {
    "title": "Aston Martin warns against a budget cap in WEC",
@@ -593,16 +603,6 @@
    "result": false,
    "summary": "Kellymoss has signed Dutch driver Loek Hartog as the fourth and final driver for its #17 Porsche 911 GT3 R (992) in the 2027 Rolex 24 At Daytona. Hartog will share the car with Michael Clark, Colin Braun, and Kyle…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAg9P0/s6/loekhartogannouncement.jpg"
-  },
-  {
-   "title": "Social Media: Alpine reveals new colours and 2027 launch plans",
-   "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
-   "source": "RaceFans",
-   "date": "2026-12-22T15:15:05.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Alpine to hold launch event before F1's official season opener",
-   "image": null
   },
   {
    "title": "Nolan Siegel joins Hollinger Motorsport for 2027 IndyCar season",
@@ -1433,16 +1433,6 @@
    "result": false,
    "summary": "Eight-time World Rallycross champion Johan Kristoffersson will fight for outright honours in the Dakar Rally for the first time in 2027, driving a Toyota Hilux for SVR on a customer basis. Having made his Dakar debut…",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQJ5VY/s6/johan-kristoffersson-and-denni.jpg"
-  },
-  {
-   "title": "Supercar champ Broc Feeney coming to NASCAR with humility and confidence",
-   "url": "https://www.motorsport.com/nascar-cup/news/supercar-champ-broc-feeney-coming-to-nascar-with-humility-and-confidence/10881661/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T21:18:52.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Broc Feeney is set to become the latest Australian export to make his way over to NASCAR but at 24-years-old, it is his every intention to make this the story and not a merely a chapter. That isn’t a shot at Shane Van…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZAJzK6/s6/broc-feeney-triple-eight-race--2.jpg"
   },
   {
    "title": "Colton Herta to drive fourth Team Penske entry in Indianapolis 500",
