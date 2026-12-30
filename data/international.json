@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:04:47.331Z",
+ "updated": "2026-12-30T14:59:11.194Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,30 +148,180 @@
  ],
  "bySeries": {
   "F1": 15,
-  "Karting": 15,
-  "IndyCar": 13,
-  "Motorsport": 5,
+  "Motorsport": 6,
   "MotoGP": 15,
-  "IMSA": 12,
+  "Karting": 15,
+  "IndyCar": 14,
+  "IMSA": 11,
   "NASCAR": 14,
-  "DTM": 9,
-  "WEC": 12,
+  "DTM": 8,
+  "WEC": 11,
   "WRC": 9,
-  "Dakar": 2,
+  "Dakar": 1,
   "Super Formula": 5,
   "Supercars": 3,
   "BTCC": 1,
-  "Formula E": 3
+  "Formula E": 1
  },
  "items": [
   {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
    "source": "Formula1.com",
-   "date": "2026-12-30T07:04:47.331Z",
+   "date": "2026-12-30T14:59:11.194Z",
    "series": "F1",
    "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
+   "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers",
+   "url": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+   "source": "RaceFans",
+   "date": "2026-12-30T14:31:42.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Alpine's new title sponsor calls customers 'cows' it 'milks'",
+   "image": null
+  },
+  {
+   "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+   "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T14:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In Formula 1’s annual anonymous team bosses’…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKRzEY/s6/max-verstappen-red-bull-racing-a10885565-b707-2.jpg"
+  },
+  {
+   "title": "Ken Miles’s one-off ‘Flip-Top’ Cobra heads to auction",
+   "url": "https://www.motorsport.com/culture/news/ken-miless-one-off-flip-top-cobra-heads-to-auction/10885593/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T13:30:04.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "The Shelby Cobra that British driver Ken Miles turned into his own racing prototype in 1964 is heading to auction in January. The 1964 Shelby 427 Prototype Factory Team Cobra, known as the \"Flip-Top\", will be part of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Z5jr2/s6/3ab71c7f-ee39-4fa5-a841-ed62c4-a10885593-b708-2.jpg"
+  },
+  {
+   "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
+   "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T13:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto. The Argentine ultimately…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg"
+  },
+  {
+   "title": "FIA president revealed he used superlicence threat to deter drivers from skipping finales",
+   "url": "https://www.motorsport.com/culture/news/fia-president-claimed-hed-hand-f1-drivers-super-licences-to-reserves-but-his-own-rulebook-says-othe/10885561/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T12:41:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "FIA President Mohammed Ben Sulayem sparked fresh governance scrutiny after revealing how he leaned on Formula 1’s Superlicence system to deter drivers from skipping the 2026 Qatar and Abu Dhabi Grands Prix. Speaking…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10885561-b708-2.jpg"
+  },
+  {
+   "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T12:24:08.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team. The gift was confirmed on 27 December when Ferrari F1 team…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L438Y/s6/lewis-hamilton-ferrari-a10885591-b708-2.jpg"
+  },
+  {
+   "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+   "url": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T11:47:50.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million. The 1994 car, which is in Giallo Bugatti yellow with a dark blue…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg"
+  },
+  {
+   "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
+   "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T11:18:08.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father. Photos posted on Instagram show the Monegasque with a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s6/charles-leclerc-ferrari-a10885568-b708-2.jpg"
+  },
+  {
+   "title": "Francesco Bagnaia picks Marc Marquez rivalry as his favourite in MotoGP",
+   "url": "https://www.motorsport.com/motogp/news/francesco-bagnaia-picks-marc-marquez-rivalry-as-his-favourite-in-motogp/10884817/",
+   "source": "Motorsport.com",
+   "date": "2026-12-30T11:00:02.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Francesco Bagnaia says his rivalry with Ducati team-mate Marc Marquez was his “best one” in MotoGP, paradoxically because he was the one who came off second best. Bagnaia had to face some tough battles during his…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqWK4Y/s6/francesco-bagnaia-ducati-team.jpg"
+  },
+  {
+   "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
+   "url": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
+   "source": "Crash.net",
+   "date": "2026-12-30T10:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Arvid Lindblad has reflected on the challenges of his maiden F1 season and identified the areas he needs to improve heading into his second year",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460075_hires.jpg?width=1200"
+  },
+  {
+   "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+   "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/",
+   "source": "Autosport",
+   "date": "2026-12-30T09:13:33.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg"
+  },
+  {
+   "title": "Ben Sulayem warned drivers they could “lose their position” if they missed Middle East races",
+   "url": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
+   "source": "RaceFans",
+   "date": "2026-12-30T09:08:35.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "FIA president Mohammed Ben Sulayem told F1 drivers they would be risking their seats if they refused to race in the Middle East.",
+   "image": null
+  },
+  {
+   "title": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
+   "url": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/",
+   "source": "The Race",
+   "date": "2026-12-30T09:02:53.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447916_HiRes.jpg"
+  },
+  {
+   "title": "Kimi Antonelli hopes for “super cool” multi-driver F1 2027 title fight",
+   "url": "https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight",
+   "source": "Crash.net",
+   "date": "2026-12-30T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Kimi Antonelli would welcome a multi-driver F1 title fight in 2027.",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1447915_hires.jpg?width=1200"
+  },
+  {
+   "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions",
+   "url": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
+   "source": "RaceFans",
+   "date": "2026-12-30T07:15:07.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "How accurately did our readers predict the 2026 season before it started? Here's what you got right and wrong about this year.",
    "image": null
   },
   {
@@ -195,56 +345,6 @@
    "image": null
   },
   {
-   "title": "Funniest moment and more – F1’s 2026 alternative awards",
-   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
-   "source": "Formula1.com",
-   "date": "2026-12-30T00:20:57.666Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
-   "image": null
-  },
-  {
-   "title": "The F1 drivers' best side quests of 2026",
-   "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
-   "source": "Formula1.com",
-   "date": "2026-12-30T00:20:57.666Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "The incredible stats behind the 2026 F1 season",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
-   "source": "Formula1.com",
-   "date": "2026-12-30T00:20:57.666Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
-   "image": null
-  },
-  {
-   "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
-   "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T23:18:22.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg"
-  },
-  {
-   "title": "The F1 team bosses choose their top 10 drivers of 2026",
-   "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
-   "source": "Formula1.com",
-   "date": "2026-12-29T18:41:36.479Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
-   "image": null
-  },
-  {
    "title": "Costa Rica Continues as a ROK Superfinal Qualification Pathway for 2027",
    "url": "https://www.ekartingnews.com/2026/12/29/costa-rica-continues-as-a-rok-superfinal-qualification-pathway-for-2027/",
    "source": "eKartingNews",
@@ -265,16 +365,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2eZgQyPY/s6/felix-rosenqvist-meyer-shank-r.jpg"
   },
   {
-   "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
-   "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T17:31:43.000Z",
-   "series": "F1",
-   "result": true,
-   "summary": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive. With a regulatory change of such magnitude…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg"
-  },
-  {
    "title": "Charles Leclerc reveals how he landed a $40 million Ferrari 250 Testa Rossa for his Monaco wedding",
    "url": "https://www.motorsport.com/culture/news/charles-leclerc-reveals-how-he-landed-a-40-million-ferrari-250-testa-rossa-for-his-monaco-wedding/10885466/",
    "source": "Motorsport.com",
@@ -283,16 +373,6 @@
    "result": false,
    "summary": "When Charles Leclerc and Alexandra Saint Mleux pulled away from their 28 February 2026 civil wedding in Monaco inside a scarlet 1957 Ferrari 250 Testa Rossa, fans wondered how the Scuderia driver secured one of the…",
    "image": "https://cdn-1.motorsport.com/images/amp/0R7BRXv2/s6/charles-leclerc-ferrari-a10885466-b708-2.jpg"
-  },
-  {
-   "title": "Fans finally repaid from $3million pool over F1's 2023 Las Vegas practice debacle",
-   "url": "https://www.the-race.com/business/fans-finally-repaid-from-3million-pool-over-f1s-2023-las-vegas-practice-debacle/",
-   "source": "The Race",
-   "date": "2026-12-29T17:21:13.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1253483_HiRes.jpg"
   },
   {
    "title": "How Max Verstappen’s Instagram DM - almost mistaken for spam - sparked his sim racing wheel deal",
@@ -315,51 +395,11 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6grBlzmY/s6/diogo-moreira-team-lcr-honda.jpg"
   },
   {
-   "title": "Jenson Button to lead California canyon drive and open up his personal car collection",
-   "url": "https://www.motorsport.com/culture/news/jenson-button-is-leading-a-malibu-to-calabasas-canyon-drive-and-opening-up-his-personal-car-collect/10885432/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T16:00:02.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Jenson Button has traded full-time racing grids for California canyon roads - and he is inviting Goodwood Road Racing Club of America members to tag along. In an Instagram post shared jointly with Goodwood Road Racing…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y99DZNqY/s6/world-champion-jenson-button-a10885432-b708-2.jpg"
-  },
-  {
-   "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
-   "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/",
-   "source": "Autosport",
-   "date": "2026-12-29T15:34:20.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
-  },
-  {
-   "title": "Indie studio recreates APXGP’s Silverstone lap just days before F1 targeted a 2029 movie sequel",
-   "url": "https://www.motorsport.com/culture/news/indie-studio-recreates-apxgps-silverstone-lap-in-unreal-engine-58-just-days-before-f1-targeted-a-20/10885429/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T15:30:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Hollywood needed a $200million to $300million budget, custom Sony cameras, and Mercedes-modified Formula 2 cars on live grand prix weekends to bring APXGP to screen in 2025’s F1: The Movie. 18 months later, an…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0L1NKeW2/s6/f1-movie-scene-a10885429-b708-2.jpg"
-  },
-  {
-   "title": "Liam Lawson trades F1 for dirt bikes with “Mad Mike” Whiddett ahead of their New Zealand showdown",
-   "url": "https://www.motorsport.com/culture/news/liam-lawson-trades-f1-for-dirt-bikes-with-mad-mike-whiddett-ahead-of-their-new-zealand-showdown/10885421/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T14:48:16.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "While most of the Formula 1 grid is bundled up for the European winter or escaping to resorts, Liam Lawson is spending his off-season back home on two wheels. In an Instagram post, New Zealand drift icon Mike “Mad Mike”…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL3zn0/s6/liam-lawson-racing-bulls-a10885421-b708-2.jpg"
-  },
-  {
    "title": "Will Power replaces Mathieu Jaminet at 13 Autosport for 2027 Rolex 24 At Daytona",
    "url": "https://www.motorsport.com/imsa/news/will-power-replaces-mathieu-jaminet-at-13-autosport-for-2027-rolex-24-at-daytona/10885463/",
    "source": "Motorsport.com",
    "date": "2026-12-29T14:27:52.000Z",
-   "series": "IMSA",
+   "series": "IndyCar",
    "result": false,
    "summary": "Two-time NTT IndyCar Series champion and Indianapolis 500 winner Will Power will make his second consecutive Rolex 24 at Daytona start in 2027, joining 13 Autosport’s #13 Corvette Z06 GT3.R in Grand Touring Daytona…",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQbBmY/s6/will-power-chevrolet-detroit-g.jpg"
@@ -375,16 +415,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2wlK4vqY/s6/7-porsche-penske-motorsport-po.jpg"
   },
   {
-   "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
-   "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T14:11:46.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again. Speaking at the World Sports Summit in…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg"
-  },
-  {
    "title": "Marquez ready to help MotoGP take better care of riders: \"If they need my advice, I will try to help\"",
    "url": "https://www.autosport.com/motogp/news/marc-marquez-ready-to-help-motogp-take-better-care-of-riders-if-they-need-my-advice-i-will-try-to-h/10885445/",
    "source": "Autosport",
@@ -393,16 +423,6 @@
    "result": false,
    "summary": "Marc Marquez says the increasingly intense schedule was not a major factor in his decision to retire from the sport - but repeated his warning that it would shorten careers for others. A growing injury toll and cases of…",
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxe1lY/s6/carmelo-ezpeleta-the-ceo-of-mo.jpg"
-  },
-  {
-   "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T13:35:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque. The photos, taken by Ferrari USA and shared by…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg"
   },
   {
    "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson",
@@ -586,8 +606,8 @@
   },
   {
    "title": "The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha",
-   "url": "https://www.autosport.com/motogp/news/the-story-of-fabio-quartararos-rapid-rise-and-eventual-split-with-yamaha/10884896/",
-   "source": "Autosport",
+   "url": "https://www.motorsport.com/motogp/news/the-story-of-fabio-quartararo-rapid-rise-and-eventual-split-with-yamaha/10884579/",
+   "source": "Motorsport.com",
    "date": "2026-12-25T11:00:03.000Z",
    "series": "MotoGP",
    "result": false,
@@ -613,16 +633,6 @@
    "result": false,
    "summary": "If you told avid World Rally Championship fan Romet Jurgenson five years ago that he would swap watching on the sidelines and directly compete against his compatriot and rallying hero Ott Tanak, he simply wouldn’t have…",
    "image": "https://cdn-1.motorsport.com/images/amp/25d3DpQ0/s6/romet-jurgenson-siim-oja-m-spo.jpg"
-  },
-  {
-   "title": "Marc Marquez wants to train like a MotoGP rider at start of 2027 despite retirement",
-   "url": "https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T10:29:01.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Marc Marquez is already entering a completely new and unfamiliar chapter of his life. The 10-time world champion took everyone by surprise, including those closest to him, when he announced his premature retirement from…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPaPO0/s6/marc-marquez-ducati-team.jpg"
   },
   {
    "title": "Toyota says move to single Hypercar platform won’t solve all WEC’s problems",
@@ -1443,56 +1453,6 @@
    "result": false,
    "summary": "Max Verstappen has unveiled the livery that will don his Mercedes-AMG GT3 for the 2027 Rolex 24 at Daytona. It comes a week after the four-time Formula 1 world champion announced his entry for the IMSA SportsCar…",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/si202612090012.jpg"
-  },
-  {
-   "title": "Formula E launches new initiative to help female karters",
-   "url": "https://www.motorsport.com/formula-e/news/formula-e-launches-new-initiative-to-help-female-karters/10881737/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T11:01:40.000Z",
-   "series": "Formula E",
-   "result": false,
-   "summary": "Formula E has launched a new initiative called the Women’s Driver Programme (WDP) that aims to boost the chances of female racers reaching the grid. The programme directly targets the structural and financial barriers…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEDAwE0/s6/women-drivers-2.jpg"
-  },
-  {
-   "title": "Mercedes still chasing first WEC victory after two LMGT3 seasons",
-   "url": "https://www.motorsport.com/wec/news/mercedes-still-chasing-first-wec-victory-after-two-lmgt3-seasons/10881698/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T10:31:34.000Z",
-   "series": "WEC",
-   "result": true,
-   "summary": "Mercedes admits it made “significant steps forward” in its sophomore campaign in the World Endurance Championship’s LMGT3 division, but ultimately fell short of achieving its targets. After making a belated entry into…",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNdZr0/s6/79-iron-lynx-mercedes-amg-lmgt.jpg"
-  },
-  {
-   "title": "BMW confirms Marco Wittmann for IMSA: Is a DTM exit inevitable?",
-   "url": "https://www.motorsport.com/dtm/news/bmw-confirms-marco-wittmann-for-imsa-is-a-dtm-exit-inevitable/10881726/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T10:24:11.000Z",
-   "series": "DTM",
-   "result": false,
-   "summary": "The struggle over Marco Wittmann's DTM future continues: the BMW works driver was confirmed by BMW on Friday as a full-season driver in the IMSA SportsCar Championship for 2027. That means the threat scenario has indeed…",
-   "image": "https://cdn-1.motorsport.com/images/amp/b6n4jqA2/s6/bmw-bestaetigt-marco-wittmann-fuer-imsa-ist-das-dtm-aus-jetzt-unausweichlich-26120801.jpg"
-  },
-  {
-   "title": "Nissan reveals new-look Formula E challenger ahead of Gen4 debut",
-   "url": "https://www.motorsport.com/formula-e/news/nissan-reveals-new-look-formula-e-challenger-ahead-of-gen4-debut/10881686/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T09:21:14.000Z",
-   "series": "Formula E",
-   "result": false,
-   "summary": "Nissan has unveiled the livery of its Gen4 Formula E challenger at the NISMO Festival in Japan, just over a month before the new generation of electric single-seaters makes its competitive debut in Mexico City. Having…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7zvzX6/s6/nissan-formula-e-livery-reveal.jpg"
-  },
-  {
-   "title": "Rallycross star Johan Kristoffersson to make top-class Dakar debut with Toyota",
-   "url": "https://www.motorsport.com/dakar/news/rallycross-star-johan-kristoffersson-to-make-top-class-dakar-debut-with-toyota/10881552/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T08:00:02.000Z",
-   "series": "Dakar",
-   "result": false,
-   "summary": "Eight-time World Rallycross champion Johan Kristoffersson will fight for outright honours in the Dakar Rally for the first time in 2027, driving a Toyota Hilux for SVR on a customer basis. Having made his Dakar debut…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQJ5VY/s6/johan-kristoffersson-and-denni.jpg"
   }
  ]
 }
