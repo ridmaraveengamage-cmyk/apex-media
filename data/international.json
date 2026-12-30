@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:41:36.479Z",
+ "updated": "2026-12-30T00:20:57.666Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,7 +148,8 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IndyCar": 14,
+  "Karting": 15,
+  "IndyCar": 13,
   "Motorsport": 5,
   "MotoGP": 15,
   "IMSA": 12,
@@ -156,7 +157,6 @@
   "DTM": 9,
   "WEC": 12,
   "WRC": 9,
-  "Karting": 15,
   "Dakar": 2,
   "Super Formula": 5,
   "Supercars": 3,
@@ -164,6 +164,76 @@
   "Formula E": 3
  },
  "items": [
+  {
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "source": "Formula1.com",
+   "date": "2026-12-30T00:20:57.666Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
+   "title": "The key moments from an unforgettable 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "source": "Formula1.com",
+   "date": "2026-12-30T00:20:57.666Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "image": null
+  },
+  {
+   "title": "The F1 drivers who outperformed their odds in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+   "source": "Formula1.com",
+   "date": "2026-12-30T00:20:57.666Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+   "image": null
+  },
+  {
+   "title": "Funniest moment and more – F1’s 2026 alternative awards",
+   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
+   "source": "Formula1.com",
+   "date": "2026-12-30T00:20:57.666Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
+   "image": null
+  },
+  {
+   "title": "The F1 drivers' best side quests of 2026",
+   "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
+   "source": "Formula1.com",
+   "date": "2026-12-30T00:20:57.666Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
+   "image": null
+  },
+  {
+   "title": "The incredible stats behind the 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+   "source": "Formula1.com",
+   "date": "2026-12-30T00:20:57.666Z",
+   "series": "F1",
+   "result": false,
+   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
+   "image": null
+  },
+  {
+   "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+   "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/",
+   "source": "Motorsport.com",
+   "date": "2026-12-29T23:18:22.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg"
+  },
   {
    "title": "The F1 team bosses choose their top 10 drivers of 2026",
    "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
@@ -175,14 +245,14 @@
    "image": null
   },
   {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
-   "source": "Formula1.com",
-   "date": "2026-12-29T18:41:36.479Z",
-   "series": "F1",
+   "title": "Costa Rica Continues as a ROK Superfinal Qualification Pathway for 2027",
+   "url": "https://www.ekartingnews.com/2026/12/29/costa-rica-continues-as-a-rok-superfinal-qualification-pathway-for-2027/",
+   "source": "eKartingNews",
+   "date": "2026-12-29T18:17:51.000Z",
+   "series": "Karting",
    "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
-   "image": null
+   "summary": "ROK Cup USA is pleased to confirm the continuation of the ROK Costa Rica as an officially recognized championship for the 2027 season, providing Costa Rican and international drivers with another pathway toward the ROK…",
+   "image": "https://www.ekartingnews.com/wp-content/uploads/2022/08/Rok-cup-logo-300x200.jpg"
   },
   {
    "title": "From St. Petersburg to Laguna Seca: Ranking the five best IndyCar races of 2026",
@@ -335,56 +405,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg"
   },
   {
-   "title": "Sepang denies talks over hosting F1’s 2027 season opener",
-   "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
-   "source": "Motorsport.com",
-   "date": "2026-12-29T12:39:40.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from a number of European recently had…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg"
-  },
-  {
-   "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
-   "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/",
-   "source": "Autosport",
-   "date": "2026-12-29T11:55:55.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg"
-  },
-  {
-   "title": "Our verdict on the worst moment of F1 2026",
-   "url": "https://www.the-race.com/formula-1/our-verdict-on-the-worst-moment-of-f1-2026/",
-   "source": "The Race",
-   "date": "2026-12-29T10:19:07.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "What's the worst moment of F1 2026? We asked our team, here's what they said",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg"
-  },
-  {
-   "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
-   "url": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
-   "source": "Crash.net",
-   "date": "2026-12-29T10:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "A former F1 driver has reflected on the changing landscape of Formula 1 under Liberty Media whilst delivering a damning verdict on the sport's current engine regulations",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200"
-  },
-  {
-   "title": "Ferrari ‘approached Horner over team principal role’ – report",
-   "url": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
-   "source": "RaceFans",
-   "date": "2026-12-29T09:55:55.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Ferrari is reportedly considering former Red Bull team principal Christian Horner as a replacement for Frederic Vasseur.",
-   "image": null
-  },
-  {
    "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson",
    "url": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
    "source": "RaceFans",
@@ -403,16 +423,6 @@
    "result": false,
    "summary": "Aprilia must go into next year super-aware of new signing Pecco Bagnaia's recent form",
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1350970_HiRes.jpg"
-  },
-  {
-   "title": "Max Verstappen outlines bullish F1 2027 target after statement win",
-   "url": "https://www.crash.net/f1/news/1112354/1/max-verstappen-outlines-bullish-f1-2027-target-after-statement-win",
-   "source": "Crash.net",
-   "date": "2026-12-29T09:00:00.000Z",
-   "series": "F1",
-   "result": true,
-   "summary": "Max Verstappen sets out his clear objective for F1 2027.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460693_hires.jpg?width=1200"
   },
   {
    "title": "Everything you need to know about the JGR v. Spire, Gabehart lawsuit",
@@ -1225,16 +1235,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6zoJRl70/s6/takuma-sato-rahal-letterman-la.jpg"
   },
   {
-   "title": "FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart",
-   "url": "https://www.ekartingnews.com/2026/12/14/fia-to-slash-karting-costs-by-over-50-with-launch-of-new-affordable-kart/",
-   "source": "eKartingNews",
-   "date": "2026-12-14T12:55:12.000Z",
-   "series": "Karting",
-   "result": false,
-   "summary": "The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, today launches Global Kart, a new racing kart designed to lower the…",
-   "image": "https://www.ekartingnews.com/wp-content/uploads/2026/12/FIA-Global-Kart-2cycle-4cycle-300x200.jpg"
-  },
-  {
    "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
    "url": "https://www.motorsport.com/wec/news/whats-new-in-the-aston-martin-valkyrie-evo-update-for-2027/10882270/",
    "source": "Motorsport.com",
@@ -1493,16 +1493,6 @@
    "result": false,
    "summary": "Eight-time World Rallycross champion Johan Kristoffersson will fight for outright honours in the Dakar Rally for the first time in 2027, driving a Toyota Hilux for SVR on a customer basis. Having made his Dakar debut…",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQJ5VY/s6/johan-kristoffersson-and-denni.jpg"
-  },
-  {
-   "title": "Colton Herta to drive fourth Team Penske entry in Indianapolis 500",
-   "url": "https://www.motorsport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881636/",
-   "source": "Motorsport.com",
-   "date": "2026-12-08T19:33:21.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "Colton Herta will drive a fourth Chevrolet-powered Team Penske #22 Menards entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organizations. The move…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrpJY/s6/screenshot-2026-12-08-at-2-40--2.jpg"
   }
  ]
 }
