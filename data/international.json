@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:13:23.254Z",
+ "updated": "2026-12-31T17:27:45.483Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 0
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,15 +148,15 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IMSA": 10,
+  "MotoGP": 15,
+  "Motorsport": 4,
+  "IMSA": 11,
   "Karting": 15,
   "IndyCar": 14,
-  "Motorsport": 1,
-  "MotoGP": 15,
   "NASCAR": 11,
-  "DTM": 8,
-  "WEC": 11,
-  "WRC": 9,
+  "DTM": 7,
+  "WEC": 9,
+  "WRC": 8,
   "Dakar": 1,
   "Super Formula": 5,
   "Supercars": 3,
@@ -164,6 +164,156 @@
   "Formula E": 1
  },
  "items": [
+  {
+   "title": "Norris appointed MBE in New Year Honours list",
+   "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
+   "source": "Formula1.com",
+   "date": "2026-12-31T17:27:45.483Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
+   "image": null
+  },
+  {
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "source": "Formula1.com",
+   "date": "2026-12-31T17:27:45.483Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
+   "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+   "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T16:30:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVxgN50/s6/sergio-perez-cadillac-racing.jpg"
+  },
+  {
+   "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+   "url": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T16:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "LEGO may be about to add a wind tunnel to its growing Formula 1 range. LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind Tunnel with Audi F1 Race Car, although…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGqAyOY/s6/nico-hulkenberg-audi-f1-team-a10885752-b708-2.jpg"
+  },
+  {
+   "title": "Lando Norris awarded MBE in King's New Year Honours",
+   "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/",
+   "source": "The Race",
+   "date": "2026-12-31T15:14:33.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1392331_HiRes.jpg"
+  },
+  {
+   "title": "2027 MotoGP grid features 13 world champions and 24 titles",
+   "url": "https://www.motorsport.com/motogp/news/2027-motogp-grid-features-13-world-champions-and-24-titles/10884834/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T15:00:02.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "The 22 riders expected to make up the 2027 MotoGP grid currently boast a combined total of 24 world championships, but only five of those have come in the premier class. In 2026, the full-time riders had accumulated 32…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK13A5D0/s6/los-pilotos-de-motogp-posan-pa.jpg"
+  },
+  {
+   "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
+   "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T14:00:04.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026. Verstappen made the admission in To The Max, an end-of-season interview…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10885739-b707-2.jpg"
+  },
+  {
+   "title": "How Paralympic medallist Shawn Burnett sim races without using his legs",
+   "url": "https://www.motorsport.com/culture/news/how-paralympic-medallist-shawn-burnett-sim-races-without-using-his-legs/10885747/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T13:35:02.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Shawn Burnett spends his winters on defence for Canada’s Para ice hockey team, but the 23-year-old has revealed what he does when he's not on the rink: he races a full simulator rig without touching a pedal. In a short…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlED9WY/s6/pirelli-simulator-a10885747-b708-2.jpg"
+  },
+  {
+   "title": "F1 power units in 2026: The striking differences between manufacturers",
+   "url": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T13:30:05.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every other driver required at least one additional…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg"
+  },
+  {
+   "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
+   "url": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-the-lucky-charm-that-never-leaves-his-pre-race-routine/10885737/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T13:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull Formula 1 driver Isack Hadjar never goes racing without a lucky charm he has owned since he was five, and it always has to sit in the same spot. The French-Algerian driver ran through the six items he takes to…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPxW70/s6/isack-hadjar-red-bull-racing-a10885737-b707-2.jpg"
+  },
+  {
+   "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
+   "url": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T12:24:35.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid. The LEGO Speed Champions F1 Collector’s Pack has appeared on Amazon’s US store, which…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAkX90/s6/lego-speed-champions-a10885734-b708-2.jpg"
+  },
+  {
+   "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
+   "url": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T12:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg"
+  },
+  {
+   "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
+   "url": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T11:50:40.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”. While he is the only motorsport name on this…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq85G46/s6/lewis-hamilton-ferrari-a10885722-b708-2.jpg"
+  },
+  {
+   "title": "BMW says brake issues in IMSA and WEC completely unrelated",
+   "url": "https://www.motorsport.com/wec/news/bmw-says-brake-issues-in-imsa-and-wec-completely-unrelated/10885699/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T10:30:03.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Brake issues have been a recurring theme for the BMW M Hybrid V8 since its debut in 2023, particularly during its maiden campaign. However, from the perspective of the Munich-based management, the suspicion of a…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7AB9m0/s6/20-bmw-m-team-wrt-bmw-m-hybrid.jpg"
+  },
+  {
+   "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+   "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T09:53:53.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s 2027 New Year Honours…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5A4E7Y/s6/lando-norris-mclaren-a10885695-b708-3.jpg"
+  },
   {
    "title": "Why the winter break is the perfect time for F1 bettors",
    "url": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
@@ -175,14 +325,14 @@
    "image": null
   },
   {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
-   "source": "Formula1.com",
-   "date": "2026-12-31T09:13:23.254Z",
+   "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/",
+   "source": "Motorsport.com",
+   "date": "2026-12-31T09:13:06.000Z",
    "series": "F1",
    "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
-   "image": null
+   "summary": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg"
   },
   {
    "title": "Lewis Hamilton reveals lifestyle fix made him “two and a half years younger”",
@@ -195,76 +345,6 @@
    "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1451025_hires.jpg?width=1200"
   },
   {
-   "title": "Eight things that went wrong with F1's 2026 rules",
-   "url": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/",
-   "source": "The Race",
-   "date": "2026-12-31T07:37:22.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly...",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1408856_HiRes.jpg"
-  },
-  {
-   "title": "The key moments from an unforgettable 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
-   "source": "Formula1.com",
-   "date": "2026-12-31T01:52:42.596Z",
-   "series": "F1",
-   "result": false,
-   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
-   "image": null
-  },
-  {
-   "title": "The F1 drivers who outperformed their odds in 2026",
-   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
-   "source": "Formula1.com",
-   "date": "2026-12-31T01:52:42.596Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
-   "image": null
-  },
-  {
-   "title": "The F1 team bosses choose their top 10 drivers of 2026",
-   "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
-   "source": "Formula1.com",
-   "date": "2026-12-30T21:11:32.202Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
-   "image": null
-  },
-  {
-   "title": "Funniest moment and more – F1’s 2026 alternative awards",
-   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
-   "source": "Formula1.com",
-   "date": "2026-12-30T21:11:32.202Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
-   "image": null
-  },
-  {
-   "title": "The F1 drivers' best side quests of 2026",
-   "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
-   "source": "Formula1.com",
-   "date": "2026-12-30T21:11:32.202Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
-   "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T20:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year. The Ferrari team-mates had several on-track flashpoints during…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10885624-b704-2.jpg"
-  },
-  {
    "title": "Rolex 24 at Daytona sells out infield tickets for first time ever",
    "url": "https://www.motorsport.com/imsa/news/rolex-24-at-daytona-sells-out-infield-admission-tickets-for-first-time-ever-/10885656/",
    "source": "Motorsport.com",
@@ -273,16 +353,6 @@
    "result": false,
    "summary": "The 65th edition of the Rolex 24 Hours at Daytona will feature four-time Formula 1 World Champion Max Verstappen among a star-studded field, and many are crediting him as a driving force behind the race's first-ever…",
    "image": "https://cdn-1.motorsport.com/images/amp/YXypvGd6/s6/john-potter-spencer-pumpelly-n.jpg"
-  },
-  {
-   "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
-   "url": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T18:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg"
   },
   {
    "title": "Cup Karts North America Confirms 2027 Divisional Programs",
@@ -295,16 +365,6 @@
    "image": null
   },
   {
-   "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
-   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T17:00:05.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time. The Anglo-Italian team may not have scaled the dizzy heights of Isack…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg"
-  },
-  {
    "title": "Inside Honda’s championship-winning CART turbo V8",
    "url": "https://www.motorsport.com/indycar/news/inside-hondas-championship-winning-cart-turbo-v8/10885639/",
    "source": "Motorsport.com",
@@ -315,44 +375,14 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6zoD9lp0/s6/hrc-2026-professorcrawford-thu.jpg"
   },
   {
-   "title": "Sir Jackie Stewart opens the doors to his remarkable private F1 collection",
-   "url": "https://www.motorsport.com/culture/news/sir-jackie-stewart-opens-his-private-f1-collection-revealing-stewart-grand-prix-cars-and-forgotten-/10885576/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T16:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Few drivers shaped modern Formula 1 like Sir Jackie Stewart - and even fewer kept so much of it under one roof. In a YouTube tour with 173,000 views, grandson Lucas Stewart takes cameras inside the 87-year-old…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9wLQwY/s6/jackie-stewart-a10885576-b708-2.jpg"
-  },
-  {
-   "title": "Travis Pastrana takes karting to the extreme with choatic new off-road racing concept",
-   "url": "https://www.motorsport.com/culture/news/before-racing-f1-stars-at-race-of-champions-travis-pastrana-launched-suspension-free-electric-go-ka/10885571/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T15:00:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Every Formula 1 driver starts in karting - usually chasing millimetre-clean lines across flat asphalt. Travis Pastrana had a different idea. In a Nitro Circus video surpassing 390,000 views, the action-sports icon…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YEQnk9MY/s6/travis-pastrana-23xi-racing-bl-a10885571-b708-2.jpg"
-  },
-  {
-   "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
-   "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T14:00:02.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In Formula 1’s annual anonymous team bosses’…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKRzEY/s6/max-verstappen-red-bull-racing-a10885565-b707-2.jpg"
-  },
-  {
-   "title": "Ken Miles’s one-off ‘Flip-Top’ Cobra heads to auction",
-   "url": "https://www.motorsport.com/culture/news/ken-miless-one-off-flip-top-cobra-heads-to-auction/10885593/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T13:30:04.000Z",
+   "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers",
+   "url": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+   "source": "RaceFans",
+   "date": "2026-12-30T14:31:42.000Z",
    "series": "Motorsport",
    "result": false,
-   "summary": "The Shelby Cobra that British driver Ken Miles turned into his own racing prototype in 1964 is heading to auction in January. The 1964 Shelby 427 Prototype Factory Team Cobra, known as the \"Flip-Top\", will be part of…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8Z5jr2/s6/3ab71c7f-ee39-4fa5-a841-ed62c4-a10885593-b708-2.jpg"
+   "summary": "Alpine's new title sponsor calls customers 'cows' that it 'milks'",
+   "image": null
   },
   {
    "title": "Francesco Bagnaia picks Marc Marquez rivalry as his favourite in MotoGP",
@@ -423,6 +453,16 @@
    "result": false,
    "summary": "Marc Marquez says the increasingly intense schedule was not a major factor in his decision to retire from the sport - but repeated his warning that it would shorten careers for others. A growing injury toll and cases of…",
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxe1lY/s6/carmelo-ezpeleta-the-ceo-of-mo.jpg"
+  },
+  {
+   "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson",
+   "url": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
+   "source": "RaceFans",
+   "date": "2026-12-29T09:31:12.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Wache and Hodgkinson extend Red Bull contracts",
+   "image": null
   },
   {
    "title": "The Bagnaia Ducati data that should worry Aprilia",
@@ -605,16 +645,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YP3vb982/s6/fabio-quartararo-yamaha-factor.jpg"
   },
   {
-   "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
-   "url": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/",
-   "source": "Motorsport.com",
-   "date": "2026-12-24T15:00:02.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "The rider market for the 2027 MotoGP season was arguably the earliest to get under way and also the latest to close. Fabio Quartararo, Jorge Martin and Pedro Acosta committed to Honda, Yamaha and Ducati respectively…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvlZwY/s6/carlos-ezpeleta-ceo-de-dorna-s-2.jpg"
-  },
-  {
    "title": "How to go from WRC fan to Rally1 driver in five years",
    "url": "https://www.motorsport.com/wrc/news/how-to-go-from-wrc-fan-to-rally1-driver-in-five-years/10884803/",
    "source": "Motorsport.com",
@@ -663,6 +693,16 @@
    "result": false,
    "summary": "Kellymoss has signed Dutch driver Loek Hartog as the fourth and final driver for its #17 Porsche 911 GT3 R (992) in the 2027 Rolex 24 At Daytona. Hartog will share the car with Michael Clark, Colin Braun, and Kyle…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAg9P0/s6/loekhartogannouncement.jpg"
+  },
+  {
+   "title": "Social Media: Alpine reveals new colours and 2027 launch plans",
+   "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
+   "source": "RaceFans",
+   "date": "2026-12-22T15:15:05.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Alpine to hold launch event before F1's official season opener",
+   "image": null
   },
   {
    "title": "Nolan Siegel joins Hollinger Motorsport for 2027 IndyCar season",
@@ -1323,46 +1363,6 @@
    "result": false,
    "summary": "After Colton Herta signed a deal with Team Penske for the 2027 Indianapolis 500, his father Bryan Herta has announced his exit from the Andretti Global IndyCar team, where he was a strategist for Kyle Kirkwood…",
    "image": "https://cdn-1.motorsport.com/images/amp/0JBNRXA0/s6/bryan-herta-andretti-global-ho.jpg"
-  },
-  {
-   "title": "FIA locks in 2030 WEC Hypercar framework, but major questions remain",
-   "url": "https://www.motorsport.com/wec/news/wec-imsa-hypercar-2030-regulations-wmsc-questions/10882000/",
-   "source": "Motorsport.com",
-   "date": "2026-12-10T13:16:21.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "The long-awaited decision from the FIA World Motor Sport Council (WMSC) regarding the 2030 Hypercar regulations has finally been made public. However, those hoping for the full ruleset were largely disappointment, as…",
-   "image": "https://cdn-1.motorsport.com/images/amp/725jKyJY/s6/wec-hypercar-eckpunkte-fuer-2030-durch-fia-fixiert-aber-26121001.jpg"
-  },
-  {
-   "title": "FIA introduces WRC superlicence, ratifies 2027 structure changes",
-   "url": "https://www.motorsport.com/wrc/news/fia-introduces-wrc-superlicence-ratifies-2027-structure-changes/10881993/",
-   "source": "Motorsport.com",
-   "date": "2026-12-10T12:11:00.000Z",
-   "series": "WRC",
-   "result": false,
-   "summary": "The FIA has introduced a superlicence requirement for drivers competing in the Rally1 class of the World Rally Championship, while ratifying proposed changes to the class structure for 2027. Confirmation of the new…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2d1k4q7Y/s6/all-wrc-drivers.jpg"
-  },
-  {
-   "title": "Audi DTM comeback: Could three R8 LMS GT3s race in 2027?",
-   "url": "https://www.motorsport.com/dtm/news/audi-dtm-comeback-could-three-r8-lms-gt3s-race-in-2027/10881777/",
-   "source": "Motorsport.com",
-   "date": "2026-12-10T09:49:48.000Z",
-   "series": "DTM",
-   "result": false,
-   "summary": "Is there even a chance of multiple Audi teams in the DTM in 2027? After 2026 marked the first time since the 1990s that no team was on the DTM grid with a car from the German manufacturer, the Seyffarth squad is…",
-   "image": "https://cdn-1.motorsport.com/images/amp/10RkZMA2/s6/audi-comeback-in-der-dtm-sind-2027-sogar-drei-r8-lms-gt3-am-start-26120901.jpg"
-  },
-  {
-   "title": "Genesis continues GT3 project but makes no firm plans for its future",
-   "url": "https://www.motorsport.com/wec/news/genesis-continues-gt3-project-but-makes-no-firm-plans-for-its-future/10881483/",
-   "source": "Motorsport.com",
-   "date": "2026-12-10T09:30:44.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "The Genesis Magma GT3 Concept remains shrouded in mystery, and it appears that some time will pass before the car enters a development phase that could eventually lead to its competitive debut in GT3. Since the Korean…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9wadMY/s6/presentazione-genesis-gt3-conc.jpg"
   }
  ]
 }
