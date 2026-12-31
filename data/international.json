@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:11:32.202Z",
+ "updated": "2026-12-31T01:52:42.596Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,7 +148,7 @@
  ],
  "bySeries": {
   "F1": 15,
-  "IMSA": 11,
+  "IMSA": 10,
   "Karting": 15,
   "IndyCar": 14,
   "Motorsport": 4,
@@ -165,6 +165,36 @@
  },
  "items": [
   {
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "source": "Formula1.com",
+   "date": "2026-12-31T01:52:42.596Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
+   "title": "The key moments from an unforgettable 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "source": "Formula1.com",
+   "date": "2026-12-31T01:52:42.596Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "image": null
+  },
+  {
+   "title": "The F1 drivers who outperformed their odds in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+   "source": "Formula1.com",
+   "date": "2026-12-31T01:52:42.596Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+   "image": null
+  },
+  {
    "title": "The F1 team bosses choose their top 10 drivers of 2026",
    "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
    "source": "Formula1.com",
@@ -172,16 +202,6 @@
    "series": "F1",
    "result": false,
    "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
-   "image": null
-  },
-  {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
-   "source": "Formula1.com",
-   "date": "2026-12-30T21:11:32.202Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
    "image": null
   },
   {
@@ -343,26 +363,6 @@
    "result": false,
    "summary": "FIA President Mohammed Ben Sulayem sparked fresh governance scrutiny after revealing how he leaned on Formula 1’s Superlicence system to deter drivers from skipping the 2026 Qatar and Abu Dhabi Grands Prix. Speaking…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10885561-b708-2.jpg"
-  },
-  {
-   "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T12:24:08.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team. The gift was confirmed on 27 December when Ferrari F1 team…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7L438Y/s6/lewis-hamilton-ferrari-a10885591-b708-2.jpg"
-  },
-  {
-   "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
-   "url": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T11:47:50.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million. The 1994 car, which is in Giallo Bugatti yellow with a dark blue…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg"
   },
   {
    "title": "Francesco Bagnaia picks Marc Marquez rivalry as his favourite in MotoGP",
@@ -1393,16 +1393,6 @@
    "result": false,
    "summary": "The Genesis Magma GT3 Concept remains shrouded in mystery, and it appears that some time will pass before the car enters a development phase that could eventually lead to its competitive debut in GT3. Since the Korean…",
    "image": "https://cdn-1.motorsport.com/images/amp/YE9wadMY/s6/presentazione-genesis-gt3-conc.jpg"
-  },
-  {
-   "title": "65th Rolex 24 At Daytona draws 61 entries across four classes for 2027 IMSA opener",
-   "url": "https://www.motorsport.com/imsa/news/65th-rolex-24-at-daytona-draws-61-entries-across-four-classes-for-2027-imsa-opener/10881887/",
-   "source": "Motorsport.com",
-   "date": "2026-12-09T21:42:25.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "A 61-car entry list featuring 11 manufacturers and more than 200 drivers is set for the 65th Rolex 24 At Daytona, which opens the 2027 IMSA WeatherTech SportsCar Championship season next month. Four-time Formula 1 World…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b7BVkn0/s6/rolex-24-hurs-watch-and-trophy-2.jpg"
   }
  ]
 }
