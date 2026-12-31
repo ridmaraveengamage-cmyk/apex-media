@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:52:42.596Z",
+ "updated": "2026-12-31T09:13:23.254Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -23,7 +23,7 @@
    "name": "RaceFans",
    "label": "RaceFans",
    "ok": true,
-   "count": 15
+   "count": 0
   },
   {
    "name": "Formula1.com",
@@ -151,7 +151,7 @@
   "IMSA": 10,
   "Karting": 15,
   "IndyCar": 14,
-  "Motorsport": 4,
+  "Motorsport": 1,
   "MotoGP": 15,
   "NASCAR": 11,
   "DTM": 8,
@@ -165,14 +165,44 @@
  },
  "items": [
   {
-   "title": "McLaren’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "title": "Why the winter break is the perfect time for F1 bettors",
+   "url": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
    "source": "Formula1.com",
-   "date": "2026-12-31T01:52:42.596Z",
+   "date": "2026-12-31T09:13:23.254Z",
    "series": "F1",
    "result": false,
-   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
    "image": null
+  },
+  {
+   "title": "Red Bull’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "source": "Formula1.com",
+   "date": "2026-12-31T09:13:23.254Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+   "image": null
+  },
+  {
+   "title": "Lewis Hamilton reveals lifestyle fix made him “two and a half years younger”",
+   "url": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+   "source": "Crash.net",
+   "date": "2026-12-31T09:00:00.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Lewis Hamilton shares his secret to dealing with increasingly-long F1 seasons as he gets older.",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1451025_hires.jpg?width=1200"
+  },
+  {
+   "title": "Eight things that went wrong with F1's 2026 rules",
+   "url": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/",
+   "source": "The Race",
+   "date": "2026-12-31T07:37:22.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly...",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1408856_HiRes.jpg"
   },
   {
    "title": "The key moments from an unforgettable 2026 season",
@@ -222,16 +252,6 @@
    "series": "F1",
    "result": false,
    "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
-   "image": null
-  },
-  {
-   "title": "The incredible stats behind the 2026 F1 season",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
-   "source": "Formula1.com",
-   "date": "2026-12-30T21:11:32.202Z",
-   "series": "F1",
-   "result": false,
-   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
    "image": null
   },
   {
@@ -315,16 +335,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YEQnk9MY/s6/travis-pastrana-23xi-racing-bl-a10885571-b708-2.jpg"
   },
   {
-   "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers",
-   "url": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
-   "source": "RaceFans",
-   "date": "2026-12-30T14:31:42.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Alpine's new title sponsor calls customers 'cows' that it 'milks'",
-   "image": null
-  },
-  {
    "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
    "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/",
    "source": "Motorsport.com",
@@ -343,26 +353,6 @@
    "result": false,
    "summary": "The Shelby Cobra that British driver Ken Miles turned into his own racing prototype in 1964 is heading to auction in January. The 1964 Shelby 427 Prototype Factory Team Cobra, known as the \"Flip-Top\", will be part of…",
    "image": "https://cdn-1.motorsport.com/images/amp/6b8Z5jr2/s6/3ab71c7f-ee39-4fa5-a841-ed62c4-a10885593-b708-2.jpg"
-  },
-  {
-   "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
-   "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T13:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto. The Argentine ultimately…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg"
-  },
-  {
-   "title": "FIA president revealed he used superlicence threat to deter drivers from skipping finales",
-   "url": "https://www.motorsport.com/culture/news/fia-president-claimed-hed-hand-f1-drivers-super-licences-to-reserves-but-his-own-rulebook-says-othe/10885561/",
-   "source": "Motorsport.com",
-   "date": "2026-12-30T12:41:05.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "FIA President Mohammed Ben Sulayem sparked fresh governance scrutiny after revealing how he leaned on Formula 1’s Superlicence system to deter drivers from skipping the 2026 Qatar and Abu Dhabi Grands Prix. Speaking…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10885561-b708-2.jpg"
   },
   {
    "title": "Francesco Bagnaia picks Marc Marquez rivalry as his favourite in MotoGP",
@@ -433,16 +423,6 @@
    "result": false,
    "summary": "Marc Marquez says the increasingly intense schedule was not a major factor in his decision to retire from the sport - but repeated his warning that it would shorten careers for others. A growing injury toll and cases of…",
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxe1lY/s6/carmelo-ezpeleta-the-ceo-of-mo.jpg"
-  },
-  {
-   "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson",
-   "url": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
-   "source": "RaceFans",
-   "date": "2026-12-29T09:31:12.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Wache and Hodgkinson extend Red Bull contracts",
-   "image": null
   },
   {
    "title": "The Bagnaia Ducati data that should worry Aprilia",
@@ -683,16 +663,6 @@
    "result": false,
    "summary": "Kellymoss has signed Dutch driver Loek Hartog as the fourth and final driver for its #17 Porsche 911 GT3 R (992) in the 2027 Rolex 24 At Daytona. Hartog will share the car with Michael Clark, Colin Braun, and Kyle…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAg9P0/s6/loekhartogannouncement.jpg"
-  },
-  {
-   "title": "Social Media: Alpine reveals new colours and 2027 launch plans",
-   "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
-   "source": "RaceFans",
-   "date": "2026-12-22T15:15:05.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Alpine to hold launch event before F1's official season opener",
-   "image": null
   },
   {
    "title": "Nolan Siegel joins Hollinger Motorsport for 2027 IndyCar season",
