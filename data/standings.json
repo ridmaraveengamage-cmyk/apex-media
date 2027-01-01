@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:48:03.488Z",
+ "updated": "2027-01-01T03:42:27.542Z",
  "groups": [
   "Single-seaters",
   "Motorcycles",
@@ -90,7 +90,7 @@
      "points": 54
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "f1-t",
@@ -173,7 +173,7 @@
      "points": 7
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "f2",
@@ -181,82 +181,82 @@
    "series": "F2 / F3",
    "title": "FIA Formula 2",
    "col": "Driver",
-   "season": "2026",
+   "season": "2027",
    "source": "Wikipedia (CC BY-SA)",
-   "link": "https://en.wikipedia.org/wiki/2026_Formula_2_Championship",
+   "link": "https://en.wikipedia.org/wiki/2017_Formula_2_Championship",
    "rows": [
     {
      "pos": 1,
-     "name": "Alex Dunne",
-     "points": 242,
+     "name": "Charles Leclerc",
+     "points": 282,
      "team": "",
      "color": ""
     },
     {
      "pos": 2,
-     "name": "Nikola Tsolov",
-     "points": 220,
+     "name": "Artem Markelov",
+     "points": 210,
      "team": "",
      "color": ""
     },
     {
      "pos": 3,
-     "name": "Rafael Câmara",
-     "points": 207,
+     "name": "Oliver Rowland",
+     "points": 191,
      "team": "",
      "color": ""
     },
     {
      "pos": 4,
-     "name": "Gabriele Minì",
-     "points": 183,
+     "name": "Luca Ghiotto",
+     "points": 185,
      "team": "",
      "color": ""
     },
     {
      "pos": 5,
-     "name": "Noel León",
-     "points": 168,
+     "name": "Nicholas Latifi",
+     "points": 178,
      "team": "",
      "color": ""
     },
     {
      "pos": 6,
-     "name": "Dino Beganovic",
-     "points": 161,
+     "name": "Nobuharu Matsushita",
+     "points": 131,
      "team": "",
      "color": ""
     },
     {
      "pos": 7,
-     "name": "Martinius Stenshorne",
-     "points": 118,
+     "name": "Nyck de Vries",
+     "points": 114,
      "team": "",
      "color": ""
     },
     {
      "pos": 8,
-     "name": "Laurens van Hoepen",
-     "points": 106,
+     "name": "Antonio Fuoco",
+     "points": 98,
      "team": "",
      "color": ""
     },
     {
      "pos": 9,
-     "name": "Joshua Dürksen",
-     "points": 105,
+     "name": "Norman Nato",
+     "points": 91,
      "team": "",
      "color": ""
     },
     {
      "pos": 10,
-     "name": "Kush Maini",
-     "points": 94,
+     "name": "Alexander Albon",
+     "points": 86,
      "team": "",
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "f3",
@@ -339,7 +339,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "indycar",
@@ -422,7 +422,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "fe",
@@ -505,7 +505,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "sf",
@@ -588,7 +588,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "motogp",
@@ -920,7 +920,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "wec",
@@ -1003,7 +1003,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "wec-m",
@@ -1086,7 +1086,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "imsa",
@@ -1169,7 +1169,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "wrc",
@@ -1252,7 +1252,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "nascar",
@@ -1260,7 +1260,7 @@
    "series": "NASCAR",
    "title": "NASCAR Cup Series",
    "col": "Driver",
-   "season": "2026",
+   "season": "2027",
    "source": "NASCAR data feed",
    "link": "https://www.nascar.com/standings/nascar-cup-series/",
    "rows": [
@@ -1335,7 +1335,7 @@
      "points": 2306
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "nascar-2",
@@ -1343,7 +1343,7 @@
    "series": "NASCAR",
    "title": "NASCAR O'Reilly Series",
    "col": "Driver",
-   "season": "2026",
+   "season": "2027",
    "source": "NASCAR data feed",
    "link": "https://www.nascar.com/standings/nascar-oreilly-auto-parts-series/",
    "rows": [
@@ -1418,7 +1418,7 @@
      "points": 2281
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "nascar-3",
@@ -1426,7 +1426,7 @@
    "series": "NASCAR",
    "title": "NASCAR Truck Series",
    "col": "Driver",
-   "season": "2026",
+   "season": "2027",
    "source": "NASCAR data feed",
    "link": "https://www.nascar.com/standings/nascar-craftsman-truck-series/",
    "rows": [
@@ -1501,7 +1501,7 @@
      "points": 2196
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "dtm",
@@ -1584,7 +1584,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "supercars",
@@ -1625,7 +1625,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   },
   {
    "id": "btcc",
@@ -1708,7 +1708,7 @@
      "color": ""
     }
    ],
-   "updated": "2026-12-31T22:48:03.488Z"
+   "updated": "2027-01-01T03:42:27.542Z"
   }
  ]
 }

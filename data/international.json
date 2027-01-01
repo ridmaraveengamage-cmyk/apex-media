@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:47:53.411Z",
+ "updated": "2027-01-01T03:42:20.907Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,9 +22,8 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -153,7 +152,7 @@
   "Motorsport": 4,
   "IMSA": 11,
   "Karting": 15,
-  "IndyCar": 14,
+  "IndyCar": 13,
   "NASCAR": 11,
   "DTM": 7,
   "WEC": 9,
@@ -166,6 +165,26 @@
  },
  "items": [
   {
+   "title": "Why the winter break is the perfect time for F1 bettors",
+   "url": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+   "source": "Formula1.com",
+   "date": "2027-01-01T03:42:20.907Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
+   "image": null
+  },
+  {
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "source": "Formula1.com",
+   "date": "2027-01-01T03:42:20.907Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
    "title": "The F1 team bosses choose their top 10 drivers of 2026",
    "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
    "source": "Formula1.com",
@@ -173,16 +192,6 @@
    "series": "F1",
    "result": false,
    "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
-   "image": null
-  },
-  {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
-   "source": "Formula1.com",
-   "date": "2026-12-31T22:47:53.411Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
    "image": null
   },
   {
@@ -324,16 +333,6 @@
    "result": false,
    "summary": "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid. The LEGO Speed Champions F1 Collector’s Pack has appeared on Amazon’s US store, which…",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAkX90/s6/lego-speed-champions-a10885734-b708-2.jpg"
-  },
-  {
-   "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
-   "url": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/",
-   "source": "Motorsport.com",
-   "date": "2026-12-31T12:00:03.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that…",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg"
   },
   {
    "title": "BMW says brake issues in IMSA and WEC completely unrelated",
@@ -1354,16 +1353,6 @@
    "result": false,
    "summary": "Nirei Fukuzumi concluded post-season Super Formula testing at Suzuka with the fastest time overall as Honda junior Taito Kato set the best time of the rookie drivers present. Rookie Racing Toyota driver Fukuzumi posted…",
    "image": "https://cdn-1.motorsport.com/images/amp/YpbA4AX0/s6/nirei-fukuzumi-ntt-docomo-busi.jpg"
-  },
-  {
-   "title": "Bryan Herta exits Andretti Global, says it has nothing to do with son Colton's Penske move",
-   "url": "https://www.motorsport.com/indycar/news/bryan-herta-exits-andretti-global-says-it-has-nothing-to-do-with-son-coltons-penske-move/10882113/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T00:44:24.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "After Colton Herta signed a deal with Team Penske for the 2027 Indianapolis 500, his father Bryan Herta has announced his exit from the Andretti Global IndyCar team, where he was a strategist for Kyle Kirkwood…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JBNRXA0/s6/bryan-herta-andretti-global-ho.jpg"
   }
  ]
 }
