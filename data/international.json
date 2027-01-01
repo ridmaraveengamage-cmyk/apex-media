@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:30:52.818Z",
+ "updated": "2027-01-01T20:20:38.558Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -148,22 +148,72 @@
  ],
  "bySeries": {
   "F1": 15,
+  "IMSA": 11,
   "MotoGP": 15,
   "Motorsport": 4,
-  "WEC": 10,
-  "IMSA": 10,
+  "WEC": 9,
   "Karting": 15,
-  "IndyCar": 13,
+  "IndyCar": 12,
   "NASCAR": 11,
   "DTM": 7,
   "WRC": 7,
   "Dakar": 1,
-  "Super Formula": 4,
+  "Super Formula": 3,
   "Supercars": 3,
   "BTCC": 1,
   "Formula E": 1
  },
  "items": [
+  {
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "source": "Formula1.com",
+   "date": "2027-01-01T20:20:38.558Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
+   "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+   "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/",
+   "source": "Motorsport.com",
+   "date": "2027-01-01T18:37:09.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg"
+  },
+  {
+   "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+   "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/",
+   "source": "Motorsport.com",
+   "date": "2027-01-01T16:59:59.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg"
+  },
+  {
+   "title": "F1 2027 regulations: The key rule changes explained",
+   "url": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/",
+   "source": "Motorsport.com",
+   "date": "2027-01-01T14:52:08.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas. The sporting and technical regulations are primarily affected. But…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKkxOY/s6/george-russell-mercedes.jpg"
+  },
+  {
+   "title": "38 race weekends and several clashes in packed 2027 GT and endurance calendar",
+   "url": "https://www.motorsport.com/wec/news/full-2027-gt-endurance-racing-schedule/10884836/",
+   "source": "Motorsport.com",
+   "date": "2027-01-01T13:32:30.000Z",
+   "series": "IMSA",
+   "result": false,
+   "summary": "Fans of endurance and sprint racing for prototypes and GT cars will have a packed calendar to look forward to in 2027. However, as has increasingly become the norm, several clashes between events will make scheduling…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7ZmxJY/s6/start-12-cadillac-hertz-team-j-3.jpg"
+  },
   {
    "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
    "url": "https://www.formula1.com/en/latest/article/lawrence-barrettos-5-bold-predictions-for-the-2027-season.4yfR2wuVaUifHgEl5qG3Xl",
@@ -182,16 +232,6 @@
    "series": "F1",
    "result": false,
    "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
-   "image": null
-  },
-  {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
-   "source": "Formula1.com",
-   "date": "2027-01-01T12:30:52.818Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
    "image": null
   },
   {
@@ -303,36 +343,6 @@
    "result": false,
    "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
    "image": null
-  },
-  {
-   "title": "Funniest moment and more – F1’s 2026 alternative awards",
-   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
-   "source": "Formula1.com",
-   "date": "2026-12-31T22:47:53.411Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
-   "image": null
-  },
-  {
-   "title": "Norris appointed MBE in New Year Honours list",
-   "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
-   "source": "Formula1.com",
-   "date": "2026-12-31T17:27:45.483Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
-   "image": null
-  },
-  {
-   "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
-   "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/",
-   "source": "Motorsport.com",
-   "date": "2026-12-31T16:30:04.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVxgN50/s6/sergio-perez-cadillac-racing.jpg"
   },
   {
    "title": "2027 MotoGP grid features 13 world champions and 24 titles",
@@ -1303,36 +1313,6 @@
    "result": false,
    "summary": "Dale Earnhardt Jr. previously said that Carson Hocevar will drive for the JR Motorsports team in some 2027 NASCAR O'Reilly Auto Parts Series (NOAPS) races, and we won't have to wait long for his first of two starts with…",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1a72/s6/carsonjrm.jpg"
-  },
-  {
-   "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
-   "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T19:36:56.000Z",
-   "series": "IndyCar",
-   "result": false,
-   "summary": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg"
-  },
-  {
-   "title": "Logan Sargeant feels \"more at home in hypercar” ahead of 2027 debut",
-   "url": "https://www.motorsport.com/wec/news/logan-sargeant-feels-more-at-home-in-hypercar-ahead-of-2027-debut/10882135/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T16:15:03.000Z",
-   "series": "WEC",
-   "result": false,
-   "summary": "Former Formula 1 driver Logan Sargeant says he “feels more at home in a hypercar” after what could prove to be his only season racing GT3 machinery. The American contested the 2026 World Endurance Championship with…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7Qk3o6/s6/ford-lmdh-silverstone-test.jpg"
-  },
-  {
-   "title": "Jack Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
-   "url": "https://www.motorsport.com/super-formula/news/jack-doohan-rebuilds-confidence-with-super-formula-test/10882224/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T12:48:43.000Z",
-   "series": "Super Formula",
-   "result": false,
-   "summary": "Ex-Formula 1 driver Jack Doohan says his second time testing a Super Formula car allowed him to rebuild the confidence he lost in a bruising first experience last year. Doohan took over Kenta Yamashita’s #36 TOM’S car…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK15kvk0/s6/jack-doohan-vantelin-team-tom-.jpg"
   }
  ]
 }
