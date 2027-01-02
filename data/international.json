@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:20:38.558Z",
+ "updated": "2027-01-02T01:30:10.650Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,8 +22,9 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Formula1.com",
@@ -147,14 +148,14 @@
   }
  ],
  "bySeries": {
-  "F1": 15,
-  "IMSA": 11,
-  "MotoGP": 15,
+  "F1": 16,
   "Motorsport": 4,
+  "MotoGP": 15,
+  "IMSA": 10,
   "WEC": 9,
   "Karting": 15,
   "IndyCar": 12,
-  "NASCAR": 11,
+  "NASCAR": 10,
   "DTM": 7,
   "WRC": 7,
   "Dakar": 1,
@@ -165,14 +166,84 @@
  },
  "items": [
   {
-   "title": "McLaren’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "title": "Norris appointed MBE in New Year Honours list",
+   "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
    "source": "Formula1.com",
-   "date": "2027-01-01T20:20:38.558Z",
+   "date": "2027-01-02T01:30:10.650Z",
    "series": "F1",
    "result": false,
-   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
    "image": null
+  },
+  {
+   "title": "Red Bull’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "source": "Formula1.com",
+   "date": "2027-01-02T01:30:10.650Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+   "image": null
+  },
+  {
+   "title": "Funniest moment and more – F1’s 2026 alternative awards",
+   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
+   "source": "Formula1.com",
+   "date": "2027-01-02T01:30:10.650Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
+   "image": null
+  },
+  {
+   "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+   "url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/",
+   "source": "Motorsport.com",
+   "date": "2027-01-02T01:00:02.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton, Charles Leclerc is drawing a clear line between…",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg"
+  },
+  {
+   "title": "Lewis Hamilton signs one-of-one Ferrari Topps card alongside hero Ayrton Senna",
+   "url": "https://www.motorsport.com/culture/news/lewis-hamilton-signs-one-of-one-ferrari-card-alongside-childhood-hero-ayrton-senna-for-2026-topps-d/10885881/",
+   "source": "Motorsport.com",
+   "date": "2027-01-02T00:10:18.000Z",
+   "series": "Motorsport",
+   "result": false,
+   "summary": "Formula 1’s trading card market just got its defining 2027 grail on New Year’s Day. Celebrating #1of1Day on 1 January, Topps took to Instagram to unveil a singular one-of-one dual autograph uniting Lewis Hamilton with…",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VwXJG2/s6/lewis-hamilton-ferrari-a10885881-b708-2.jpg"
+  },
+  {
+   "title": "Honda issues formal warning to MotoGP rider Diogo Moreira over drink driving incident",
+   "url": "https://www.motorsport.com/motogp/news/honda-issues-formal-warning-to-motogp-rider-diogo-moreira-over-drink-driving-incident/10885919/",
+   "source": "Motorsport.com",
+   "date": "2027-01-01T21:14:32.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Honda has issued Diogo Moreira with a formal warning following his drink driving incident on Christmas Eve and has not ruled out taking further action against its new factory MotoGP rider. \"HRC deeply regrets the…",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QgW96/s6/diogo-moreira-team-lcr-honda-2.jpg"
+  },
+  {
+   "title": "Honda warns Moreira after drink-driving crash - and may go further",
+   "url": "https://www.the-race.com/motogp/honda-warns-moreira-after-drink-driving-crash-and-may-go-further/",
+   "source": "The Race",
+   "date": "2027-01-01T20:58:42.000Z",
+   "series": "MotoGP",
+   "result": false,
+   "summary": "Diogo Moreira has been given a formal warning from Honda for his drink-driving crash, with the threat of further consequences too",
+   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2027/01/GnG_1369474_HiRes.jpg"
+  },
+  {
+   "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+   "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/",
+   "source": "Motorsport.com",
+   "date": "2027-01-01T20:37:31.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign. The Mercedes driver won five consecutive…",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg"
   },
   {
    "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
@@ -315,36 +386,6 @@
    "image": null
   },
   {
-   "title": "The F1 team bosses choose their top 10 drivers of 2026",
-   "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
-   "source": "Formula1.com",
-   "date": "2026-12-31T22:47:53.411Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
-   "image": null
-  },
-  {
-   "title": "The key moments from an unforgettable 2026 season",
-   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
-   "source": "Formula1.com",
-   "date": "2026-12-31T22:47:53.411Z",
-   "series": "F1",
-   "result": false,
-   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
-   "image": null
-  },
-  {
-   "title": "The F1 drivers who outperformed their odds in 2026",
-   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
-   "source": "Formula1.com",
-   "date": "2026-12-31T22:47:53.411Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
-   "image": null
-  },
-  {
    "title": "2027 MotoGP grid features 13 world champions and 24 titles",
    "url": "https://www.motorsport.com/motogp/news/2027-motogp-grid-features-13-world-champions-and-24-titles/10884834/",
    "source": "Motorsport.com",
@@ -353,16 +394,6 @@
    "result": false,
    "summary": "The 22 riders expected to make up the 2027 MotoGP grid currently boast a combined total of 24 world championships, but only five of those have come in the premier class. In 2026, the full-time riders had accumulated 32…",
    "image": "https://cdn-1.motorsport.com/images/amp/YK13A5D0/s6/los-pilotos-de-motogp-posan-pa.jpg"
-  },
-  {
-   "title": "How Paralympic medallist Shawn Burnett sim races without using his legs",
-   "url": "https://www.motorsport.com/culture/news/how-paralympic-medallist-shawn-burnett-sim-races-without-using-his-legs/10885747/",
-   "source": "Motorsport.com",
-   "date": "2026-12-31T13:35:02.000Z",
-   "series": "Motorsport",
-   "result": false,
-   "summary": "Shawn Burnett spends his winters on defence for Canada’s Para ice hockey team, but the 23-year-old has revealed what he does when he's not on the rink: he races a full simulator rig without touching a pedal. In a short…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlED9WY/s6/pirelli-simulator-a10885747-b708-2.jpg"
   },
   {
    "title": "BMW says brake issues in IMSA and WEC completely unrelated",
@@ -595,16 +626,6 @@
    "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/GnG_1369659_HiRes.jpg"
   },
   {
-   "title": "Diogo Moreira apologises for drink driving incident on Christmas Eve",
-   "url": "https://www.motorsport.com/motogp/news/diogo-moreira-apologises-for-drink-driving-on-christmas-eve/10885124/",
-   "source": "Motorsport.com",
-   "date": "2026-12-27T11:02:53.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "MotoGP rider Diogo Moreira has apologised for being caught driving under the influence of alcohol on Christmas Eve. The 22-year-old was involved in a serious traffic accident in the Catalan city of Lleida, in which he…",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaOpE2/s6/diogo-moreira-team-lcr-honda-2.jpg"
-  },
-  {
    "title": "Farewell 1000cc: How MotoGP's greatest bikes were spoiled",
    "url": "https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/",
    "source": "The Race",
@@ -623,16 +644,6 @@
    "result": false,
    "summary": "MotoGP has changed so much over the last 15 years that it’s easy to forget that the core technical regulations governing the championship have remained largely stable. It was in 2012 that MotoGP introduced the 1000cc…",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci.jpg"
-  },
-  {
-   "title": "Raul Fernandez: The long road from Moto2 prodigy to Ducati factory rider",
-   "url": "https://www.motorsport.com/motogp/news/raul-fernandez-the-long-road-from-moto2-prodigy-to-ducati-factory-rider/10884796/",
-   "source": "Motorsport.com",
-   "date": "2026-12-26T10:29:51.000Z",
-   "series": "MotoGP",
-   "result": false,
-   "summary": "Despite spending eight years as a full-time rider in the world championship, including the last five in MotoGP, Raul Fernandez remains a relatively little-known figure among the wider public. Indeed, one of the…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74Zvj2/s6/raul-fernandez-trackhouse-raci.jpg"
   },
   {
    "title": "Full 2027 Rolex 24 at Daytona entry list",
@@ -1293,26 +1304,6 @@
    "result": false,
    "summary": "Gen4 marks the biggest and most ambitious technical leap in Formula E's history. More power, greater energy recovery capability, more than double the downforce of the Gen3 and increased freedom for manufacturers. Small…",
    "image": "https://cdn-1.motorsport.com/images/amp/0JXR7BMY/s6/track-action-2.jpg"
-  },
-  {
-   "title": "Nato, Wayne Taylor Racing Cadillac stand fastest overall as Daytona IMSA Test concludes",
-   "url": "https://www.motorsport.com/imsa/news/nato-cadillac-stand-fastest-overall-as-daytona-imsa-test-concludes/10882361/",
-   "source": "Motorsport.com",
-   "date": "2026-12-12T00:22:51.000Z",
-   "series": "IMSA",
-   "result": false,
-   "summary": "Norman Nato’s Thursday afternoon lap time of 1m36.860s remained unbeaten through cooler Friday conditions, giving Cadillac the overall fastest time as IMSA’s two-day December Sanctioned Test concluded at Daytona…",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7wm9j6/s6/40-cadillac-wayne-taylor-racin.jpg"
-  },
-  {
-   "title": "Carson Hocevar to drive for JR Motorsports at Daytona and Indianapolis in 2027",
-   "url": "https://www.motorsport.com/nascar-os/news/carson-hocevar-to-drive-for-jr-motorsports-at-daytona-and-indianapolis-in-2027/10882345/",
-   "source": "Motorsport.com",
-   "date": "2026-12-11T20:33:22.000Z",
-   "series": "NASCAR",
-   "result": false,
-   "summary": "Dale Earnhardt Jr. previously said that Carson Hocevar will drive for the JR Motorsports team in some 2027 NASCAR O'Reilly Auto Parts Series (NOAPS) races, and we won't have to wait long for his first of two starts with…",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1a72/s6/carsonjrm.jpg"
   }
  ]
 }
