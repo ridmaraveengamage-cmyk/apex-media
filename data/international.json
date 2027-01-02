@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:30:10.650Z",
+ "updated": "2027-01-02T08:19:57.831Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -22,9 +22,8 @@
   {
    "name": "RaceFans",
    "label": "RaceFans",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Formula1.com",
@@ -148,7 +147,7 @@
   }
  ],
  "bySeries": {
-  "F1": 16,
+  "F1": 15,
   "Motorsport": 4,
   "MotoGP": 15,
   "IMSA": 10,
@@ -166,6 +165,76 @@
  },
  "items": [
   {
+   "title": "5 things to be excited for in the 2027 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+   "source": "Formula1.com",
+   "date": "2027-01-02T08:19:57.831Z",
+   "series": "F1",
+   "result": false,
+   "summary": "A new Formula 1 season beckons, with fresh faces, a new-look calendar and exhilarating championship battle all in store…",
+   "image": null
+  },
+  {
+   "title": "The F1 team bosses choose their top 10 drivers of 2026",
+   "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+   "source": "Formula1.com",
+   "date": "2027-01-02T08:19:57.831Z",
+   "series": "F1",
+   "result": false,
+   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
+   "image": null
+  },
+  {
+   "title": "McLaren’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "source": "Formula1.com",
+   "date": "2027-01-02T08:19:57.831Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "image": null
+  },
+  {
+   "title": "The key moments from an unforgettable 2026 season",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "source": "Formula1.com",
+   "date": "2027-01-02T08:19:57.831Z",
+   "series": "F1",
+   "result": false,
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "image": null
+  },
+  {
+   "title": "The F1 drivers who outperformed their odds in 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+   "source": "Formula1.com",
+   "date": "2027-01-02T08:19:57.831Z",
+   "series": "F1",
+   "result": false,
+   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+   "image": null
+  },
+  {
+   "title": "Building own power unit for 2030 is not an option for McLaren – Brown",
+   "url": "https://www.racefans.net/2027/01/02/building-own-power-unit-for-2030-is-not-an-option-for-mclaren-brown/",
+   "source": "RaceFans",
+   "date": "2027-01-02T08:00:27.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "McLaren won't emulate Red Bull by building its own power unit for the next set of regulations despite doubt over the future of its Mercedes supply.",
+   "image": null
+  },
+  {
+   "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+   "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/",
+   "source": "Motorsport.com",
+   "date": "2027-01-02T03:00:03.000Z",
+   "series": "F1",
+   "result": false,
+   "summary": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver Academy director Massimo Rivola - who…",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg"
+  },
+  {
    "title": "Norris appointed MBE in New Year Honours list",
    "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
    "source": "Formula1.com",
@@ -173,26 +242,6 @@
    "series": "F1",
    "result": false,
    "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
-   "image": null
-  },
-  {
-   "title": "Red Bull’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
-   "source": "Formula1.com",
-   "date": "2027-01-02T01:30:10.650Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
-   "image": null
-  },
-  {
-   "title": "Funniest moment and more – F1’s 2026 alternative awards",
-   "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
-   "source": "Formula1.com",
-   "date": "2027-01-02T01:30:10.650Z",
-   "series": "F1",
-   "result": false,
-   "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
    "image": null
   },
   {
@@ -316,16 +365,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjgVMY/s6/marc-marquez-ducati-team-2.jpg"
   },
   {
-   "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
-   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/",
-   "source": "Motorsport.com",
-   "date": "2027-01-01T11:01:40.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive, not a lot of fun to be honest,” he said in Bahrain…",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEo4aDY/s6/verstappen-at-abu-dhabi-3.jpg"
-  },
-  {
    "title": "MotoGP 2027: Team launches and pre-season testing schedule",
    "url": "https://www.motorsport.com/motogp/news/motogp-2027-team-launches-and-pre-season-testing-schedule/10884628/",
    "source": "Motorsport.com",
@@ -334,56 +373,6 @@
    "result": false,
    "summary": "The 2027 season will usher in a new era for MotoGP, with the introduction of 850cc bikes and a switch to Pirelli tyres set to reshape the championship. Marc Marquez’s shock retirement announcement will further alter the…",
    "image": "https://cdn-1.motorsport.com/images/amp/6VRnobw6/s6/2022-ktm-motogp-launch-teaser.jpg"
-  },
-  {
-   "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
-   "url": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/",
-   "source": "Autosport",
-   "date": "2027-01-01T09:12:13.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Autosport – the eventual…",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg"
-  },
-  {
-   "title": "What’s new in F1 2027? Every rule change explained",
-   "url": "https://www.crash.net/f1/news/1112347/1/whats-new-f1-2027-every-rule-change-explained",
-   "source": "Crash.net",
-   "date": "2027-01-01T09:00:00.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "Everything you need to know about the changes for the upcoming 2027 Formula 1 season.",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460349_hires.jpg?width=1200"
-  },
-  {
-   "title": "What’s new in Formula 1 for the 2027 season",
-   "url": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/",
-   "source": "RaceFans",
-   "date": "2027-01-01T08:30:26.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "The tracks are empty. The engines are silent. But the new season is not far away. Here's what to expect in the 2027 F1 season.",
-   "image": null
-  },
-  {
-   "title": "Six key questions ahead of F1 2027",
-   "url": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/",
-   "source": "The Race",
-   "date": "2027-01-01T08:17:07.000Z",
-   "series": "F1",
-   "result": false,
-   "summary": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
-   "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2027/01/XPB_1455472_HiRes.jpg"
-  },
-  {
-   "title": "Why the winter break is the perfect time for F1 bettors",
-   "url": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
-   "source": "Formula1.com",
-   "date": "2027-01-01T03:42:20.907Z",
-   "series": "F1",
-   "result": false,
-   "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
-   "image": null
   },
   {
    "title": "2027 MotoGP grid features 13 world champions and 24 titles",
